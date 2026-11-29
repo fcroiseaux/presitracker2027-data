@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T05:40:03Z",
+  "updatedAt": "2026-11-29T05:46:49Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6172,6 +6172,27 @@
       "publisher": "LCP",
       "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l",
       "date": "2026-11-27",
+      "kind": "presse"
+    },
+    "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux": {
+      "title": "Présidentielle : Tondelier présente ses mesures pour « travailler mieux »",
+      "publisher": "Marine & Océans (AFP)",
+      "url": "https://marine-oceans.com/actualites/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux/",
+      "date": "2026-11-04",
+      "kind": "presse"
+    },
+    "journaldelagence-2026-10-28-propositions-roussel-logement": {
+      "title": "Présidentielle 2027 : les propositions de Fabien Roussel pour relancer le logement",
+      "publisher": "Journal de l'Agence",
+      "url": "https://www.journaldelagence.com/1414457-presidentielle-2027-les-propositions-de-fabien-roussel-pour-relancer-le-logement",
+      "date": "2026-10-28",
+      "kind": "presse"
+    },
+    "orange-2026-11-28-attal-ferme-la-porte-retrait": {
+      "title": "Présidentielle 2027 : Gabriel Attal ferme la porte à un retrait de sa candidature",
+      "publisher": "Orange Actualités (6Médias avec L'Express)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-gabriel-attal-ferme-la-porte-a-un-retrait-de-sa-candidature-l-express-via-6medias-CNT000002u6fIQ.html",
+      "date": "2026-11-28",
       "kind": "presse"
     }
   },
@@ -49506,6 +49527,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "roussel-log-sru-quota-30-pourcent",
+          "themeKey": "log",
+          "subthemeKey": "log-social",
+          "title": "Quota de logements sociaux porté à 30 % en zone urbaine",
+          "detail": "Fabien Roussel propose de porter le quota de logements sociaux imposé par la loi SRU à 30 % en zone urbaine ; le PCF appelle à « une loi SRU 2 ». Rapporté par Journal de l'Agence le 28 octobre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-10-28",
+          "lastChanged": "2026-10-28",
+          "sourceIds": [
+            "journaldelagence-2026-10-28-propositions-roussel-logement"
+          ],
+          "history": [
+            {
+              "date": "2026-10-28",
+              "type": "ajout",
+              "sourceIds": [
+                "journaldelagence-2026-10-28-propositions-roussel-logement"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -52951,7 +52995,8 @@
           "firstSeen": "2026-07-13",
           "lastChanged": "2026-07-13",
           "sourceIds": [
-            "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol"
+            "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol",
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
           ],
           "history": [
             {
@@ -53158,7 +53203,8 @@
           "firstSeen": "2026-07-13",
           "lastChanged": "2026-07-13",
           "sourceIds": [
-            "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol"
+            "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol",
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
           ],
           "history": [
             {
@@ -53181,7 +53227,8 @@
           "firstSeen": "2026-08-21",
           "lastChanged": "2026-08-21",
           "sourceIds": [
-            "lesecologistes-2026-08-21-discours-des-journees-d-ete"
+            "lesecologistes-2026-08-21-discours-des-journees-d-ete",
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
           ],
           "history": [
             {
@@ -54547,6 +54594,167 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-12-grand-oral-services-publics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-ent-zero-mort-travail-2032",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Objectif « zéro mort au travail » en 2032",
+          "detail": "Marine Tondelier propose un plan « santé au travail » visant « le zéro mort au travail en 2032 ». Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-ent-burn-out-maladie-professionnelle",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Reconnaissance du burn-out comme maladie professionnelle",
+          "detail": "Marine Tondelier propose, dans le cadre de son plan « santé au travail », de reconnaître le burn-out comme maladie professionnelle. Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-ent-experimentation-semaine-4-jours",
+          "themeKey": "ent",
+          "subthemeKey": "ent-temps-travail",
+          "title": "Expérimentation de la semaine de 4 jours en 32 heures dans 200 entreprises volontaires",
+          "detail": "Marine Tondelier propose d'expérimenter la semaine de 4 jours en 32 heures pendant 3 ans dans 200 entreprises volontaires. Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-eco-echelle-salaires-1-20",
+          "themeKey": "eco",
+          "subthemeKey": "eco-salaires",
+          "title": "Écart de salaires plafonné de 1 à 20 entre dirigeants et salaire médian",
+          "detail": "Marine Tondelier propose une échelle des salaires de 1 à 20 entre le salaire des dirigeants d'une entreprise et le niveau de salaire médian, et de conditionner toute aide publique à cet objectif. Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-ent-securite-sociale-professionnelle",
+          "themeKey": "ent",
+          "subthemeKey": "ent-chomage",
+          "title": "Création d'une « Sécurité sociale professionnelle » pour les travailleurs touchés par la transition écologique",
+          "detail": "Marine Tondelier propose la création d'une « Sécurité Sociale Professionnelle » pour les travailleurs impactés par la transition écologique. Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-ent-veto-ecologique-cse",
+          "themeKey": "ent",
+          "subthemeKey": "ent-dialogue",
+          "title": "Droit de veto écologique pour les CSE",
+          "detail": "Marine Tondelier propose de doter les comités sociaux et économiques (CSE) d'un droit de veto écologique, pour « bloquer un projet climaticide de l'entreprise ». Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tondelier-ent-clause-conscience-environnementale",
+          "themeKey": "ent",
+          "subthemeKey": "ent-droit-travail",
+          "title": "Extension de la clause de conscience à tous les salariés en cas d'atteinte à l'environnement",
+          "detail": "Marine Tondelier propose d'étendre la clause de conscience à tous les salariés en cas d'atteinte significative à l'environnement par leur entreprise. Présenté dans un livret programmatique le 4 novembre 2026, d'après une dépêche AFP reprise par Marine & Océans.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-04",
+          "lastChanged": "2026-11-04",
+          "sourceIds": [
+            "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
+          ],
+          "history": [
+            {
+              "date": "2026-11-04",
+              "type": "ajout",
+              "sourceIds": [
+                "marineoceans-2026-11-04-tondelier-mesures-travailler-mieux"
               ]
             }
           ]
@@ -70329,6 +70537,16 @@
             "sourceIds": [
               "lesecologistes-2026-07-13-programme-pour-une-prosperite-ecol"
             ]
+          },
+          "roussel": {
+            "value": -2,
+            "note": "Propose de porter le quota de logements sociaux de la loi SRU à 30 % en zone urbaine.",
+            "measureIds": [
+              "roussel-log-sru-quota-30-pourcent"
+            ],
+            "sourceIds": [
+              "journaldelagence-2026-10-28-propositions-roussel-logement"
+            ]
           }
         }
       },
@@ -84563,9 +84781,26 @@
       "sourceIds": [
         "lcp-2026-11-27-le-pen-secret-de-l-instruction"
       ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-11-28",
+      "date": "2026-11-28",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "Interrogé à Verdun en marge du Grand débat des Gracques, exclut de retirer sa candidature et se prononce pour une primaire, rapporté par Orange Actualités d'après L'Express.",
+      "quote": "« On a besoin, je crois, d’un élan, d’un vrai débat de fond, et pour moi ça a un nom, c’est une primaire »",
+      "sourceIds": [
+        "orange-2026-11-28-attal-ferme-la-porte-retrait"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-11-29",
+      "text": "Recherche des nouveautés depuis la mise à jour du 28 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lus la page du dossier « Présidentielle 2027 » de LCP (12 titres datés, dont 4 du 27 novembre et aucun des 28 et 29 novembre), la page du dossier « Élection présidentielle 2027 » de Public Sénat (aucun titre daté des 28 et 29 novembre) et un résumé du direct de BFMTV du 28 novembre ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : François Hollande a déclaré à Verdun, le 28 novembre, qu'une décision sur sa candidature serait prise « au mois de janvier ou février » (d'après un résumé de CNews, l'article original n'ayant pas pu être ouvert) ; son statut de pressenti est inchangé et aucune déclaration n'est publiée, cette règle ne s'appliquant qu'aux candidats déclarés ; l'affirmation d'un porte-parole du PS selon laquelle Raphaël Glucksmann soutiendrait François Hollande (Ouest-France, page non lisible par l'environnement) émane d'une personne non candidate et n'est pas confirmée par le candidat ; le lancement du mouvement des jeunes de la campagne de Marine Le Pen à Vincennes le 28 novembre et la réunion publique de Nicolas Dupont-Aignan à Cholet (Ouest-France, page non lisible) ne contiennent pas de mesure vérifiable. Mesures : 7 mesures ajoutées pour Marine Tondelier, présentées dans un livret programmatique le 4 novembre 2026 d'après une dépêche AFP reprise par Marine & Océans et non encore saisies : objectif « zéro mort au travail » en 2032, reconnaissance du burn-out comme maladie professionnelle, expérimentation de la semaine de 4 jours en 32 heures dans 200 entreprises volontaires, écart de salaires de 1 à 20 entre dirigeants et salaire médian, « Sécurité sociale professionnelle », droit de veto écologique des CSE, extension de la clause de conscience ; la même dépêche est ajoutée comme source confirmant trois mesures déjà saisies (salaire minimum à 2 000 € bruts, 32 heures dans les métiers pénibles ou de nuit, congé climatique), sans entrée d'historique. 1 mesure ajoutée pour Fabien Roussel : quota de logements sociaux porté à 30 % en zone urbaine (Journal de l'Agence, 28 octobre 2026). Les autres propositions de logement rapportées par cet article (un million de logements sociaux en cinq ans, 15 Md€ d'aides à la pierre, suppression de la RLS, TVA à 5,5 %, plafonnement du taux d'effort, encadrement des loyers, interdiction des expulsions sans relogement) y sont attribuées au PCF et non au candidat lui-même ; elles ne sont pas saisies en attendant une source qui les attribue à Fabien Roussel. Questionnaire : 1 position renseignée dans la banque (Fabien Roussel, suppression des quotas de la loi SRU : −2). Vie de la campagne : 1 déclaration ajoutée (Gabriel Attal, 28 novembre, à Verdun, sur sa candidature et une primaire). Notices de la Commission des sondages : aucune notice de numéro supérieur à 10400 dans le relevé ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Rotation hebdomadaire des candidats, en commençant par ceux dont la position est connue sur le moins de questions du test parmi ceux qui n'avaient pas été revus depuis le 25 novembre : David Saforcada, Erwan Rohou, Gilles Platret, Natacha Polony, Éric Zemmour, Bruno Retailleau et Raphaël Glucksmann passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Gabriel Attal, Fabien Roussel et Marine Tondelier (voir ci-dessus). Rotation de la banque : thèmes entreprises, travail et emploi et logement et territoires passés en revue à partir des mesures ajoutées ce jour. Aucun changement de statut, aucun relevé de parrainages ni aucune échéance modifiés."
+    },
     {
       "date": "2026-11-28",
       "text": "Recherche des nouveautés depuis la mise à jour du 27 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lus la première page de la rubrique « Actualités » de LCP (16 titres, dont 5 datés du 27 novembre et aucun du 28 novembre), la première page du dossier « Présidentielle 2027 » de LCP (16 titres, dont 7 datés des 25 et 26 novembre) et sa liste des candidats déclarés et potentiels (mise à jour le 23 novembre, sans élément nouveau) ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article de LCP sur la confirmation par Xavier Bertrand qu'il sera candidat date du 27 août 2026 et est déjà couvert par son statut actuel ; le soutien de huit députés Les Républicains à David Lisnard (LCP, 27 novembre) émane de personnes non candidates et ne relève d'aucun type de fait de campagne ; les annonces de Jordan Bardella, retiré, lors de la conférence de presse de Marine Le Pen du 27 novembre (hausse de 10 % de l'effort de l'État dans les outre-mer, réforme de l'octroi de mer) ne sont pas attribuées à la candidate et ne sont pas saisies. Mesures : 5 mesures ajoutées pour Marine Le Pen, présentées lors de sa conférence de presse consacrée aux outre-mer le 27 novembre (d'après LCP) : loi de programmation pour les outre-mer sur douze ans, aller-retour annuel vers l'Hexagone à prix plafonné pour les habitants des outre-mer, création d'un ministère d'État des Outre-mer, création d'une base interarmées renforcée à Nouméa, aggravation des peines pour recel de violation du secret de l'enquête et de l'instruction. Ne sont pas saisis, faute de précision suffisante dans la source : le plan d'action pluriannuel (eau potable, sécurité), le conseil interministériel consacré aux outre-mer (périodicité « biannuel » ambiguë) et les mesures d'immigration en Guyane et à Mayotte (formulation de l'article qui ne permet pas d'attribuer avec certitude le périmètre ; la suppression du droit du sol figure déjà dans le fichier). Aucune position du questionnaire n'en est tirée, aucune question du test ni de la banque ne portant sur ces mesures. Vie de la campagne : 1 déclaration ajoutée (Marine Le Pen, 27 novembre, sur le secret de l'enquête et de l'instruction). Notices de la Commission des sondages : notice n° 10400 (« Pres IV Vague 5 OPINIONWAY 26 novembre ») ajoutée comme noticeUrl aux deux fiches de l'enquête OpinionWay pour CNews du 25 au 26 novembre (même institut, mêmes dates de terrain, mêmes effectifs : 912 inscrits sur 1 020 personnes) ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 22 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, Karim Bouamrane, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre, Philippe Herlin, Nicolas Dupont-Aignan et Dominique de Villepin passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Marine Le Pen (voir ci-dessus). Rotation de la banque : thèmes logement et territoires (outre-mer) et sécurité et justice passés en revue à partir des mesures ajoutées ce jour, sans position nouvelle justifiée. Aucun changement de statut, aucun relevé de parrainages ni aucune échéance modifiés."
