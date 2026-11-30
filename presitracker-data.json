@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T05:46:49Z",
+  "updatedAt": "2026-11-30T05:42:10Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6193,6 +6193,20 @@
       "publisher": "Orange Actualités (6Médias avec L'Express)",
       "url": "https://actu.orange.fr/politique/presidentielle-2027-gabriel-attal-ferme-la-porte-a-un-retrait-de-sa-candidature-l-express-via-6medias-CNT000002u6fIQ.html",
       "date": "2026-11-28",
+      "kind": "presse"
+    },
+    "orange-2026-11-29-villepin-fin-age-pivot": {
+      "title": "Présidentielle 2027 : Dominique de Villepin veut mettre fin à l’âge pivot, assurant que près de 50 % des Français partent à la retraite avant l’âge légal",
+      "publisher": "Orange Actualités (6Médias avec L'Express)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-dominique-de-villepin-veut-mettre-fin-a-l-age-pivot-assurant-que-pres-de-50-des-francais-partent-a-la-retraite-avant-l-age-legal-l-express-via-6medias-CNT000002u6Rtu.html",
+      "date": "2026-11-29",
+      "kind": "presse"
+    },
+    "parlons-politique-2026-11-01-polony-174-promesses": {
+      "title": "Avec 174 promesses de maires, Natacha Polony doit encore convaincre pour transformer sa candidature en place sur le bulletin",
+      "publisher": "Parlons Politique",
+      "url": "https://www.parlons-politique.fr/elections/avec-174-promesses-de-maires-natacha-polony-doit-encore-convaincre-pour-transformer-sa-candidature-en-place-sur-le-bulletin_30587/",
+      "date": "2026-11-01",
       "kind": "presse"
     }
   },
@@ -43125,6 +43139,16 @@
             }
           ]
         }
+      ],
+      "sponsorships": [
+        {
+          "date": "2026-11-01",
+          "count": 174,
+          "kind": "annonce",
+          "sourceIds": [
+            "parlons-politique-2026-11-01-polony-174-promesses"
+          ]
+        }
       ]
     },
     {
@@ -56662,6 +56686,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lagazettefrance-2026-09-27-villepin-negociation-sociale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "villepin-ret-suppression-age-pivot",
+          "themeKey": "ret",
+          "subthemeKey": "ret-age",
+          "title": "Suppression de l'âge pivot",
+          "detail": "Dominique de Villepin propose de mettre fin à l'âge pivot de la retraite, en avançant que « près de 50 % des Français partent à la retraite avant l'âge de la retraite ». Déclaré sur BFMTV le 25 novembre 2026, rapporté par Orange Actualités d'après L'Express ; aucun mécanisme ni calendrier n'est précisé.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-29",
+          "lastChanged": "2026-11-29",
+          "sourceIds": [
+            "orange-2026-11-29-villepin-fin-age-pivot"
+          ],
+          "history": [
+            {
+              "date": "2026-11-29",
+              "type": "ajout",
+              "sourceIds": [
+                "orange-2026-11-29-villepin-fin-age-pivot"
               ]
             }
           ]
@@ -84794,9 +84841,26 @@
       "sourceIds": [
         "orange-2026-11-28-attal-ferme-la-porte-retrait"
       ]
+    },
+    {
+      "id": "evt-villepin-declaration-2026-11-25",
+      "date": "2026-11-25",
+      "type": "declaration",
+      "candidateIds": [
+        "villepin"
+      ],
+      "text": "Dans un entretien sur BFMTV, se prononce sur l'âge pivot de la retraite, rapporté par Orange Actualités d'après L'Express.",
+      "quote": "« C’est une connerie majeure »",
+      "sourceIds": [
+        "orange-2026-11-29-villepin-fin-age-pivot"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-11-30",
+      "text": "Recherche des nouveautés depuis la mise à jour du 29 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lus la page du dossier « Présidentielle 2027 » de LCP (12 titres datés, tous du 6 au 10 novembre), les 5 titres datés du 29 novembre de la rubrique « Dans la même thématique » de Public Sénat (aucun consacré à la présidentielle) et la liste des candidats déclarés et potentiels de LCP (mise à jour le 23 novembre, sans élément nouveau depuis) ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la liste de LCP range Jean Lassalle parmi les candidats déclarés sans citer d'annonce, et aucune source datée d'une déclaration n'a été trouvée ; son statut de pressenti est inchangé. Teddy Riner a déclaré au journal de 20 heures de France 2, le 29 novembre, qu'il irait « au bout » de sa candidature (AFP reprise par L'essentiel, BFMTV reprise par Yahoo Actualités) : son statut de déclaré est inchangé et aucune déclaration n'est publiée, une déclaration du 25 novembre figurant déjà pour la même semaine ; sa question aux Français sur le soutien à l'Ukraine, rapportée sans mécanisme précis, n'est pas saisie comme mesure. Mesures : 1 mesure ajoutée pour Dominique de Villepin : suppression de l'âge pivot de la retraite (BFMTV, 25 novembre, rapporté par Orange Actualités d'après L'Express le 29 novembre). Questionnaire : aucune position nouvelle, aucune question du test ni de la banque ne portant sur l'âge pivot. Vie de la campagne : 1 déclaration ajoutée (Dominique de Villepin, 25 novembre, sur BFMTV, sur l'âge pivot). Parrainages : 1 relevé ajouté pour Natacha Polony (174 promesses de maires annoncées par la candidate le 1er novembre, d'après Parlons Politique), dernière annonce chiffrée trouvée pour elle. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10400 dans le relevé ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 26 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Rémi Revillon d'Apreval, Florian Philippot et Juan Branco passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés ; les articles d'Europe 1 et de CNews sur Olivier Becht n'ont pas pu être ouverts) ; Teddy Riner et Dominique de Villepin (voir ci-dessus) ; Jean-Luc Mélenchon : la page de campagne annonce un meeting au Havre le 5 décembre, sans mesure nouvelle. Rotation de la banque : thème retraites passé en revue à partir de la mesure ajoutée ce jour, sans position nouvelle justifiée. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-11-29",
       "text": "Recherche des nouveautés depuis la mise à jour du 28 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lus la page du dossier « Présidentielle 2027 » de LCP (12 titres datés, dont 4 du 27 novembre et aucun des 28 et 29 novembre), la page du dossier « Élection présidentielle 2027 » de Public Sénat (aucun titre daté des 28 et 29 novembre) et un résumé du direct de BFMTV du 28 novembre ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : François Hollande a déclaré à Verdun, le 28 novembre, qu'une décision sur sa candidature serait prise « au mois de janvier ou février » (d'après un résumé de CNews, l'article original n'ayant pas pu être ouvert) ; son statut de pressenti est inchangé et aucune déclaration n'est publiée, cette règle ne s'appliquant qu'aux candidats déclarés ; l'affirmation d'un porte-parole du PS selon laquelle Raphaël Glucksmann soutiendrait François Hollande (Ouest-France, page non lisible par l'environnement) émane d'une personne non candidate et n'est pas confirmée par le candidat ; le lancement du mouvement des jeunes de la campagne de Marine Le Pen à Vincennes le 28 novembre et la réunion publique de Nicolas Dupont-Aignan à Cholet (Ouest-France, page non lisible) ne contiennent pas de mesure vérifiable. Mesures : 7 mesures ajoutées pour Marine Tondelier, présentées dans un livret programmatique le 4 novembre 2026 d'après une dépêche AFP reprise par Marine & Océans et non encore saisies : objectif « zéro mort au travail » en 2032, reconnaissance du burn-out comme maladie professionnelle, expérimentation de la semaine de 4 jours en 32 heures dans 200 entreprises volontaires, écart de salaires de 1 à 20 entre dirigeants et salaire médian, « Sécurité sociale professionnelle », droit de veto écologique des CSE, extension de la clause de conscience ; la même dépêche est ajoutée comme source confirmant trois mesures déjà saisies (salaire minimum à 2 000 € bruts, 32 heures dans les métiers pénibles ou de nuit, congé climatique), sans entrée d'historique. 1 mesure ajoutée pour Fabien Roussel : quota de logements sociaux porté à 30 % en zone urbaine (Journal de l'Agence, 28 octobre 2026). Les autres propositions de logement rapportées par cet article (un million de logements sociaux en cinq ans, 15 Md€ d'aides à la pierre, suppression de la RLS, TVA à 5,5 %, plafonnement du taux d'effort, encadrement des loyers, interdiction des expulsions sans relogement) y sont attribuées au PCF et non au candidat lui-même ; elles ne sont pas saisies en attendant une source qui les attribue à Fabien Roussel. Questionnaire : 1 position renseignée dans la banque (Fabien Roussel, suppression des quotas de la loi SRU : −2). Vie de la campagne : 1 déclaration ajoutée (Gabriel Attal, 28 novembre, à Verdun, sur sa candidature et une primaire). Notices de la Commission des sondages : aucune notice de numéro supérieur à 10400 dans le relevé ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Rotation hebdomadaire des candidats, en commençant par ceux dont la position est connue sur le moins de questions du test parmi ceux qui n'avaient pas été revus depuis le 25 novembre : David Saforcada, Erwan Rohou, Gilles Platret, Natacha Polony, Éric Zemmour, Bruno Retailleau et Raphaël Glucksmann passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Gabriel Attal, Fabien Roussel et Marine Tondelier (voir ci-dessus). Rotation de la banque : thèmes entreprises, travail et emploi et logement et territoires passés en revue à partir des mesures ajoutées ce jour. Aucun changement de statut, aucun relevé de parrainages ni aucune échéance modifiés."
