@@ -2,6 +2,19 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10404,
+      "title": "Pres IV CLUSTER17 Politico 30 novembre",
+      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "institute": "Cluster17",
+      "sponsors": [
+        "Politico"
+      ],
+      "fieldworkStart": "2026-11-24",
+      "fieldworkEnd": "2026-11-26",
+      "sampleRegistered": 1534,
+      "sampleTotal": 1640
+    },
+    {
       "number": 10400,
       "title": "Pres IV Vague 5 OPINIONWAY 26 novembre",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
