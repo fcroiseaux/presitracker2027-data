@@ -2,6 +2,21 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10405,
+      "title": "Pres IV IFOP 1er decembre",
+      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "institute": "Ifop",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud"
+      ],
+      "fieldworkStart": "2026-11-27",
+      "fieldworkEnd": "2026-11-30",
+      "sampleRegistered": 1694,
+      "sampleTotal": 1820
+    },
+    {
       "number": 10404,
       "title": "Pres IV CLUSTER17 Politico 30 novembre",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
