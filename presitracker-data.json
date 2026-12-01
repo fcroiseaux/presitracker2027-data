@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T05:44:47Z",
+  "updatedAt": "2026-12-01T07:49:12Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -83239,6 +83239,282 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cluster17-2026-11-26",
+      "institute": "Cluster17",
+      "sponsors": [
+        "Politico"
+      ],
+      "fieldworkStart": "2026-11-24",
+      "fieldworkEnd": "2026-11-26",
+      "publishedAt": "2026-11-30",
+      "population": "Échantillon de 1 534 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 640 personnes représentatif de la population française",
+      "sampleSize": 1534,
+      "method": "Questionnaire auto-administré en ligne ; méthode des quotas (sexe, âge, catégorie socioprofessionnelle, taille de commune, région de résidence) ; redressement sociodémographique et politique (premier tour de la présidentielle de 2022 et européennes de 2024)",
+      "margin": "Entre 1,1 et 3,1 points selon les pourcentages et les effectifs (de 995 à 1 640 personnes)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse 1 (16 candidats)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 9
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "attal",
+              "value": 2.5
+            },
+            {
+              "candidateId": "polony",
+              "value": 2
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 10
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 5
+            },
+            {
+              "candidateId": "asselineau",
+              "value": 1.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 28.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse 2 (13 candidats)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 11
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 5.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 29
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2.5
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse 3 (10 candidats)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "philippe",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 14
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Hypothèse 4 (9 candidats, avec Édouard Philippe)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 22
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5.5
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Hypothèse 5 (9 candidats, avec David Lisnard)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 22
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -84914,6 +85190,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-01",
+      "text": "Ajout du sondage Cluster17 pour Politico (terrain du 24 au 26 novembre 2026, 1 534 inscrits sur 1 640 personnes, publié le 30 novembre), saisi d'après sa notice n° 10404 de la Commission des sondages : cinq hypothèses de premier tour, de 16, 13, 10 et 9 candidats, reprises une par une avec les scores publiés. Marine Tondelier, retirée le 30 novembre, figure dans les cinq hypothèses, le terrain étant antérieur à son retrait. La notice n° 10404 n'est plus en attente."
+    },
     {
       "date": "2026-12-01",
       "text": "Recherche des nouveautés depuis la mise à jour du 30 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; des recherches générales sur l'actualité de la présidentielle des 30 novembre et 1er décembre ont été faites, et la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signal écarté : un article de Public Sénat selon lequel Jean Lassalle « envisage fortement de se retirer » date du 15 mars 2022 et concerne l'élection de 2022 ; son statut de pressenti est inchangé. Candidatures : Marine Tondelier passe au statut retiré au 30 novembre 2026 ; au journal de 20 heures de France 2, elle a annoncé un accord de coalition entre Les Écologistes et La France insoumise et son soutien à la candidature de Jean-Luc Mélenchon (LCP, 30 novembre, dont le titre indique qu'elle retire sa candidature). Vie de la campagne : 3 faits ajoutés pour Marine Tondelier le 30 novembre (retrait, ralliement à Jean-Luc Mélenchon, alliance entre Les Écologistes et La France insoumise, l'accord devant être soumis au vote des adhérents des Écologistes du 10 au 13 décembre) ; les articles d'Europe 1 et d'Ouest-France sur le même sujet n'ont pas pu être ouverts. Ses mesures et ses positions restent dans le fichier. Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Parrainages : aucun relevé nouveau. Notices de la Commission des sondages : 1 notice en attente, n° 10404 « Pres IV CLUSTER17 Politico 30 novembre » (terrain du 24 au 26 novembre 2026, 1 534 inscrits sur 1 640 personnes) : aucune enquête saisie ne correspond, la notice n'a pas pu être ouverte et ni le rapport de l'institut ni une reprise de presse complète n'ont été trouvés (BFMTV, reprise par Head Topics, ne cite que des fourchettes et un score de Jean-Luc Mélenchon) ; l'enquête n'est pas saisie. Sondages : aucune enquête ajoutée. Rotation hebdomadaire des candidats, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger et Mélody Delmur passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ont été trouvés). Rotation de la banque : aucun thème revu ce jour faute de mesure nouvelle. Aucune échéance modifiée."
