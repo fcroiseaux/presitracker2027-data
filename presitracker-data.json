@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T05:42:10Z",
+  "updatedAt": "2026-12-01T05:44:47Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6207,6 +6207,13 @@
       "publisher": "Parlons Politique",
       "url": "https://www.parlons-politique.fr/elections/avec-174-promesses-de-maires-natacha-polony-doit-encore-convaincre-pour-transformer-sa-candidature-en-place-sur-le-bulletin_30587/",
       "date": "2026-11-01",
+      "kind": "presse"
+    },
+    "lcp-2026-11-30-tondelier-accord-lfi": {
+      "title": "Présidentielle 2027: Marine Tondelier retire sa candidature et annonce un accord avec La France insoumise",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
+      "date": "2026-11-30",
       "kind": "presse"
     }
   },
@@ -52500,11 +52507,12 @@
       "sortName": "tondelier",
       "party": "Les Écologistes",
       "partyShort": "Les Écologistes",
-      "status": "declare",
-      "statusDate": "2025-10-22",
+      "status": "retire",
+      "statusDate": "2026-11-30",
       "statusSourceIds": [
         "brut-2025-11-17-marine-tondelier-la-patronne-des-ecologistes",
-        "publicsenat-2026-09-21-presidentielle-2027-les-ecologistes-r"
+        "publicsenat-2026-09-21-presidentielle-2027-les-ecologistes-r",
+        "lcp-2026-11-30-tondelier-accord-lfi"
       ],
       "statusHistory": [
         {
@@ -52513,6 +52521,14 @@
           "note": "Déclaration de candidature dans un entretien au Nouvel Obs (« Cette interview est ma déclaration officielle de candidature à l'élection présidentielle »).",
           "sourceIds": [
             "brut-2025-11-17-marine-tondelier-la-patronne-des-ecologistes"
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "status": "retire",
+          "note": "Annonce au journal de 20 heures de France 2 un accord de coalition entre Les Écologistes et La France insoumise et son soutien à la candidature de Jean-Luc Mélenchon ; LCP titre sur le retrait de sa candidature.",
+          "sourceIds": [
+            "lcp-2026-11-30-tondelier-accord-lfi"
           ]
         }
       ],
@@ -84854,9 +84870,54 @@
       "sourceIds": [
         "orange-2026-11-29-villepin-fin-age-pivot"
       ]
+    },
+    {
+      "id": "evt-tondelier-retrait-2026-11-30",
+      "date": "2026-11-30",
+      "type": "retrait",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Annonce au journal de 20 heures de France 2 qu'elle soutiendra la candidature de Jean-Luc Mélenchon, retirant la sienne, selon LCP.",
+      "sourceIds": [
+        "lcp-2026-11-30-tondelier-accord-lfi"
+      ]
+    },
+    {
+      "id": "evt-tondelier-ralliement-2026-11-30",
+      "date": "2026-11-30",
+      "type": "ralliement",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Annonce son soutien à Jean-Luc Mélenchon au journal de 20 heures de France 2, rapporté par LCP.",
+      "quote": "« On va faire campagne de toutes nos forces pour que Jean-Luc Mélenchon soit au deuxième tour et pour qu'il gagne »",
+      "sourceIds": [
+        "lcp-2026-11-30-tondelier-accord-lfi"
+      ]
+    },
+    {
+      "id": "evt-tondelier-alliance-2026-11-30",
+      "date": "2026-11-30",
+      "type": "alliance",
+      "candidateIds": [
+        "tondelier",
+        "melenchon"
+      ],
+      "text": "Annonce un accord de coalition « gouvernementale, programmatique, législative » entre Les Écologistes et La France insoumise, prévoyant des candidatures communes aux législatives sous le label « Union populaire pour la 6ème République » ; l'accord doit être soumis au vote des adhérents des Écologistes du 10 au 13 décembre, selon LCP.",
+      "quote": "« Nous sommes tombés d'accord sur une coalition gouvernementale, programmatique, législative »",
+      "sourceIds": [
+        "lcp-2026-11-30-tondelier-accord-lfi"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-01",
+      "text": "Recherche des nouveautés depuis la mise à jour du 30 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; des recherches générales sur l'actualité de la présidentielle des 30 novembre et 1er décembre ont été faites, et la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signal écarté : un article de Public Sénat selon lequel Jean Lassalle « envisage fortement de se retirer » date du 15 mars 2022 et concerne l'élection de 2022 ; son statut de pressenti est inchangé. Candidatures : Marine Tondelier passe au statut retiré au 30 novembre 2026 ; au journal de 20 heures de France 2, elle a annoncé un accord de coalition entre Les Écologistes et La France insoumise et son soutien à la candidature de Jean-Luc Mélenchon (LCP, 30 novembre, dont le titre indique qu'elle retire sa candidature). Vie de la campagne : 3 faits ajoutés pour Marine Tondelier le 30 novembre (retrait, ralliement à Jean-Luc Mélenchon, alliance entre Les Écologistes et La France insoumise, l'accord devant être soumis au vote des adhérents des Écologistes du 10 au 13 décembre) ; les articles d'Europe 1 et d'Ouest-France sur le même sujet n'ont pas pu être ouverts. Ses mesures et ses positions restent dans le fichier. Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Parrainages : aucun relevé nouveau. Notices de la Commission des sondages : 1 notice en attente, n° 10404 « Pres IV CLUSTER17 Politico 30 novembre » (terrain du 24 au 26 novembre 2026, 1 534 inscrits sur 1 640 personnes) : aucune enquête saisie ne correspond, la notice n'a pas pu être ouverte et ni le rapport de l'institut ni une reprise de presse complète n'ont été trouvés (BFMTV, reprise par Head Topics, ne cite que des fourchettes et un score de Jean-Luc Mélenchon) ; l'enquête n'est pas saisie. Sondages : aucune enquête ajoutée. Rotation hebdomadaire des candidats, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger et Mélody Delmur passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ont été trouvés). Rotation de la banque : aucun thème revu ce jour faute de mesure nouvelle. Aucune échéance modifiée."
+    },
     {
       "date": "2026-11-30",
       "text": "Recherche des nouveautés depuis la mise à jour du 29 novembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lus la page du dossier « Présidentielle 2027 » de LCP (12 titres datés, tous du 6 au 10 novembre), les 5 titres datés du 29 novembre de la rubrique « Dans la même thématique » de Public Sénat (aucun consacré à la présidentielle) et la liste des candidats déclarés et potentiels de LCP (mise à jour le 23 novembre, sans élément nouveau depuis) ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la liste de LCP range Jean Lassalle parmi les candidats déclarés sans citer d'annonce, et aucune source datée d'une déclaration n'a été trouvée ; son statut de pressenti est inchangé. Teddy Riner a déclaré au journal de 20 heures de France 2, le 29 novembre, qu'il irait « au bout » de sa candidature (AFP reprise par L'essentiel, BFMTV reprise par Yahoo Actualités) : son statut de déclaré est inchangé et aucune déclaration n'est publiée, une déclaration du 25 novembre figurant déjà pour la même semaine ; sa question aux Français sur le soutien à l'Ukraine, rapportée sans mécanisme précis, n'est pas saisie comme mesure. Mesures : 1 mesure ajoutée pour Dominique de Villepin : suppression de l'âge pivot de la retraite (BFMTV, 25 novembre, rapporté par Orange Actualités d'après L'Express le 29 novembre). Questionnaire : aucune position nouvelle, aucune question du test ni de la banque ne portant sur l'âge pivot. Vie de la campagne : 1 déclaration ajoutée (Dominique de Villepin, 25 novembre, sur BFMTV, sur l'âge pivot). Parrainages : 1 relevé ajouté pour Natacha Polony (174 promesses de maires annoncées par la candidate le 1er novembre, d'après Parlons Politique), dernière annonce chiffrée trouvée pour elle. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10400 dans le relevé ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 26 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Rémi Revillon d'Apreval, Florian Philippot et Juan Branco passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés ; les articles d'Europe 1 et de CNews sur Olivier Becht n'ont pas pu être ouverts) ; Teddy Riner et Dominique de Villepin (voir ci-dessus) ; Jean-Luc Mélenchon : la page de campagne annonce un meeting au Havre le 5 décembre, sans mesure nouvelle. Rotation de la banque : thème retraites passé en revue à partir de la mesure ajoutée ce jour, sans position nouvelle justifiée. Aucun changement de statut ni aucune échéance modifiés."
