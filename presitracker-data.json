@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T05:44:10Z",
+  "updatedAt": "2026-12-02T07:23:14Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -83515,6 +83515,456 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ifop-2026-11-30",
+      "institute": "Ifop",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-11-27",
+      "fieldworkEnd": "2026-11-30",
+      "publishedAt": "2026-12-01",
+      "population": "Échantillon de 1 694 personnes inscrites sur les listes électorales, extrait d'un échantillon de 1 820 personnes représentatif de la population française âgée de 18 ans et plus ; résultats en pourcentage des suffrages exprimés",
+      "sampleSize": 1694,
+      "method": "Questionnaire auto-administré en ligne, méthode des quotas (sexe, âge, profession) après stratification par région et catégorie d'agglomération ; redressement sociodémographique (INSEE 2022) et politique (présidentielle 2022 T1, européennes 2024, législatives 2024 T1)",
+      "margin": "Entre 1,3 et 3,0 points selon les pourcentages, pour 1 013 à 1 096 inscrits certains d'aller voter ayant exprimé une intention de vote",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse offre élargie (Karim Bouamrane : tiret dans la notice)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 8
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 15
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            },
+            {
+              "candidateId": "riner",
+              "value": 1.5
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse avec quatre candidats de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 8
+            },
+            {
+              "candidateId": "attal",
+              "value": 3.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 15
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse Édouard Philippe et David Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 9.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 10
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 36
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Gabriel Attal candidat unique de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 16
+            },
+            {
+              "candidateId": "attal",
+              "value": 13
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 39
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Édouard Philippe candidat unique de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 19
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 36
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "id": "h6",
+          "label": "Bruno Retailleau candidat unique de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 13
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 37
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": "h7",
+          "label": "David Lisnard candidat unique de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 22
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-11-30-t2",
+      "institute": "Ifop",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-11-27",
+      "fieldworkEnd": "2026-11-30",
+      "publishedAt": "2026-12-01",
+      "population": "Échantillon de 1 694 personnes inscrites sur les listes électorales, extrait d'un échantillon de 1 820 personnes représentatif de la population française âgée de 18 ans et plus ; résultats en pourcentage des suffrages exprimés",
+      "sampleSize": 1694,
+      "method": "Questionnaire auto-administré en ligne, méthode des quotas (sexe, âge, profession) après stratification par région et catégorie d'agglomération ; redressement sociodémographique (INSEE 2022) et politique (présidentielle 2022 T1, européennes 2024, législatives 2024 T1)",
+      "margin": "Entre 3,0 et 3,3 points selon les pourcentages, pour 870 à 1 009 inscrits certains d'aller voter ayant exprimé une intention de vote",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "2nd tour – Mélenchon / Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 32
+            },
+            {
+              "candidateId": "lepen",
+              "value": 68
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "2nd tour – Glucksmann / Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 41
+            },
+            {
+              "candidateId": "lepen",
+              "value": 59
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "2nd tour – Attal / Le Pen",
+          "results": [
+            {
+              "candidateId": "attal",
+              "value": 40
+            },
+            {
+              "candidateId": "lepen",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "2nd tour – Philippe / Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 43
+            },
+            {
+              "candidateId": "lepen",
+              "value": 57
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "2nd tour – Retailleau / Le Pen",
+          "results": [
+            {
+              "candidateId": "retailleau",
+              "value": 39
+            },
+            {
+              "candidateId": "lepen",
+              "value": 61
+            }
+          ]
+        },
+        {
+          "id": "h6",
+          "label": "2nd tour – Lisnard / Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 47
+            },
+            {
+              "candidateId": "lepen",
+              "value": 53
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -85190,6 +85640,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-02",
+      "text": "Ajout du sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 27 au 30 novembre 2026, 1 694 inscrits sur 1 820 personnes, publié le 1er décembre), saisi d'après sa notice n° 10405 de la Commission des sondages : sept hypothèses de premier tour et six duels de second tour, repris un par un avec les résultats publiés. Dans l'hypothèse d'offre élargie, Karim Bouamrane figure avec un tiret dans la notice, sans score ; il n'est pas saisi pour cette hypothèse. La notice n° 10405 n'est plus en attente."
+    },
     {
       "date": "2026-12-02",
       "text": "Aucun changement relevé. Recherche des nouveautés depuis la mise à jour du 1er décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lues la liste des candidats déclarés et potentiels de LCP (mise à jour le 1er décembre à 14 h 33, sans candidature, retrait ni investiture postérieurs au 30 novembre ; un titre non daté sur des départs dans l'équipe de campagne de Teddy Riner ne concerne pas son statut) et la page de Public Sénat sur les candidats déclarés (mise à jour le 14 octobre, 5 titres connexes datés du 30 novembre, aucun consacré à une candidature) ; la page du dossier « Présidentielle 2027 » de LCP n'a pas pu être ouverte. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Notices de la Commission des sondages : 1 notice en attente, n° 10405 « Pres IV IFOP 1er decembre » (Ifop pour LCI, Le Figaro et Sud Radio, terrain du 27 au 30 novembre 2026, 1 694 inscrits sur 1 820 personnes) : aucune enquête saisie ne correspond ; la notice n'a pas pu être ouverte ; la page de l'Ifop (« Baromètre de l'élection présidentielle – vague 8 », 1er décembre) et l'article de Sud Radio du 1er décembre ne donnent que des fourchettes et quelques scores isolés, sans la liste complète des candidats et des scores de chaque hypothèse ni les deux scores de chaque second tour, et aucun rapport complet de l'institut n'a été trouvé ; l'enquête n'est pas saisie. Sondages : aucune enquête ajoutée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois les 27 et 28 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Karim Bouamrane, Francis Lalanne, Anasse Kazib, Selma Labib, Nathalie Arthaud et Jean-François Legendre passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Vie de la campagne : aucun fait ajouté. Parrainages : aucun relevé nouveau. Rotation de la banque : aucun thème revu ce jour faute de mesure nouvelle. Aucun changement de statut ni aucune échéance modifiés."
