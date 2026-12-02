@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T07:23:14Z",
+  "updatedAt": "2026-12-02T17:02:57Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -12035,8 +12035,8 @@
           "id": "branco-eco-smic-1500-nets",
           "themeKey": "eco",
           "subthemeKey": "eco-salaires",
-          "title": "SMIC à 1 500 € nets",
-          "detail": "Juan Branco propose de « déconcentrer » le SMIC tout en relevant le seuil minimal national à 1 500 euros nets. Figure dans le projet « La Voie » publié par Les Ruches.",
+          "title": "SMIC déconcentré avec un seuil national de 1 500 € nets",
+          "detail": "Juan Branco propose de « déconcentrer » la fixation du SMIC et de relever le seuil minimal national à 1 500 euros nets. Figure dans le projet « La Voie » publié par Les Ruches.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
@@ -12251,8 +12251,8 @@
           "id": "branco-edu-recherche-cnrs",
           "themeKey": "edu",
           "subthemeKey": "edu-sup",
-          "title": "Doublement du budget du CNRS financé par la suppression du CIR",
-          "detail": "Juan Branco propose d'augmenter de 30 % la recherche et développement, notamment par le doublement du budget du CNRS et la hausse des budgets universitaires, financés par la suppression du crédit d'impôt recherche. Figure dans le projet « La Voie » publié par Les Ruches.",
+          "title": "Hausse immédiate de 30 % des budgets des universités et de la recherche publiques, financée par la suppression du CIR",
+          "detail": "Juan Branco propose d’augmenter immédiatement de 30 % les budgets de toutes les structures universitaires et de recherche publiques, hausse financée par la suppression du crédit d’impôt recherche (CIR). Le chapitre consacré à l’économie prévoit une hausse de 30 % de la recherche et développement, notamment par le doublement du budget du CNRS et la hausse des budgets universitaires, financée de la même façon. Figure dans le projet « La Voie » publié par Les Ruches.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
@@ -13520,11 +13520,35 @@
           ]
         },
         {
+          "id": "branco-san-depassements-honoraires",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Encadrement renforcé des dépassements d’honoraires et référendum sur leur suppression",
+          "detail": "Juan Branco propose un encadrement renforcé des dépassements d’honoraires et un référendum sur leur suppression. Figure dans le projet « La Voie » publié par Les Ruches.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "ruches-nd-le-projet-2027-programme-en-6"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "ruches-nd-le-projet-2027-programme-en-6"
+              ],
+              "note": "Source non datée : date d’entrée dans le fichier."
+            }
+          ]
+        },
+        {
           "id": "branco-san-securite-sociale-integrale",
           "themeKey": "san",
           "subthemeKey": "san-acces",
           "title": "Suppression des complémentaires santé au profit d'une sécurité sociale intégrale",
-          "detail": "Juan Branco propose d'abolir les complémentaires santé et mutuelles et de les absorber dans un système unique de sécurité sociale intégrale, et un référendum sur la suppression des dépassements d'honoraires. Figure dans le projet « La Voie » publié par Les Ruches.",
+          "detail": "Juan Branco propose d’abolir les complémentaires santé et mutuelles et de les absorber dans un système unique de sécurité sociale intégrale. Figure dans le projet « La Voie » publié par Les Ruches.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
@@ -85640,6 +85664,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-02",
+      "text": "Juan Branco : corrections de rédaction sur trois mesures, à la suite d’un message de l’équipe de campagne du 2 décembre 2026, vérifiées sur le texte publié du projet « La Voie » (ruches.org/le-projet). Les dépassements d’honoraires font l’objet d’une mesure distincte (encadrement renforcé et référendum sur leur suppression) et ne figurent plus dans la mesure sur la sécurité sociale intégrale. La mesure sur la recherche porte sur la hausse immédiate de 30 % des budgets des universités et de la recherche publiques, financée par la suppression du crédit d’impôt recherche ; le doublement du budget du CNRS y est mentionné comme l’un de ses moyens. Le libellé de la mesure sur le SMIC précise la déconcentration de sa fixation et le seuil national de 1 500 euros nets. Ces corrections ne sont pas des changements de position du candidat."
+    },
     {
       "date": "2026-12-02",
       "text": "Ajout du sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (terrain du 27 au 30 novembre 2026, 1 694 inscrits sur 1 820 personnes, publié le 1er décembre), saisi d'après sa notice n° 10405 de la Commission des sondages : sept hypothèses de premier tour et six duels de second tour, repris un par un avec les résultats publiés. Dans l'hypothèse d'offre élargie, Karim Bouamrane figure avec un tiret dans la notice, sans score ; il n'est pas saisi pour cette hypothèse. La notice n° 10405 n'est plus en attente."
