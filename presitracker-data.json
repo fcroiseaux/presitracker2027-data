@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:49:12Z",
+  "updatedAt": "2026-12-02T05:44:10Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -85190,6 +85190,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-02",
+      "text": "Aucun changement relevé. Recherche des nouveautés depuis la mise à jour du 1er décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion refusée par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lues la liste des candidats déclarés et potentiels de LCP (mise à jour le 1er décembre à 14 h 33, sans candidature, retrait ni investiture postérieurs au 30 novembre ; un titre non daté sur des départs dans l'équipe de campagne de Teddy Riner ne concerne pas son statut) et la page de Public Sénat sur les candidats déclarés (mise à jour le 14 octobre, 5 titres connexes datés du 30 novembre, aucun consacré à une candidature) ; la page du dossier « Présidentielle 2027 » de LCP n'a pas pu être ouverte. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Notices de la Commission des sondages : 1 notice en attente, n° 10405 « Pres IV IFOP 1er decembre » (Ifop pour LCI, Le Figaro et Sud Radio, terrain du 27 au 30 novembre 2026, 1 694 inscrits sur 1 820 personnes) : aucune enquête saisie ne correspond ; la notice n'a pas pu être ouverte ; la page de l'Ifop (« Baromètre de l'élection présidentielle – vague 8 », 1er décembre) et l'article de Sud Radio du 1er décembre ne donnent que des fourchettes et quelques scores isolés, sans la liste complète des candidats et des scores de chaque hypothèse ni les deux scores de chaque second tour, et aucun rapport complet de l'institut n'a été trouvé ; l'enquête n'est pas saisie. Sondages : aucune enquête ajoutée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois les 27 et 28 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Karim Bouamrane, Francis Lalanne, Anasse Kazib, Selma Labib, Nathalie Arthaud et Jean-François Legendre passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Vie de la campagne : aucun fait ajouté. Parrainages : aucun relevé nouveau. Rotation de la banque : aucun thème revu ce jour faute de mesure nouvelle. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-01",
       "text": "Ajout du sondage Cluster17 pour Politico (terrain du 24 au 26 novembre 2026, 1 534 inscrits sur 1 640 personnes, publié le 30 novembre), saisi d'après sa notice n° 10404 de la Commission des sondages : cinq hypothèses de premier tour, de 16, 13, 10 et 9 candidats, reprises une par une avec les scores publiés. Marine Tondelier, retirée le 30 novembre, figure dans les cinq hypothèses, le terrain étant antérieur à son retrait. La notice n° 10404 n'est plus en attente."
