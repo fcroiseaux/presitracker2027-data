@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T17:02:57Z",
+  "updatedAt": "2026-12-03T05:45:30Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6215,6 +6215,27 @@
       "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
       "date": "2026-11-30",
       "kind": "presse"
+    },
+    "lcp-2026-12-02-attal-jusqu-a-noel-primaire": {
+      "title": "\"Jusqu'à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+      "date": "2026-12-02",
+      "kind": "presse"
+    },
+    "yahoo-afp-2026-12-02-attal-temps-d-avance": {
+      "title": "Présidentielle : Attal veut donner \"un temps d'avance\" à la France et justifie les raisons de sa candidature",
+      "publisher": "Yahoo! Actualités (AFP)",
+      "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-dilemmes-gabriel-attal-005919087.html",
+      "date": "2026-12-02",
+      "kind": "presse"
+    },
+    "lagazettefrance-2026-11-26-lisnard-refuse-de-choisir": {
+      "title": "Lisnard refuse de choisir entre Philippe et Le Pen pour \"parler\" aux électeurs RN",
+      "publisher": "La Gazette France (AFP)",
+      "url": "https://www.lagazettefrance.fr/article/lisnard-refuse-de-choisir-entre-philippe-et-le-pen-pour-parler-aux-electeurs-rn",
+      "date": "2026-11-26",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -8221,7 +8242,8 @@
           "sourceIds": [
             "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
             "attalpresident-2026-09-29-assises-afer-epargne",
-            "attalpresident-2026-10-15-lettre-finances-publiques"
+            "attalpresident-2026-10-15-lettre-finances-publiques",
+            "yahoo-afp-2026-12-02-attal-temps-d-avance"
           ],
           "history": [
             {
@@ -9252,7 +9274,8 @@
           "firstSeen": "2026-09-29",
           "lastChanged": "2026-09-29",
           "sourceIds": [
-            "attalpresident-2026-09-29-assises-afer-epargne"
+            "attalpresident-2026-09-29-assises-afer-epargne",
+            "yahoo-afp-2026-12-02-attal-temps-d-avance"
           ],
           "history": [
             {
@@ -9642,14 +9665,15 @@
           "id": "attal-fis-suppression-csg",
           "themeKey": "fis",
           "subthemeKey": "fis-revenu",
-          "title": "Suppression de la CSG",
-          "detail": "Gabriel Attal propose de supprimer la CSG, lors du débat organisé par TF1 et LCI le 16 novembre 2026 dans un entrepôt des Restos du Cœur, selon Public Sénat (17 novembre 2026). La source ne précise ni les revenus concernés ni le calendrier.",
+          "title": "Suppression de la CSG pour une hausse de salaire jusqu’à 270 € nets par mois",
+          "detail": "Gabriel Attal propose de supprimer la CSG, lors du débat organisé par TF1 et LCI le 16 novembre 2026 dans un entrepôt des Restos du Cœur, selon Public Sénat (17 novembre 2026). Lors de la présentation de son projet à Paris le 2 décembre 2026, il présente cette suppression comme une hausse de salaire pouvant aller « jusqu'à 270 euros net par mois », selon l'AFP. Les sources ne précisent pas le calendrier.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-11-17",
-          "lastChanged": "2026-11-17",
+          "lastChanged": "2026-12-03",
           "sourceIds": [
-            "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite"
+            "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite",
+            "yahoo-afp-2026-12-02-attal-temps-d-avance"
           ],
           "history": [
             {
@@ -9657,6 +9681,16 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite"
+              ]
+            },
+            {
+              "date": "2026-12-03",
+              "type": "modification",
+              "before": "Suppression de la CSG, sans montant précisé",
+              "after": "Suppression de la CSG pour une hausse de salaire jusqu’à 270 € nets par mois",
+              "note": "Montant de la hausse de salaire précisé lors de la présentation du projet du 2 décembre 2026, selon l'AFP.",
+              "sourceIds": [
+                "yahoo-afp-2026-12-02-attal-temps-d-avance"
               ]
             }
           ]
@@ -9672,7 +9706,8 @@
           "firstSeen": "2026-11-17",
           "lastChanged": "2026-11-17",
           "sourceIds": [
-            "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite"
+            "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite",
+            "yahoo-afp-2026-12-02-attal-temps-d-avance"
           ],
           "history": [
             {
@@ -9680,6 +9715,29 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-lecture-maternelle",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Apprentissage de la lecture dès la maternelle",
+          "detail": "Gabriel Attal propose l'apprentissage de la lecture dès la maternelle, selon une dépêche de l'AFP consacrée à la présentation de son projet à Paris le 2 décembre 2026. La source ne précise ni les modalités ni le calendrier.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-02",
+          "lastChanged": "2026-12-02",
+          "sourceIds": [
+            "yahoo-afp-2026-12-02-attal-temps-d-avance"
+          ],
+          "history": [
+            {
+              "date": "2026-12-02",
+              "type": "ajout",
+              "sourceIds": [
+                "yahoo-afp-2026-12-02-attal-temps-d-avance"
               ]
             }
           ]
@@ -61480,13 +61538,15 @@
             "note": "Propose de baisser les cotisations salariales pour augmenter le salaire net.",
             "measureIds": [
               "attal-eco-choc-salarial",
-              "attal-fis-baisse-cotisations-salariales"
+              "attal-fis-baisse-cotisations-salariales",
+              "attal-fis-suppression-csg"
             ],
             "sourceIds": [
               "franceinfo-2025-06-29-attal-retraites-sans-age-legal",
               "attalpresident-nd-programme-de-gabriel-attal-travail-et",
               "attalpresident-2026-09-29-logement-batiment-batimat",
-              "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc"
+              "acteurspublics-2026-07-03-gabriel-attal-propose-100-000-fonc",
+              "yahoo-afp-2026-12-02-attal-temps-d-avance"
             ]
           },
           "lisnard": {
@@ -85661,9 +85721,39 @@
       "sourceIds": [
         "lcp-2026-11-30-tondelier-accord-lfi"
       ]
+    },
+    {
+      "id": "evt-lisnard-declaration-2026-11-26",
+      "date": "2026-11-26",
+      "type": "declaration",
+      "candidateIds": [
+        "lisnard"
+      ],
+      "text": "Sur France Inter, refuse de se prononcer sur un éventuel second tour opposant Marine Le Pen à Édouard Philippe, selon l'AFP reprise par La Gazette France.",
+      "quote": "« Il y a 35% aujourd'hui de personnes qui votent Marine Le Pen. »",
+      "sourceIds": [
+        "lagazettefrance-2026-11-26-lisnard-refuse-de-choisir"
+      ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-12-02",
+      "date": "2026-12-02",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "Lors de la présentation de son projet à Paris, se prononce sur le mode de départage des candidats ne soutenant ni le RN ni LFI, selon LCP.",
+      "quote": "« Je crois qu'on a jusqu'à Noël pour décider d'un mode de départage »",
+      "sourceIds": [
+        "lcp-2026-12-02-attal-jusqu-a-noel-primaire"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-03",
+      "text": "Recherche des nouveautés depuis la mise à jour du 2 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; a été lue la liste des candidats déclarés et potentiels de LCP (mise à jour le 1er décembre à 14 h 33, sans candidature, retrait ni investiture datés des 1er au 3 décembre) ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Signal écarté : Gabriel Attal a déclaré le 2 décembre mener sa campagne « jusqu'à son terme » ; son statut de candidat déclaré est inchangé. Notices de la Commission des sondages : la notice n° 10406 (« Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre », OpinionWay pour RCF-La Vie, terrain des 25 et 26 novembre 2026, 912 inscrits sur 1 020 personnes) a le même institut, les mêmes dates de terrain et les mêmes effectifs que l'enquête OpinionWay pour CNews déjà saisie avec la notice n° 10400 ; le format ne prévoyant qu'une notice par fiche, la notice n° 10400 est conservée et aucune enquête n'est ajoutée ; la notice n° 10406 n'a pas pu être ouverte, pas plus que l'article de RCF sur ce baromètre. Aucune notice en attente. Sondages : aucune enquête ajoutée. Mesures : Gabriel Attal, d'après la dépêche de l'AFP du 2 décembre sur la présentation à Paris de son projet (livret de 74 propositions, dont le document n'a pas été trouvé) : 1 mesure ajoutée (apprentissage de la lecture dès la maternelle), 1 mesure modifiée (suppression de la CSG, désormais présentée comme une hausse de salaire jusqu'à 270 € nets par mois) ; la dépêche est ajoutée en confirmation à 3 mesures déjà saisies (150 Md€ d'économies, plan d'épargne retraite de 1 000 € pour chaque enfant, banque nationale pour le logement). Questionnaire : la mesure modifiée sur la CSG est ajoutée à la position déjà renseignée de Gabriel Attal sur la baisse des prélèvements salariaux (valeur inchangée). Vie de la campagne : 2 déclarations ajoutées, Gabriel Attal (2 décembre, LCP, sur le mode de départage avant Noël) et David Lisnard (26 novembre, France Inter, rapporté par l'AFP). Parrainages : aucun relevé nouveau. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois avant le 29 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Rémi Revillon d'Apreval et Philippe Herlin passés en revue sans mesure nouvelle (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés) ; Édouard Philippe passé en revue sans mesure nouvelle (les articles trouvés portent sur la présentation du 18 novembre, déjà exploitée) ; David Lisnard passé en revue sans mesure nouvelle (voir ci-dessus) ; Gabriel Attal (voir ci-dessus). Rotation de la banque : thèmes fiscalité et éducation passés en revue à partir des mesures ajoutées ou modifiées ce jour, sans position nouvelle justifiée. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-02",
       "text": "Juan Branco : corrections de rédaction sur trois mesures, à la suite d’un message de l’équipe de campagne du 2 décembre 2026, vérifiées sur le texte publié du projet « La Voie » (ruches.org/le-projet). Les dépassements d’honoraires font l’objet d’une mesure distincte (encadrement renforcé et référendum sur leur suppression) et ne figurent plus dans la mesure sur la sécurité sociale intégrale. La mesure sur la recherche porte sur la hausse immédiate de 30 % des budgets des universités et de la recherche publiques, financée par la suppression du crédit d’impôt recherche ; le doublement du budget du CNRS y est mentionné comme l’un de ses moyens. Le libellé de la mesure sur le SMIC précise la déconcentration de sa fixation et le seuil national de 1 500 euros nets. Ces corrections ne sont pas des changements de position du candidat."
