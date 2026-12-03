@@ -2,6 +2,19 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10406,
+      "title": "Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre",
+      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "RCF-La Vie"
+      ],
+      "fieldworkStart": "2026-11-25",
+      "fieldworkEnd": "2026-11-26",
+      "sampleRegistered": 912,
+      "sampleTotal": 1020
+    },
+    {
       "number": 10405,
       "title": "Pres IV IFOP 1er decembre",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
