@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T05:45:30Z",
+  "updatedAt": "2026-12-03T06:36:33Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -84049,6 +84049,86 @@
           ]
         }
       ]
+    },
+    {
+      "id": "opinionway-2026-12-02-rcf-la-vie",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "RCF-La Vie"
+      ],
+      "fieldworkStart": "2026-11-25",
+      "fieldworkEnd": "2026-11-26",
+      "publishedAt": "2026-12-02",
+      "population": "Échantillon de 912 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 020 personnes représentatif de la population française âgée de 18 ans et plus ; intentions de vote calculées sur les 632 personnes certaines d'aller voter (note 9 ou 10)",
+      "sampleSize": 1020,
+      "method": "Questionnaire auto-administré en ligne (CAWI), méthode des quotas (sexe, âge, catégorie socioprofessionnelle, catégorie d'agglomération, région de résidence) ; redressement sociodémographique et sur les votes au premier tour de la présidentielle 2022 et des législatives 2024",
+      "margin": "Entre 1,4 et 3,2 points pour 912 personnes, entre 1,7 et 3,9 points pour 632 personnes (niveau de confiance de 95 %)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse unique (baromètre de l'élection, vague 1)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 11
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -85750,6 +85830,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-03",
+      "text": "Sondages : 1 enquête ajoutée, OpinionWay pour RCF-La Vie (baromètre de l'élection présidentielle 2027, vague 1, terrain des 25 et 26 novembre 2026, 912 inscrits sur 1 020 personnes, notice n° 10406 publiée le 2 décembre), premier tour, une hypothèse. Correction du rapprochement fait ce matin : la notice n° 10406, lue ce jour, partage le terrain et les effectifs de l'enquête OpinionWay pour CNews (notice n° 10400) mais publie une autre liste de candidats (sans Karim Bouamrane) et des scores différents ; elle est donc saisie comme une enquête distincte."
+    },
     {
       "date": "2026-12-03",
       "text": "Recherche des nouveautés depuis la mise à jour du 2 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; a été lue la liste des candidats déclarés et potentiels de LCP (mise à jour le 1er décembre à 14 h 33, sans candidature, retrait ni investiture datés des 1er au 3 décembre) ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Signal écarté : Gabriel Attal a déclaré le 2 décembre mener sa campagne « jusqu'à son terme » ; son statut de candidat déclaré est inchangé. Notices de la Commission des sondages : la notice n° 10406 (« Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre », OpinionWay pour RCF-La Vie, terrain des 25 et 26 novembre 2026, 912 inscrits sur 1 020 personnes) a le même institut, les mêmes dates de terrain et les mêmes effectifs que l'enquête OpinionWay pour CNews déjà saisie avec la notice n° 10400 ; le format ne prévoyant qu'une notice par fiche, la notice n° 10400 est conservée et aucune enquête n'est ajoutée ; la notice n° 10406 n'a pas pu être ouverte, pas plus que l'article de RCF sur ce baromètre. Aucune notice en attente. Sondages : aucune enquête ajoutée. Mesures : Gabriel Attal, d'après la dépêche de l'AFP du 2 décembre sur la présentation à Paris de son projet (livret de 74 propositions, dont le document n'a pas été trouvé) : 1 mesure ajoutée (apprentissage de la lecture dès la maternelle), 1 mesure modifiée (suppression de la CSG, désormais présentée comme une hausse de salaire jusqu'à 270 € nets par mois) ; la dépêche est ajoutée en confirmation à 3 mesures déjà saisies (150 Md€ d'économies, plan d'épargne retraite de 1 000 € pour chaque enfant, banque nationale pour le logement). Questionnaire : la mesure modifiée sur la CSG est ajoutée à la position déjà renseignée de Gabriel Attal sur la baisse des prélèvements salariaux (valeur inchangée). Vie de la campagne : 2 déclarations ajoutées, Gabriel Attal (2 décembre, LCP, sur le mode de départage avant Noël) et David Lisnard (26 novembre, France Inter, rapporté par l'AFP). Parrainages : aucun relevé nouveau. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois avant le 29 novembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Rémi Revillon d'Apreval et Philippe Herlin passés en revue sans mesure nouvelle (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés) ; Édouard Philippe passé en revue sans mesure nouvelle (les articles trouvés portent sur la présentation du 18 novembre, déjà exploitée) ; David Lisnard passé en revue sans mesure nouvelle (voir ci-dessus) ; Gabriel Attal (voir ci-dessus). Rotation de la banque : thèmes fiscalité et éducation passés en revue à partir des mesures ajoutées ou modifiées ce jour, sans position nouvelle justifiée. Aucun changement de statut ni aucune échéance modifiés."
