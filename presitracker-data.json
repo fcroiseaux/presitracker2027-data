@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T06:36:33Z",
+  "updatedAt": "2026-12-04T05:45:49Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6235,6 +6235,27 @@
       "publisher": "La Gazette France (AFP)",
       "url": "https://www.lagazettefrance.fr/article/lisnard-refuse-de-choisir-entre-philippe-et-le-pen-pour-parler-aux-electeurs-rn",
       "date": "2026-11-26",
+      "kind": "presse"
+    },
+    "lagazettefrance-2026-11-26-zemmour-derniere-campagne": {
+      "title": "Présidentielle : \"c'est ma dernière campagne\", annonce Zemmour",
+      "publisher": "La Gazette France (AFP)",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-c-est-ma-derniere-campagne-annonce-zemmour",
+      "date": "2026-11-26",
+      "kind": "presse"
+    },
+    "euronews-2026-11-26-glucksmann-destin-europe": {
+      "title": "2027 : pour Raphaël Glucksmann, le choix des Français déterminera le destin de l'Europe",
+      "publisher": "Euronews",
+      "url": "https://fr.euronews.com/2026/11/26/presidentielle-de-2027-pour-glucksmann-le-choix-des-francais-determinera-le-destin-de-leur",
+      "date": "2026-11-26",
+      "kind": "presse"
+    },
+    "lagazettefrance-2026-12-01-roussel-electeurs-rn": {
+      "title": "Présidentielle : \"Sans les juger\", Roussel cherche à convaincre les électeurs qui voteraient RN",
+      "publisher": "La Gazette France (AFP)",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-sans-les-juger-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn",
+      "date": "2026-12-01",
       "kind": "presse"
     }
   },
@@ -18585,7 +18606,8 @@
           "firstSeen": "2026-10-09",
           "lastChanged": "2026-10-09",
           "sourceIds": [
-            "lcp-2026-10-09-glucksmann-faure-royal-maurel-guedj-quelles"
+            "lcp-2026-10-09-glucksmann-faure-royal-maurel-guedj-quelles",
+            "euronews-2026-11-26-glucksmann-destin-europe"
           ],
           "history": [
             {
@@ -48321,7 +48343,8 @@
           "firstSeen": "2026-09-15",
           "lastChanged": "2026-09-15",
           "sourceIds": [
-            "pcf-2026-09-15-fete-de-l-humanite-2026-discours"
+            "pcf-2026-09-15-fete-de-l-humanite-2026-discours",
+            "lagazettefrance-2026-12-01-roussel-electeurs-rn"
           ],
           "history": [
             {
@@ -57660,7 +57683,17 @@
           ]
         }
       ],
-      "websiteUrl": "https://www.ericzemmour.fr/"
+      "websiteUrl": "https://www.ericzemmour.fr/",
+      "sponsorships": [
+        {
+          "date": "2026-11-26",
+          "count": 300,
+          "kind": "annonce",
+          "sourceIds": [
+            "lagazettefrance-2026-11-26-zemmour-derniere-campagne"
+          ]
+        }
+      ]
     }
   ],
   "questionnaire": {
@@ -85827,9 +85860,39 @@
       "sourceIds": [
         "lcp-2026-12-02-attal-jusqu-a-noel-primaire"
       ]
+    },
+    {
+      "id": "evt-glucksmann-declaration-2026-11-25",
+      "date": "2026-11-25",
+      "type": "declaration",
+      "candidateIds": [
+        "glucksmann"
+      ],
+      "text": "En marge du congrès des maires à Paris, se prononce auprès d'Euronews sur l'enjeu européen de l'élection.",
+      "quote": "« Le seul obstacle à ce partage du monde, c'est une Europe puissante, indépendante et libre »",
+      "sourceIds": [
+        "euronews-2026-11-26-glucksmann-destin-europe"
+      ]
+    },
+    {
+      "id": "evt-zemmour-declaration-2026-11-26",
+      "date": "2026-11-26",
+      "type": "declaration",
+      "candidateIds": [
+        "zemmour"
+      ],
+      "text": "Sur CNews, annonce que la campagne présidentielle de 2027 sera sa dernière.",
+      "quote": "« Moi, de toute façon, c'est ma dernière campagne »",
+      "sourceIds": [
+        "lagazettefrance-2026-11-26-zemmour-derniere-campagne"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-04",
+      "text": "Recherche des nouveautés depuis la mise à jour du 3 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; a été lue la liste des candidats déclarés et potentiels de LCP (mise à jour le 3 décembre à 9 h 19), qui ne rapporte aucune candidature, aucun retrait ni aucune investiture datés des 2 au 4 décembre ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Signaux écartés : un article de franceinfo titré sur le refus par Édouard Philippe de l'hypothèse d'un retrait (statut de candidat déclaré inchangé ; la page n'a pas pu être ouverte) ; deux articles d'Europe 1 apparus dans les recherches sur Jean Lassalle et Matthieu Pigasse n'ont pas pu être ouverts. Notices de la Commission des sondages : toutes les notices de numéro supérieur à 10392 relevées dans notices-commission.json (relevé du 3 décembre) sont déjà rapprochées d'une enquête saisie ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Parrainages : Éric Zemmour, premier relevé (annonce de « 300, 350 » promesses sur CNews le 26 novembre, rapportée par l'AFP ; saisi à 300, le plus petit nombre cité). Vie de la campagne : 2 déclarations ajoutées, Raphaël Glucksmann (25 novembre, auprès d'Euronews, sur l'enjeu européen de l'élection) et Éric Zemmour (26 novembre, CNews, sur sa candidature). Mesures : aucune mesure ajoutée, modifiée ou abandonnée ; l'article d'Euronews du 26 novembre est ajouté en confirmation à la mesure de Raphaël Glucksmann sur la saisie des avoirs russes, et la dépêche de l'AFP du 1er décembre sur la lettre ouverte de Fabien Roussel, où il réaffirme son soutien au développement du nucléaire, est ajoutée en confirmation à sa mesure sur le nucléaire et les renouvelables ; les propos de Fabien Roussel sur CNews/Europe 1 rapportés par cette dépêche ne sont pas saisis comme déclaration, faute de date. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois avant le 1er décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Natacha Polony, Gilles Platret, David Saforcada, Erwan Rohou et Bruno Retailleau passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; l'article de RCF sur le lancement de campagne du Mouvement écologiste indépendant n'a pas pu être ouvert) ; Éric Zemmour, Raphaël Glucksmann et Fabien Roussel (voir ci-dessus). Rotation de la banque : thèmes Europe et écologie et énergie passés en revue à partir des sources confirmées ce jour, sans position nouvelle justifiée. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-03",
       "text": "Sondages : 1 enquête ajoutée, OpinionWay pour RCF-La Vie (baromètre de l'élection présidentielle 2027, vague 1, terrain des 25 et 26 novembre 2026, 912 inscrits sur 1 020 personnes, notice n° 10406 publiée le 2 décembre), premier tour, une hypothèse. Correction du rapprochement fait ce matin : la notice n° 10406, lue ce jour, partage le terrain et les effectifs de l'enquête OpinionWay pour CNews (notice n° 10400) mais publie une autre liste de candidats (sans Karim Bouamrane) et des scores différents ; elle est donc saisie comme une enquête distincte."
