@@ -119,7 +119,7 @@ async function resolvePdf(path) {
 const page = await fetch(`${ORIGIN}/notices/`);
 if (!page.ok) throw new Error(`Page des notices : HTTP ${page.status}`);
 const html = await page.text();
-const links = [...html.matchAll(/href="(\/notices\/medias\/fichiers\/add\/\d+)"[^>]*>([^<]+)</g)].map((m) => ({ path: m[1], text: decode(m[2]) }));
+const links = [...html.matchAll(/href="(\/medias\/fichiers\/add\/\d+)"[^>]*>([^<]+)</g)].map((m) => ({ path: m[1], text: decode(m[2]) }));
 if (links.length < MIN_LINKS) throw new Error(`Seulement ${links.length} notices lues : structure de la page à vérifier`);
 
 const known = new Map(existsSync(OUTPUT) ? JSON.parse(readFileSync(OUTPUT, "utf8")).notices.map((n) => [n.number, n]) : []);
