@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T05:45:49Z",
+  "updatedAt": "2026-12-05T05:39:21Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6257,6 +6257,13 @@
       "url": "https://www.lagazettefrance.fr/article/presidentielle-sans-les-juger-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn",
       "date": "2026-12-01",
       "kind": "presse"
+    },
+    "lcp-2026-12-03-bouamrane-retire-candidature-glucksmann": {
+      "title": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+      "date": "2026-12-03",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -11203,11 +11210,10 @@
       "sortName": "bouamrane",
       "party": "La France humaine et forte",
       "partyShort": "FHuF",
-      "status": "declare",
-      "statusDate": "2026-06-09",
+      "status": "retire",
+      "statusDate": "2026-12-03",
       "statusSourceIds": [
-        "lcp-2026-06-09-presidentielle-2027-qui-est-karim-bouamrane",
-        "karimbouamrane2027-nd-karim-bouamrane-2027-la-france-humaine"
+        "lcp-2026-12-03-bouamrane-retire-candidature-glucksmann"
       ],
       "statusHistory": [
         {
@@ -11216,6 +11222,14 @@
           "note": "Candidature annoncée sur France Inter (« Moi, Karim Bouamrane, je suis candidat pour la prochaine élection présidentielle »).",
           "sourceIds": [
             "lcp-2026-06-09-presidentielle-2027-qui-est-karim-bouamrane"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "status": "retire",
+          "note": "Annonce sur BFMTV qu'il se retire de la course à l'Élysée au profit de Raphaël Glucksmann.",
+          "sourceIds": [
+            "lcp-2026-12-03-bouamrane-retire-candidature-glucksmann"
           ]
         }
       ],
@@ -85886,9 +85900,40 @@
       "sourceIds": [
         "lagazettefrance-2026-11-26-zemmour-derniere-campagne"
       ]
+    },
+    {
+      "id": "evt-bouamrane-retrait-2026-12-03",
+      "date": "2026-12-03",
+      "type": "retrait",
+      "candidateIds": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "text": "Annonce sur BFMTV le retrait de sa candidature à l'élection présidentielle au profit de Raphaël Glucksmann, selon LCP.",
+      "sourceIds": [
+        "lcp-2026-12-03-bouamrane-retire-candidature-glucksmann"
+      ]
+    },
+    {
+      "id": "evt-bouamrane-ralliement-2026-12-03",
+      "date": "2026-12-03",
+      "type": "ralliement",
+      "candidateIds": [
+        "bouamrane",
+        "glucksmann"
+      ],
+      "text": "Annonce son soutien à Raphaël Glucksmann sur BFMTV, rapporté par LCP.",
+      "quote": "« Aujourd'hui, force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est [lui] »",
+      "sourceIds": [
+        "lcp-2026-12-03-bouamrane-retire-candidature-glucksmann"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-05",
+      "text": "Recherche des nouveautés depuis la mise à jour du 4 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lues la liste des candidats déclarés et potentiels de LCP (mise à jour le 3 décembre à 9 h 19, sans candidature, retrait ni investiture datés des 3 au 5 décembre) et, pour repérage, la liste d'un site agrégateur mise à jour le 4 décembre, qui signalait le retrait de Karim Bouamrane. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Changement de statut : Karim Bouamrane, retiré le 3 décembre (annonce sur BFMTV de son retrait au profit de Raphaël Glucksmann, rapportée par LCP le même jour) ; ce retrait n'avait pas été relevé dans la mise à jour du 4 décembre. Signaux écartés : la liste de l'agrégateur range Xavier Bertrand et Bernard Cazeneuve parmi les candidats déclarés, mais aucune source conforme lue ce jour ne rapporte de déclaration formelle nouvelle (pour Bernard Cazeneuve, un article d'info.fr du 29 avril cite seulement « Je suis prêt à être candidat en 2027 ») : statuts de pressentis inchangés ; la même liste cite Serge Tinland et Fabien Verdier, pour lesquels aucune source conforme n'a été trouvée ce jour ; un article d'Europe 1 apparu dans les recherches sur Jean Lassalle et Matthieu Pigasse et un direct de CNews du 4 décembre sur un débat entre cinq candidats au sommet Adopt AI n'ont pas pu être ouverts. Notices de la Commission des sondages : toutes les notices de numéro supérieur à 10392 relevées dans notices-commission.json sont déjà rapprochées d'une enquête saisie ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée (les articles de Sud Radio du 2 décembre et de Public Sénat du 4 novembre portent sur des enquêtes Ifop déjà saisies). Vie de la campagne : 2 faits ajoutés, retrait et ralliement de Karim Bouamrane à Raphaël Glucksmann (3 décembre). Parrainages : aucun relevé nouveau. Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois avant le 2 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Dominique de Villepin, Marine Le Pen et Nicolas Dupont-Aignan passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Jean-Luc Mélenchon : meeting au Havre annoncé pour le 5 décembre par sa page de campagne, sans mesure nouvelle à cette date. Rotation de la banque : aucun thème passé en revue faute de source nouvelle. Aucune échéance modifiée."
+    },
     {
       "date": "2026-12-04",
       "text": "Recherche des nouveautés depuis la mise à jour du 3 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; a été lue la liste des candidats déclarés et potentiels de LCP (mise à jour le 3 décembre à 9 h 19), qui ne rapporte aucune candidature, aucun retrait ni aucune investiture datés des 2 au 4 décembre ; la recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Signaux écartés : un article de franceinfo titré sur le refus par Édouard Philippe de l'hypothèse d'un retrait (statut de candidat déclaré inchangé ; la page n'a pas pu être ouverte) ; deux articles d'Europe 1 apparus dans les recherches sur Jean Lassalle et Matthieu Pigasse n'ont pas pu être ouverts. Notices de la Commission des sondages : toutes les notices de numéro supérieur à 10392 relevées dans notices-commission.json (relevé du 3 décembre) sont déjà rapprochées d'une enquête saisie ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée. Parrainages : Éric Zemmour, premier relevé (annonce de « 300, 350 » promesses sur CNews le 26 novembre, rapportée par l'AFP ; saisi à 300, le plus petit nombre cité). Vie de la campagne : 2 déclarations ajoutées, Raphaël Glucksmann (25 novembre, auprès d'Euronews, sur l'enjeu européen de l'élection) et Éric Zemmour (26 novembre, CNews, sur sa candidature). Mesures : aucune mesure ajoutée, modifiée ou abandonnée ; l'article d'Euronews du 26 novembre est ajouté en confirmation à la mesure de Raphaël Glucksmann sur la saisie des avoirs russes, et la dépêche de l'AFP du 1er décembre sur la lettre ouverte de Fabien Roussel, où il réaffirme son soutien au développement du nucléaire, est ajoutée en confirmation à sa mesure sur le nucléaire et les renouvelables ; les propos de Fabien Roussel sur CNews/Europe 1 rapportés par cette dépêche ne sont pas saisis comme déclaration, faute de date. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois avant le 1er décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Natacha Polony, Gilles Platret, David Saforcada, Erwan Rohou et Bruno Retailleau passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; l'article de RCF sur le lancement de campagne du Mouvement écologiste indépendant n'a pas pu être ouvert) ; Éric Zemmour, Raphaël Glucksmann et Fabien Roussel (voir ci-dessus). Rotation de la banque : thèmes Europe et écologie et énergie passés en revue à partir des sources confirmées ce jour, sans position nouvelle justifiée. Aucun changement de statut ni aucune échéance modifiés."
