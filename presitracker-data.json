@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T05:39:21Z",
+  "updatedAt": "2026-12-06T05:44:32Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6263,6 +6263,13 @@
       "publisher": "LCP",
       "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
       "date": "2026-12-03",
+      "kind": "presse"
+    },
+    "boursorama-2026-12-05-melenchon-havre-etrille-philippe-lisnard": {
+      "title": "Au Havre, Mélenchon étrille Philippe... et Lisnard",
+      "publisher": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/au-havre-melenchon-etrille-philippe-et-lisnard-561488b59ba63ecbedad831d053e237d",
+      "date": "2026-12-05",
       "kind": "presse"
     }
   },
@@ -85927,9 +85934,26 @@
       "sourceIds": [
         "lcp-2026-12-03-bouamrane-retire-candidature-glucksmann"
       ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-05",
+      "date": "2026-12-05",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Lors de son meeting au Havre, appelle ses militants à se mobiliser pour l'élection, selon l'AFP.",
+      "quote": "« Je vous appelle à entrer en état d'alerte électorale »",
+      "sourceIds": [
+        "boursorama-2026-12-05-melenchon-havre-etrille-philippe-lisnard"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-06",
+      "text": "Recherche des nouveautés depuis la mise à jour du 5 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; la liste des candidats déclarés et potentiels de LCP n'a pas pu être ouverte ; une recherche générale sur les candidatures et les retraits de décembre n'a fait apparaître que le retrait de Karim Bouamrane, déjà saisi. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés. Signal écarté : un article de Public Sénat titré sur l'intention de Jean Lassalle de « se retirer » date du 15 mars 2022 et concerne l'élection de 2022 ; statut de pressenti inchangé. Notices de la Commission des sondages : notices-commission.json (relevé du 3 décembre) ne contient aucune notice de numéro supérieur à 10392 non rapprochée ; aucune notice en attente. Sondages : aucune enquête ajoutée. Un rapport de Toluna Harris Interactive pour M6, RTL et L'Express (baromètre, vague 11, terrain des 2 et 3 décembre 2026) a été trouvé sur le site de l'institut, mais il porte la date du 7 décembre 2026, postérieure à ce jour, et ni notice de la Commission des sondages ni publication par les commanditaires n'a été trouvée : il n'est pas saisi et le sera après sa publication. Vie de la campagne : 1 déclaration ajoutée, Jean-Luc Mélenchon (5 décembre, meeting au Havre, rapporté par l'AFP). Signal écarté : une déclaration de Marine Le Pen du 5 décembre sur David Lisnard n'est connue que par des titres et des sites de reprise, la page de franceinfo n'ayant pas pu être ouverte : non publiée faute de citation vérifiée. Parrainages : aucun relevé nouveau. Mesures : aucune mesure ajoutée, modifiée ou abandonnée ; la dépêche de l'AFP sur le meeting du Havre ne rapporte aucune proposition chiffrée de Jean-Luc Mélenchon. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 2 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Anasse Kazib, Selma Labib, Nathalie Arthaud et Jean-François Legendre passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés) ; Jean-Luc Mélenchon (voir ci-dessus). Rotation de la banque : aucun thème passé en revue faute de source nouvelle. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-05",
       "text": "Recherche des nouveautés depuis la mise à jour du 4 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; ont été lues la liste des candidats déclarés et potentiels de LCP (mise à jour le 3 décembre à 9 h 19, sans candidature, retrait ni investiture datés des 3 au 5 décembre) et, pour repérage, la liste d'un site agrégateur mise à jour le 4 décembre, qui signalait le retrait de Karim Bouamrane. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ont été trouvés. Changement de statut : Karim Bouamrane, retiré le 3 décembre (annonce sur BFMTV de son retrait au profit de Raphaël Glucksmann, rapportée par LCP le même jour) ; ce retrait n'avait pas été relevé dans la mise à jour du 4 décembre. Signaux écartés : la liste de l'agrégateur range Xavier Bertrand et Bernard Cazeneuve parmi les candidats déclarés, mais aucune source conforme lue ce jour ne rapporte de déclaration formelle nouvelle (pour Bernard Cazeneuve, un article d'info.fr du 29 avril cite seulement « Je suis prêt à être candidat en 2027 ») : statuts de pressentis inchangés ; la même liste cite Serge Tinland et Fabien Verdier, pour lesquels aucune source conforme n'a été trouvée ce jour ; un article d'Europe 1 apparu dans les recherches sur Jean Lassalle et Matthieu Pigasse et un direct de CNews du 4 décembre sur un débat entre cinq candidats au sommet Adopt AI n'ont pas pu être ouverts. Notices de la Commission des sondages : toutes les notices de numéro supérieur à 10392 relevées dans notices-commission.json sont déjà rapprochées d'une enquête saisie ; aucune notice en attente. Sondages : aucune enquête nouvelle trouvée (les articles de Sud Radio du 2 décembre et de Public Sénat du 4 novembre portent sur des enquêtes Ifop déjà saisies). Vie de la campagne : 2 faits ajoutés, retrait et ralliement de Karim Bouamrane à Raphaël Glucksmann (3 décembre). Parrainages : aucun relevé nouveau. Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois avant le 2 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Dominique de Villepin, Marine Le Pen et Nicolas Dupont-Aignan passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Jean-Luc Mélenchon : meeting au Havre annoncé pour le 5 décembre par sa page de campagne, sans mesure nouvelle à cette date. Rotation de la banque : aucun thème passé en revue faute de source nouvelle. Aucune échéance modifiée."
