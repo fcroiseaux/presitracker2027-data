@@ -2,6 +2,21 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10414,
+      "title": "Pres IV TOLUNA HARRIS INTERACTIVE RTL 6 decembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "sampleRegistered": 2103,
+      "sampleTotal": 2435
+    },
+    {
       "number": 10406,
       "title": "Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
