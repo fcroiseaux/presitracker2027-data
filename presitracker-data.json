@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T05:44:32Z",
+  "updatedAt": "2026-12-07T05:47:56Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6270,6 +6270,13 @@
       "publisher": "Boursorama (AFP)",
       "url": "https://www.boursorama.com/actualite-economique/actualites/au-havre-melenchon-etrille-philippe-et-lisnard-561488b59ba63ecbedad831d053e237d",
       "date": "2026-12-05",
+      "kind": "presse"
+    },
+    "boursedirect-2026-12-04-roussel-ne-veut-rien-lacher": {
+      "title": "Présidentielle : en manque de dynamique, Fabien Roussel ne veut rien lâcher",
+      "publisher": "Bourse Direct (AFP)",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/presidentielle-en-manque-de-dynamique-fabien-roussel-ne-veut-rien-lacher-afp-9089bebdc48c5045527092d0a636821faf04340c",
+      "date": "2026-12-04",
       "kind": "presse"
     }
   },
@@ -84183,6 +84190,420 @@
           ]
         }
       ]
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-03",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "population": "Échantillon de 2 103 personnes inscrites sur les listes électorales, issu d'un échantillon de 2 435 personnes représentatif de la population française âgée de 18 ans et plus",
+      "sampleSize": 2435,
+      "method": "Méthode des quotas et redressement (sexe, âge, CSP, région, comportement électoral antérieur) ; questionnaire en ligne",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "reportUrl": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+      "margin": "Entre 1,4 et 2,9 points au 1er tour",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse Gabriel Attal, Édouard Philippe et Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 9
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse Gabriel Attal et Édouard Philippe",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse Édouard Philippe candidat unique du centre et Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Hypothèse Édouard Philippe candidat unique du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Hypothèse Gabriel Attal candidat unique du centre et Marine Tondelier",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h6",
+          "label": "Hypothèse Gabriel Attal candidat unique du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-03-t2",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "population": "Échantillon de 2 103 personnes inscrites sur les listes électorales, issu d'un échantillon de 2 435 personnes représentatif de la population française âgée de 18 ans et plus",
+      "sampleSize": 2435,
+      "method": "Méthode des quotas et redressement (sexe, âge, CSP, région, comportement électoral antérieur) ; questionnaire en ligne",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "reportUrl": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+      "margin": "Entre 2,9 et 3,1 points au 2nd tour",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse Marine Le Pen et Jean-Luc Mélenchon",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 31
+            },
+            {
+              "candidateId": "lepen",
+              "value": 69
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse Marine Le Pen et David Lisnard",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 50
+            },
+            {
+              "candidateId": "lepen",
+              "value": 50
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -85947,9 +86368,26 @@
       "sourceIds": [
         "boursorama-2026-12-05-melenchon-havre-etrille-philippe-lisnard"
       ]
+    },
+    {
+      "id": "evt-roussel-declaration-2026-12-03",
+      "date": "2026-12-03",
+      "type": "declaration",
+      "candidateIds": [
+        "roussel"
+      ],
+      "text": "Dans un entretien sur France 2, se prononce sur le maintien de sa candidature, selon l'AFP.",
+      "quote": "« On ne se présente pas à une élection présidentielle à partir de 10% dans les sondages »",
+      "sourceIds": [
+        "boursedirect-2026-12-04-roussel-ne-veut-rien-lacher"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-07",
+      "text": "Recherche des nouveautés depuis la mise à jour du 6 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; des recherches générales sur les candidatures, retraits et ralliements de décembre n'ont fait apparaître que des faits déjà saisis (retrait de Karim Bouamrane). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signal écarté : des titres d'Europe 1 et d'Orange Actualités (17 juillet 2026) indiquent que Bernard Cazeneuve « annonce sa candidature » dans un entretien au Parisien du 16 juillet (« C'est donc par un contrat qui me lie aux Français que je présente ma candidature »), mais Public Sénat écrit le 17 juillet qu'il l'a fait « sans se déclarer officiellement candidat » et qualifie sa réponse sur la date de sa candidature d'« alambiquée » ; faute de concordance entre les sources, son statut de pressenti est inchangé et sera réexaminé. Notices de la Commission des sondages : la notice n° 10414 (Toluna Harris Interactive pour M6, RTL et L'Express, terrain des 2 et 3 décembre) a été rapprochée de l'enquête ajoutée ce jour ; aucune notice en attente. Sondages : 1 enquête ajoutée, Toluna Harris Interactive pour M6, RTL et L'Express (baromètre, vague 11, terrain des 2 et 3 décembre 2026, 2 103 inscrits issus d'un échantillon de 2 435 personnes, publiée le 6 décembre) : six hypothèses de premier tour et deux de second tour (Marine Le Pen face à Jean-Luc Mélenchon, Marine Le Pen face à David Lisnard), saisies d'après le rapport de l'institut ; les scores, lus dans l'ordre des tableaux du rapport, ont été contrôlés par les sommes, par les évolutions publiées par rapport à la vague du 18-19 novembre et par les chiffres repris par BFMTV (via Yahoo Actualités) et L-Post. Vie de la campagne : 1 déclaration ajoutée, Fabien Roussel (3 décembre, entretien sur France 2, rapporté par l'AFP). Signaux écartés : Natacha Polony a déclaré le 6 décembre être « en train d'atteindre les 300 parrainages » d'après un titre de franceinfo dont la page n'a pas pu être ouverte ; le chiffre n'étant pas atteint selon ses propres termes et la source n'ayant pas été lue, aucun relevé n'est saisi ; les meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion du 6 décembre ne sont connus que par des annonces et des titres, sans citation vérifiable : aucune déclaration publiée. Parrainages : aucun relevé nouveau. Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 3 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Rémi Revillon d'Apreval et Philippe Herlin passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ont été trouvés) ; Édouard Philippe, Gabriel Attal et David Lisnard passés en revue sans mesure nouvelle (les articles trouvés portent sur des annonces déjà saisies) ; Fabien Roussel (voir ci-dessus). Rotation de la banque : aucun thème passé en revue faute de source nouvelle. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-06",
       "text": "Recherche des nouveautés depuis la mise à jour du 5 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; la liste des candidats déclarés et potentiels de LCP n'a pas pu être ouverte ; une recherche générale sur les candidatures et les retraits de décembre n'a fait apparaître que le retrait de Karim Bouamrane, déjà saisi. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés. Signal écarté : un article de Public Sénat titré sur l'intention de Jean Lassalle de « se retirer » date du 15 mars 2022 et concerne l'élection de 2022 ; statut de pressenti inchangé. Notices de la Commission des sondages : notices-commission.json (relevé du 3 décembre) ne contient aucune notice de numéro supérieur à 10392 non rapprochée ; aucune notice en attente. Sondages : aucune enquête ajoutée. Un rapport de Toluna Harris Interactive pour M6, RTL et L'Express (baromètre, vague 11, terrain des 2 et 3 décembre 2026) a été trouvé sur le site de l'institut, mais il porte la date du 7 décembre 2026, postérieure à ce jour, et ni notice de la Commission des sondages ni publication par les commanditaires n'a été trouvée : il n'est pas saisi et le sera après sa publication. Vie de la campagne : 1 déclaration ajoutée, Jean-Luc Mélenchon (5 décembre, meeting au Havre, rapporté par l'AFP). Signal écarté : une déclaration de Marine Le Pen du 5 décembre sur David Lisnard n'est connue que par des titres et des sites de reprise, la page de franceinfo n'ayant pas pu être ouverte : non publiée faute de citation vérifiée. Parrainages : aucun relevé nouveau. Mesures : aucune mesure ajoutée, modifiée ou abandonnée ; la dépêche de l'AFP sur le meeting du Havre ne rapporte aucune proposition chiffrée de Jean-Luc Mélenchon. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 2 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Anasse Kazib, Selma Labib, Nathalie Arthaud et Jean-François Legendre passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés) ; Jean-Luc Mélenchon (voir ci-dessus). Rotation de la banque : aucun thème passé en revue faute de source nouvelle. Aucun changement de statut ni aucune échéance modifiés."
