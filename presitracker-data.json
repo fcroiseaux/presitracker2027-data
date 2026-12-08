@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T05:47:56Z",
+  "updatedAt": "2026-12-08T05:42:38Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6278,6 +6278,20 @@
       "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/presidentielle-en-manque-de-dynamique-fabien-roussel-ne-veut-rien-lacher-afp-9089bebdc48c5045527092d0a636821faf04340c",
       "date": "2026-12-04",
       "kind": "presse"
+    },
+    "publicsenat-2026-12-07-grand-oral-liberte-d-informer": {
+      "title": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
+      "date": "2026-12-07",
+      "kind": "presse"
+    },
+    "lagazettefrance-2026-12-02-candidat-droite-centre-janvier": {
+      "title": "Présidentielle : la pression monte pour trouver un candidat de droite et du centre d'ici janvier",
+      "publisher": "La Gazette France (AFP)",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier",
+      "date": "2026-12-02",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -9780,6 +9794,52 @@
               "type": "ajout",
               "sourceIds": [
                 "yahoo-afp-2026-12-02-attal-temps-d-avance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-inst-interview-14-juillet",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Rétablissement de l'interview présidentielle du 14 juillet",
+          "detail": "Gabriel Attal propose de rétablir l'interview présidentielle du 14 juillet, « rendez-vous traditionnel qui a disparu », lors du grand oral des candidats organisé le 7 décembre 2026 par l'Association de la presse présidentielle, en partenariat avec LCP-Public Sénat, rapporté par Public Sénat.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attal-edu-education-medias",
+          "themeKey": "edu",
+          "subthemeKey": "edu-ecole",
+          "title": "Éducation aux médias renforcée",
+          "detail": "Gabriel Attal propose de « renforcer l'éducation aux médias », pour en faire « un enseignement aussi fondamental que lire, écrire et compter », lors du grand oral des candidats organisé le 7 décembre 2026 par l'Association de la presse présidentielle, en partenariat avec LCP-Public Sénat, rapporté par Public Sénat. La source ne précise ni les modalités ni le calendrier.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
               ]
             }
           ]
@@ -39770,6 +39830,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "philippe-inst-conferences-presse-elysee",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Conférences de presse régulières à l'Élysée",
+          "detail": "Édouard Philippe se prononce pour des « conférences de presse régulières à l'Élysée » lors du grand oral des candidats organisé le 7 décembre 2026 par l'Association de la presse présidentielle, en partenariat avec LCP-Public Sénat, rapporté par Public Sénat. La source ne précise pas leur fréquence.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -57709,6 +57792,75 @@
               ]
             }
           ]
+        },
+        {
+          "id": "zemmour-inst-privatisation-audiovisuel-public",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Privatisation de l'audiovisuel public",
+          "detail": "Éric Zemmour se prononce pour la « privatisation totale du service public » lors du grand oral des candidats organisé le 7 décembre 2026 par l'Association de la presse présidentielle, en partenariat avec LCP-Public Sénat, rapporté par Public Sénat, qui situe ce propos dans ses déclarations sur l'audiovisuel public (France Inter et France Télévisions sont cités). La source ne précise ni le périmètre exact ni le calendrier.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-inst-suppression-arcom",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Suppression de l'Arcom",
+          "detail": "Éric Zemmour annonce vouloir supprimer l'Arcom, le régulateur de l'audiovisuel et du numérique, lors du grand oral des candidats organisé le 7 décembre 2026 par l'Association de la presse présidentielle, en partenariat avec LCP-Public Sénat, rapporté par Public Sénat.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "zemmour-inst-suppression-regles-temps-de-parole",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Suppression des règles de répartition des temps de parole",
+          "detail": "Éric Zemmour propose de supprimer « les règles de partage et de répartition des temps de parole », car « tout cela est désuet », lors du grand oral des candidats organisé le 7 décembre 2026 par l'Association de la presse présidentielle, en partenariat avec LCP-Public Sénat, rapporté par Public Sénat.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-07",
+          "lastChanged": "2026-12-07",
+          "sourceIds": [
+            "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-07",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+              ]
+            }
+          ]
         }
       ],
       "websiteUrl": "https://www.ericzemmour.fr/",
@@ -69969,6 +70121,16 @@
             ],
             "sourceIds": [
               "rassemblementnational-2025-10-23-contre-budget-2026"
+            ]
+          },
+          "zemmour": {
+            "value": 2,
+            "note": "Se prononce pour la « privatisation totale » de l'audiovisuel public.",
+            "measureIds": [
+              "zemmour-inst-privatisation-audiovisuel-public"
+            ],
+            "sourceIds": [
+              "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
             ]
           }
         }
@@ -84604,6 +84766,310 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ipsos-bva-2026-12-03",
+      "institute": "Ipsos bva",
+      "sponsors": [
+        "Le Monde",
+        "CEVIPOF",
+        "Fondation Jean Jaurès",
+        "Institut Montaigne",
+        "CESI École d’ingénieurs"
+      ],
+      "fieldworkStart": "2026-11-26",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "population": "12 490 personnes inscrites sur les listes électorales, échantillon représentatif de la population française âgée de 18 ans et plus (Enquête électorale française, vague 4) ; intentions établies sur les inscrits certains d'aller voter et exprimant une intention (9 376 pour l'hypothèse 1, 9 265 pour l'hypothèse 2)",
+      "sampleSize": 12490,
+      "method": "En ligne, Access Panel Online d'Ipsos ; méthode des quotas (sexe, âge, profession, région, catégorie d'agglomération) ; mêmes personnes interrogées depuis novembre 2015",
+      "margin": "Entre 0,1 et 0,9 point selon le score (hypothèses 1 et 2, marges détaillées par candidat dans le rapport)",
+      "reportUrl": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse : G. Attal, E. Philippe, D. Lisnard, B. Retailleau",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            },
+            {
+              "candidateId": "riner",
+              "value": 1.5
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 13.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 29.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse : E. Philippe, D. Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse : G. Attal, D. Lisnard",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "riner",
+              "value": 2
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Hypothèse : E. Philippe, B. Retailleau",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "riner",
+              "value": 2.5
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 12
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 7
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Hypothèse : G. Attal, B. Retailleau",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "riner",
+              "value": 3
+            },
+            {
+              "candidateId": "villepin",
+              "value": 4
+            },
+            {
+              "candidateId": "attal",
+              "value": 7.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 9
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -86381,9 +86847,26 @@
       "sourceIds": [
         "boursedirect-2026-12-04-roussel-ne-veut-rien-lacher"
       ]
+    },
+    {
+      "id": "evt-retailleau-declaration-2026-12-02",
+      "date": "2026-12-02",
+      "type": "declaration",
+      "candidateIds": [
+        "retailleau"
+      ],
+      "text": "Sur Europe 1-CNews, se prononce sur le départage des candidats de la droite et du centre, au lendemain du dîner organisé par Gérard Larcher, selon l'AFP.",
+      "quote": "« On n'est quand même pas condamnés à être la droite la plus bête du monde ! »",
+      "sourceIds": [
+        "lagazettefrance-2026-12-02-candidat-droite-centre-janvier"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-08",
+      "text": "Recherche des nouveautés depuis la mise à jour du 7 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion impossible depuis l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, 42 titres ont été lus sur les pages « Présidentielle 2027 » de La Gazette France (20 titres, le plus récent daté du 4 décembre), le dossier « Élection présidentielle 2027 » de Public Sénat (12 titres, dont 6 datés du 5 au 8 décembre) et la page « Présidentielle 2027 » de Politis (10 titres, dont 3 datés du 7 décembre) : aucun ne signale de candidature, de retrait ni d'investiture nouveaux. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés (deux pages d'Europe 1 apparues dans les résultats n'ont pas pu être ouvertes). Signal écarté : un article de Parlons Politique sur la décision de François Hollande attendue « en décembre » date du 15 septembre 2026 et n'apporte aucun élément nouveau ; statut de pressenti inchangé. Notices de la Commission des sondages : notices-commission.json (relevé du 6 décembre) ne contient aucune notice de numéro supérieur à 10392 non rapprochée. Sondages : 1 enquête ajoutée, Ipsos bva-CESI École d'ingénieurs pour Le Monde, le CEVIPOF, la Fondation Jean Jaurès et l'Institut Montaigne (Enquête électorale française, vague 4, terrain du 26 novembre au 3 décembre 2026, 12 490 inscrits, publiée le 6 décembre) : cinq hypothèses de premier tour, sans duel de second tour, saisies d'après le tableau récapitulatif du rapport complet de l'institut et contrôlées par les sommes et par les fourchettes publiées sur la page de présentation d'Ipsos ; la notice de la Commission des sondages n'étant pas encore relevée, elle sera ajoutée les jours suivants. En attente : le baromètre Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (terrain des 2 et 3 décembre 2026, 1 302 personnes dont 1 202 inscrites), publié le 8 décembre, n'est connu que par deux articles de Public Sénat qui ne donnent pas les scores de tous les candidats ; ni le rapport de l'institut ni la notice n'ont été trouvés : rien n'est saisi. Vie de la campagne : 1 déclaration ajoutée, Bruno Retailleau (2 décembre, sur Europe 1-CNews, rapporté par l'AFP). Mesures : 6 mesures ajoutées à partir du compte rendu par Public Sénat du grand oral des candidats sur la liberté d'informer organisé le 7 décembre par l'Association de la presse présidentielle avec LCP-Public Sénat (huit candidats présents : Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon) : Éric Zemmour (privatisation de l'audiovisuel public, suppression de l'Arcom, suppression des règles de répartition des temps de parole), Gabriel Attal (rétablissement de l'interview présidentielle du 14 juillet, éducation aux médias renforcée), Édouard Philippe (conférences de presse régulières à l'Élysée). Choix de méthode : seules ont été saisies les propositions que le compte rendu rapporte entre guillemets ou en termes explicites ; les propos de Dominique de Villepin (bureau de la presse présidentielle), de Raphaël Glucksmann (conférences de presse), de Jean-Luc Mélenchon (conseil de déontologie, groupes de presse), de Marine Le Pen (secret de l'enquête) et de Bruno Retailleau, rapportés sans proposition précise isolable, ne donnent lieu à aucune mesure ; aucune mesure modifiée ni abandonnée. Questionnaire : 1 position renseignée dans la banque, Éric Zemmour sur la réduction du financement public de l'audiovisuel public (+2, d'après la mesure ajoutée ce jour). Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 4 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Natacha Polony, Gilles Platret, David Saforcada et Erwan Rohou passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Bruno Retailleau (voir ci-dessus). Rotation de la banque : thèmes institutions et démocratie et éducation passés en revue à partir des mesures ajoutées ce jour. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-07",
       "text": "Recherche des nouveautés depuis la mise à jour du 6 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre n'a donc été lu ; des recherches générales sur les candidatures, retraits et ralliements de décembre n'ont fait apparaître que des faits déjà saisis (retrait de Karim Bouamrane). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signal écarté : des titres d'Europe 1 et d'Orange Actualités (17 juillet 2026) indiquent que Bernard Cazeneuve « annonce sa candidature » dans un entretien au Parisien du 16 juillet (« C'est donc par un contrat qui me lie aux Français que je présente ma candidature »), mais Public Sénat écrit le 17 juillet qu'il l'a fait « sans se déclarer officiellement candidat » et qualifie sa réponse sur la date de sa candidature d'« alambiquée » ; faute de concordance entre les sources, son statut de pressenti est inchangé et sera réexaminé. Notices de la Commission des sondages : la notice n° 10414 (Toluna Harris Interactive pour M6, RTL et L'Express, terrain des 2 et 3 décembre) a été rapprochée de l'enquête ajoutée ce jour ; aucune notice en attente. Sondages : 1 enquête ajoutée, Toluna Harris Interactive pour M6, RTL et L'Express (baromètre, vague 11, terrain des 2 et 3 décembre 2026, 2 103 inscrits issus d'un échantillon de 2 435 personnes, publiée le 6 décembre) : six hypothèses de premier tour et deux de second tour (Marine Le Pen face à Jean-Luc Mélenchon, Marine Le Pen face à David Lisnard), saisies d'après le rapport de l'institut ; les scores, lus dans l'ordre des tableaux du rapport, ont été contrôlés par les sommes, par les évolutions publiées par rapport à la vague du 18-19 novembre et par les chiffres repris par BFMTV (via Yahoo Actualités) et L-Post. Vie de la campagne : 1 déclaration ajoutée, Fabien Roussel (3 décembre, entretien sur France 2, rapporté par l'AFP). Signaux écartés : Natacha Polony a déclaré le 6 décembre être « en train d'atteindre les 300 parrainages » d'après un titre de franceinfo dont la page n'a pas pu être ouverte ; le chiffre n'étant pas atteint selon ses propres termes et la source n'ayant pas été lue, aucun relevé n'est saisi ; les meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion du 6 décembre ne sont connus que par des annonces et des titres, sans citation vérifiable : aucune déclaration publiée. Parrainages : aucun relevé nouveau. Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire : aucune position nouvelle. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 3 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Rémi Revillon d'Apreval et Philippe Herlin passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ont été trouvés) ; Édouard Philippe, Gabriel Attal et David Lisnard passés en revue sans mesure nouvelle (les articles trouvés portent sur des annonces déjà saisies) ; Fabien Roussel (voir ci-dessus). Rotation de la banque : aucun thème passé en revue faute de source nouvelle. Aucun changement de statut ni aucune échéance modifiés."
