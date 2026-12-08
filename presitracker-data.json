@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T05:42:38Z",
+  "updatedAt": "2026-12-08T15:12:29Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6292,6 +6292,25 @@
       "url": "https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier",
       "date": "2026-12-02",
       "kind": "presse"
+    },
+    "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents": {
+      "title": "Présidentielle 2027 : ce candidat vauclusien qui veut être le dernier des présidents de la République",
+      "publisher": "La Provence",
+      "url": "https://www.laprovence.com/article/region/19524222326924/presidentielle-2027-ce-candidat-vauclusien-qui-veut-etre-le-dernier-des-presidents-de-la-republique",
+      "date": "2026-11-24",
+      "kind": "entretien"
+    },
+    "repop2027-nd-programme-politique-simplifie": {
+      "title": "Programme politique simplifié Répop2027",
+      "publisher": "Répop2027",
+      "url": "https://repop2027.fr/documents/programme-repop2027.pdf",
+      "kind": "programme"
+    },
+    "repop2027-nd-annexe-diplomatique-simplifiee": {
+      "title": "Annexe diplomatique simplifiée : proposition de paix",
+      "publisher": "Répop2027",
+      "url": "https://repop2027.fr/documents/annexe-diplomatique-repop2027.pdf",
+      "kind": "programme"
     }
   },
   "candidates": [
@@ -17999,6 +18018,592 @@
               "type": "ajout",
               "sourceIds": [
                 "debout-la-france-2026-10-12-projet-justice"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dupuy",
+      "firstName": "Martin",
+      "lastName": "Dupuy",
+      "sortName": "dupuy",
+      "party": "Répop2027",
+      "partyShort": "Répop2027",
+      "status": "declare",
+      "statusDate": "2026-11-24",
+      "statusSourceIds": [
+        "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+      ],
+      "statusHistory": [
+        {
+          "date": "2026-11-24",
+          "status": "declare",
+          "note": "Se déclare candidat dans un entretien à La Provence (édition Vaucluse) ; statut attesté à cette date par la source citée, la date exacte de l'annonce n'a pas été retrouvée.",
+          "sourceIds": [
+            "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+          ]
+        }
+      ],
+      "bio": "Martin Dupuy habite Bonnieux (Vaucluse). Selon La Provence, il a étudié et pratiqué la médecine pendant dix ans, puis l'a quittée à l'issue de son internat sans soutenir sa thèse. Il présente sa candidature sous le nom de « Répop2027 », pour « République populaire », et propose d'instaurer une démocratie directe et de supprimer la fonction de président de la République.",
+      "currentRoles": [],
+      "websiteUrl": "https://repop2027.fr",
+      "programmeUrl": "https://repop2027.fr/documents/programme-repop2027.pdf",
+      "measures": [
+        {
+          "id": "dupuy-inst-suppression-parlement",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression de l'Assemblée nationale et du Sénat dans leur forme actuelle, pouvoir législatif exercé par les citoyens",
+          "detail": "Martin Dupuy propose que l'Assemblée nationale et le Sénat disparaissent dans leur forme actuelle et que les citoyens remplacent le Parlement dans l'exercice du pouvoir législatif. Pendant la transition, le Parlement cesserait toute activité et ses prérogatives seraient transférées temporairement au Gouvernement et aux autorités indépendantes, selon une Constitution transitoire. Mesure présentée dans le programme politique simplifié Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-lois-referendum-mensuel",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Tous les projets de loi soumis chaque mois au référendum des citoyens",
+          "detail": "Les textes relevant du domaine de la loi seraient élaborés par les ministères à partir des « Doléances Citoyennes », sans obligation juridique de reprendre les demandes exprimées, puis soumis aux citoyens en début de mois, avec une période de débat public et de vote jusqu'à la fin du mois. Les seules réponses possibles seraient « OUI » et « NON », à la majorité absolue sans quorum ; chaque projet serait accompagné de documents sur son financement et son impact chiffré. Le Gouvernement conserverait le pouvoir de prendre des décrets sans référendum. Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-24",
+          "lastChanged": "2026-11-24",
+          "sourceIds": [
+            "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents",
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-11-24",
+              "type": "ajout",
+              "sourceIds": [
+                "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-doleances-citoyennes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Création des « Doléances Citoyennes », jusqu'à dix par électeur, avec un classement national public",
+          "detail": "Tout électeur pourrait déposer jusqu'à dix « Doléances Citoyennes » simultanées, actives jusqu'à leur modification ou leur retrait. Elles seraient regroupées chaque mois par thème et classées selon leur nombre dans un classement national public, consultable en permanence, sans valeur juridique contraignante pour les ministères. Les doléances ne seraient pas associées à l'identité de leur auteur. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-num-plateforme-numerique-citoyenne",
+          "themeKey": "num",
+          "subthemeKey": "num-etat",
+          "title": "Création d'une « Plateforme Numérique Citoyenne » pour voter aux référendums et aux élections ministérielles",
+          "detail": "La « Plateforme Numérique Citoyenne » (PNC), intégrée à FranceConnect, permettrait de déposer des doléances, de voter aux référendums et aux élections ministérielles, de parrainer un candidat ministre, de demander un référendum de révocation et de suivre les principales décisions publiques. Son code serait ouvert et auditable ; le secret du vote et l'anonymat seraient protégés par des procédés cryptographiques. Les mairies et les France Services disposeraient à terme de bornes et d'un accompagnement humain. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-suppression-president",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Suppression de la fonction de président de la République après une transition d'environ douze mois",
+          "detail": "Martin Dupuy propose qu'à l'entrée en application du nouveau système référendaire, la Constitution de la VIe République soit adoptée et que le président de la République quitte ses fonctions sans être remplacé. Il déclare à La Provence : « Je me laisse un an pour mettre tout en place avant de démissionner pour que ce système prenne le relais. » Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-24",
+          "lastChanged": "2026-11-24",
+          "sourceIds": [
+            "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents",
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-11-24",
+              "type": "ajout",
+              "sourceIds": [
+                "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-constitution-transitoire-vie-republique",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Constitution transitoire soumise à référendum dès l'investiture, puis nouvelle Constitution de la VIe République",
+          "detail": "Dès l'investiture, en mai 2027, une Constitution transitoire reprenant celle de la Ve République, à l'exception de la suspension du Parlement, serait soumise à référendum. La Constitution définitive de la VIe République reprendrait l'essentiel de la Constitution actuelle et ne modifierait que l'organisation et la répartition des pouvoirs. Pendant la transition, aucune grande réforme sociétale ne serait engagée. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie",
+            "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-revision-constitution-referendum",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Révision de la Constitution par référendum à plus de 60 % des suffrages et à la majorité dans au moins 51 départements",
+          "detail": "La Constitution ne pourrait être modifiée que par référendum sur la Plateforme Numérique Citoyenne, avec plus de 60 % des suffrages exprimés au niveau national et la majorité absolue dans au moins 51 départements, après deux mois de délibération et de vote. Le Conseil constitutionnel ne contrôlerait que la régularité du scrutin, pas le contenu des modifications. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-ministres-elus",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Ministres élus directement par les citoyens pour cinq ans, selon la méthode de Condorcet",
+          "detail": "Les ministres seraient élus directement par les citoyens pour des mandats de cinq ans renouvelables sans limite, selon la méthode de Condorcet. Les candidats devraient justifier de dix ans d'expérience professionnelle dans un secteur relevant du ministère visé, d'un casier judiciaire vierge et de parrainages citoyens ; ils se présenteraient en binôme avec un suppléant, et seuls les cinq candidats ayant le plus de parrainages seraient retenus. Quatre à cinq ministères seraient renouvelés chaque année à partir de 2030. Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-24",
+          "lastChanged": "2026-11-24",
+          "sourceIds": [
+            "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents",
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-11-24",
+              "type": "ajout",
+              "sourceIds": [
+                "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-revocation-ministres",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum de révocation d'un ministre déclenché par 3 millions de signatures en trois mois",
+          "detail": "Un référendum de révocation d'un ministre serait déclenché par des signatures authentifiées sur la Plateforme Numérique Citoyenne, seuil prévu « sous réserve de modification » à 3 millions de signatures sur trois mois glissants. La révocation serait acquise à la majorité absolue sans quorum et le suppléant prendrait aussitôt ses fonctions ; un ministre non révoqué ne pourrait faire l'objet d'une nouvelle demande pendant 365 jours. Mesure présentée dans le programme Répop2027 et rapportée par La Provence le 24 novembre 2026.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-11-24",
+          "lastChanged": "2026-11-24",
+          "sourceIds": [
+            "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents",
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-11-24",
+              "type": "ajout",
+              "sourceIds": [
+                "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-gouvernement-21-ministeres",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Gouvernement de 21 ministères sans tutelle politique supérieure, avec un coordinateur élu chaque année par les ministres",
+          "detail": "Le pouvoir exécutif serait réparti entre 21 ministères, dont un ministère de l'Administration de l'État, un ministère de l'Exploration spatiale et un ministère du Numérique, de l'IA et de la Cybersécurité, qui répondraient directement aux citoyens. Les ministres éliraient chaque année parmi eux un « Coordinateur ministériel » chargé d'arbitrer les conflits entre ministères. Toute modification de la structure gouvernementale serait soumise à référendum. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-autorites-independantes-concours",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Membres des autorités indépendantes recrutés sur concours, avec un magistrat-contrôleur et des pouvoirs d'enquête renforcés",
+          "detail": "Les autorités indépendantes seraient maintenues, sans nominations gouvernementales : neuf membres recrutés sur concours (trois professionnels, trois universitaires ou chercheurs, deux représentants de la société civile et un magistrat-contrôleur disposant d'un veto suspensif), pour des mandats de six ans renouvelés par tiers tous les deux ans. Elles reprendraient les principales fonctions d'enquête des commissions d'enquête parlementaires et pourraient s'autosaisir. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-haute-autorite-integrite-information",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Fusion de la HATVP, de l'Agence française anticorruption et de la CADA en une Haute Autorité de l'Intégrité et de l'Information",
+          "detail": "La Haute Autorité pour la transparence de la vie publique, l'Agence française anticorruption et la Commission d'accès aux documents administratifs seraient fusionnées en une Haute Autorité de l'Intégrité et de l'Information (HAII), qui reprendrait leurs missions. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-conseil-constitutionnel-composition",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Conseil constitutionnel composé de trois magistrats, trois universitaires et trois avocats, sans voix délibérative pour les anciens présidents",
+          "detail": "Le Conseil constitutionnel serait composé de trois magistrats des hautes juridictions, trois universitaires ou chercheurs en droit public ou constitutionnel et trois avocats inscrits depuis au moins quinze ans. Les anciens présidents de la République resteraient membres honoraires à titre seulement consultatif, sans droit de vote. Le Conseil contrôlerait obligatoirement la constitutionnalité de tout texte ministériel avant le référendum. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-triumvirat-strategique",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Transfert des prérogatives présidentielles de sécurité nationale et de dissuasion nucléaire à un « Triumvirat Stratégique »",
+          "detail": "Les prérogatives présidentielles relatives à l'indépendance nationale, à l'intégrité du territoire et au respect des traités, ainsi que l'autorité de décision en matière de dissuasion nucléaire, seraient transférées à un « Triumvirat Stratégique » composé des ministres de l'Intérieur, de la Diplomatie internationale et de la Défense. L'état d'urgence national serait décidé en conseil interministériel pour 30 jours au plus, sa prolongation devant être validée par référendum. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-inst-interventions-armees-referendum",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum obligatoire pour toute intervention militaire à l'étranger de plus de 15 jours hors engagement prévu par un traité",
+          "detail": "Toute intervention des forces armées françaises en territoire étranger, hors engagement prévu par un traité international, serait soumise à référendum lorsqu'elle est appelée à durer plus de 15 jours. Les décisions opérationnelles des armées ne relèveraient pas du référendum. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-fin-regle-or-deficit-fonctionnement",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Interdiction constitutionnelle du déficit de fonctionnement de l'État dès le budget 2028",
+          "detail": "Une règle d'or budgétaire inscrirait dans la Constitution l'interdiction du déficit de fonctionnement de l'État, adoptée en même temps que la Constitution transitoire et appliquée dès le budget 2028. Le recours à l'emprunt pour financer les investissements resterait autorisé sans limite de montant. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-fin-budget-referendum-trois-propositions",
+          "themeKey": "fin",
+          "subthemeKey": "fin-regles",
+          "title": "Budget de l'État soumis chaque année au référendum, au choix entre trois propositions",
+          "detail": "Le budget prévisionnel de l'État serait soumis chaque année au référendum, sous la forme d'un choix entre trois propositions établies par le ministère des Finances, d'orientation « sociale, équilibrée ou libérale », toutes à l'équilibre de fonctionnement. La publication de sondages sur ces propositions serait interdite pendant le mois de délibération et de vote. Le premier budget ainsi voté serait celui de 2028, à l'automne 2027. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-fin-loi-programmation-industrielle",
+          "themeKey": "fin",
+          "subthemeKey": "fin-economies",
+          "title": "Économies de fonctionnement converties en investissements productifs et loi de programmation industrielle et des infrastructures",
+          "detail": "L'intégralité des économies de fonctionnement serait convertie en investissements productifs, dont les effets seraient évalués à court, moyen et long terme, avec un accompagnement des reconversions professionnelles. Une loi de programmation industrielle et des infrastructures (LPII) donnerait une visibilité pluriannuelle sur les investissements. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-eur-maintien-ue-renegociation",
+          "themeKey": "eur",
+          "subthemeKey": "eur-appartenance",
+          "title": "Maintien dans l'Union européenne et renégociation pour la primauté des lois adoptées par référendum",
+          "detail": "La France maintiendrait sa place dans l'Union européenne et engagerait une renégociation afin de faire reconnaître la primauté des décisions législatives nationales issues de la consultation des citoyens, « dans les conditions convenues avec les partenaires européens ». Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-eur-actes-europeens-consultation",
+          "themeKey": "eur",
+          "subthemeKey": "eur-institutions",
+          "title": "Consultation des citoyens sur les actes législatifs de l'Union européenne",
+          "detail": "Les actes législatifs adoptés par les institutions européennes seraient soumis à la consultation des citoyens français sur la Plateforme Numérique Citoyenne, dans une catégorie référendaire dédiée. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-def-maintien-otan",
+          "themeKey": "def",
+          "subthemeKey": "def-otan",
+          "title": "Maintien de la France dans l'OTAN",
+          "detail": "La France maintiendrait sa place au sein de l'OTAN et honorerait ses engagements internationaux. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-etr-representation-ministre-diplomatie",
+          "themeKey": "etr",
+          "subthemeKey": "etr-diplomatie",
+          "title": "Représentation de la France à l'étranger par un ministre d'État à la Diplomatie internationale au rang de chef d'État",
+          "detail": "La représentation officielle de la France à l'étranger serait assurée par le ministre d'État à la Diplomatie internationale, avec le rang protocolaire des chefs d'État et de gouvernement. Mesure présentée dans le programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-programme-politique-simplifie"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-programme-politique-simplifie"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-etr-ukraine-armistice-referendums-territoriaux",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Conférence internationale de paix sur l'Ukraine : armistice, puis référendums sur le statut des territoires concernés",
+          "detail": "La France proposerait une conférence internationale réunissant l'Ukraine, la Russie, les États-Unis, les États membres de l'Union européenne et le Royaume-Uni. Un armistice organiserait le retrait des forces des territoires appelés à être consultés ; chaque territoire voterait ensuite séparément, sous supervision internationale, entre le maintien dans l'Ukraine et le rattachement à la Russie, aucun scrutin ne pouvant se tenir sous occupation militaire directe. Un traité de paix fixerait ensuite les frontières. Mesure présentée dans l'annexe diplomatique du programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-annexe-diplomatique-simplifiee"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-annexe-diplomatique-simplifiee"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dupuy-etr-ukraine-hors-otan-perspective-ue",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Non-adhésion de l'Ukraine à l'OTAN dans l'accord de paix, avec maintien de sa perspective d'adhésion à l'Union européenne",
+          "detail": "Dans le cadre de l'accord de paix, l'Ukraine s'engagerait à ne pas rejoindre l'OTAN, en échange de nouvelles garanties internationales de sécurité à négocier ; elle conserverait sa perspective d'adhésion à l'Union européenne, que les États européens s'engageraient à accompagner. Mesure présentée dans l'annexe diplomatique du programme Répop2027.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-08",
+          "lastChanged": "2026-12-08",
+          "sourceIds": [
+            "repop2027-nd-annexe-diplomatique-simplifiee"
+          ],
+          "history": [
+            {
+              "date": "2026-12-08",
+              "type": "ajout",
+              "sourceIds": [
+                "repop2027-nd-annexe-diplomatique-simplifiee"
               ]
             }
           ]
@@ -58671,6 +59276,16 @@
             "sourceIds": [
               "lagazettefrance-2026-08-23-le-maire-manifeste-autre-france"
             ]
+          },
+          "dupuy": {
+            "value": 1,
+            "note": "Propose d'inscrire dans la Constitution l'interdiction du déficit de fonctionnement de l'État, l'emprunt pour investir restant autorisé sans limite.",
+            "measureIds": [
+              "dupuy-fin-regle-or-deficit-fonctionnement"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
+            ]
           }
         }
       },
@@ -59552,6 +60167,16 @@
             "sourceIds": [
               "nationbuilder-nd-cahier-paix-et-defense-nationale"
             ]
+          },
+          "dupuy": {
+            "value": -2,
+            "note": "Propose que la France maintienne sa place au sein de l'OTAN.",
+            "measureIds": [
+              "dupuy-def-maintien-otan"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
+            ]
           }
         }
       },
@@ -59960,6 +60585,16 @@
             ],
             "sourceIds": [
               "odanie2027-nd-le-manifeste-illustre"
+            ]
+          },
+          "dupuy": {
+            "value": -2,
+            "note": "Propose que la France maintienne sa place au sein de l'Union européenne.",
+            "measureIds": [
+              "dupuy-eur-maintien-ue-renegociation"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
             ]
           }
         }
@@ -66759,6 +67394,16 @@
               "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
               "unenouvelleenergie-nd-immigration-le-projet-de-david-lisnard"
             ]
+          },
+          "dupuy": {
+            "value": 1,
+            "note": "Propose de renégocier avec l'Union européenne la primauté des lois nationales adoptées par référendum.",
+            "measureIds": [
+              "dupuy-eur-maintien-ue-renegociation"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
+            ]
           }
         }
       },
@@ -66948,6 +67593,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-ch17-s1-utiliser-tous-les-leviers"
+            ]
+          },
+          "dupuy": {
+            "value": 1,
+            "note": "Propose que l'Ukraine conserve sa perspective d'adhésion à l'Union européenne, avec le soutien des États européens.",
+            "measureIds": [
+              "dupuy-etr-ukraine-hors-otan-perspective-ue"
+            ],
+            "sourceIds": [
+              "repop2027-nd-annexe-diplomatique-simplifiee"
             ]
           }
         }
@@ -67446,6 +68101,16 @@
             ],
             "sourceIds": [
               "nationbuilder-nd-cahier-paix-et-defense-nationale"
+            ]
+          },
+          "dupuy": {
+            "value": 2,
+            "note": "Propose que l'Ukraine s'engage à ne pas rejoindre l'OTAN dans le cadre de l'accord de paix.",
+            "measureIds": [
+              "dupuy-etr-ukraine-hors-otan-perspective-ue"
+            ],
+            "sourceIds": [
+              "repop2027-nd-annexe-diplomatique-simplifiee"
             ]
           }
         }
@@ -69773,6 +70438,16 @@
             "sourceIds": [
               "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
             ]
+          },
+          "dupuy": {
+            "value": 2,
+            "note": "Propose que l'Assemblée nationale et le Sénat disparaissent dans leur forme actuelle, le pouvoir législatif revenant aux citoyens.",
+            "measureIds": [
+              "dupuy-inst-suppression-parlement"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
+            ]
           }
         }
       },
@@ -69950,6 +70625,16 @@
             "sourceIds": [
               "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant"
             ]
+          },
+          "dupuy": {
+            "value": 2,
+            "note": "Propose que la Constitution ne soit modifiable que par référendum.",
+            "measureIds": [
+              "dupuy-inst-revision-constitution-referendum"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
+            ]
           }
         }
       },
@@ -70004,6 +70689,16 @@
             "sourceIds": [
               "les-patriotes-2026-09-15-projet-pour-la-france-2026",
               "les-patriotes-nd-projet-pour-la-france-2026-2027"
+            ]
+          },
+          "dupuy": {
+            "value": 2,
+            "note": "Propose de soumettre tout projet de loi et le budget de l'État au référendum.",
+            "measureIds": [
+              "dupuy-inst-lois-referendum-mensuel"
+            ],
+            "sourceIds": [
+              "repop2027-nd-programme-politique-simplifie"
             ]
           }
         }
@@ -86860,9 +87555,27 @@
       "sourceIds": [
         "lagazettefrance-2026-12-02-candidat-droite-centre-janvier"
       ]
+    },
+    {
+      "id": "evt-dupuy-candidature-2026-11-24",
+      "date": "2026-11-24",
+      "type": "candidature",
+      "candidateIds": [
+        "dupuy"
+      ],
+      "text": "Se déclare candidat dans un entretien à La Provence (édition Vaucluse) et présente son programme « Répop2027 » sur son site de campagne.",
+      "quote": "« Oui, je suis candidat à l'élection présidentielle »",
+      "sourceIds": [
+        "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents",
+        "repop2027-nd-programme-politique-simplifie"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-08",
+      "text": "Candidature : Martin Dupuy (Répop2027) recensé au statut déclaré, signalé par un message de l'intéressé à la rédaction et vérifié par l'entretien publié par La Provence le 24 novembre 2026 ; la date exacte de l'annonce n'a pas été retrouvée. Fait de campagne ajouté (candidature, 24 novembre). Mesures : 24 mesures ajoutées à partir du programme politique simplifié et de l'annexe diplomatique publiés sur repop2027.fr (institutions et démocratie, finances publiques, Europe, défense, politique étrangère, numérique). Questionnaire : 9 positions renseignées (test : règle d'or, sortie de l'OTAN, sortie de l'Union européenne ; banque : Ukraine hors de l'OTAN, adhésion de l'Ukraine à l'Union européenne, primauté de la Constitution, suppression du Sénat, révision de la Constitution par référendum, référendum sur tous les sujets). Choix de méthode : la question du référendum d'initiative citoyenne n'est pas renseignée, le programme ne prévoyant de référendum déclenché par pétition que pour la révocation d'un ministre."
+    },
     {
       "date": "2026-12-08",
       "text": "Recherche des nouveautés depuis la mise à jour du 7 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (connexion impossible depuis l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, 42 titres ont été lus sur les pages « Présidentielle 2027 » de La Gazette France (20 titres, le plus récent daté du 4 décembre), le dossier « Élection présidentielle 2027 » de Public Sénat (12 titres, dont 6 datés du 5 au 8 décembre) et la page « Présidentielle 2027 » de Politis (10 titres, dont 3 datés du 7 décembre) : aucun ne signale de candidature, de retrait ni d'investiture nouveaux. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés (deux pages d'Europe 1 apparues dans les résultats n'ont pas pu être ouvertes). Signal écarté : un article de Parlons Politique sur la décision de François Hollande attendue « en décembre » date du 15 septembre 2026 et n'apporte aucun élément nouveau ; statut de pressenti inchangé. Notices de la Commission des sondages : notices-commission.json (relevé du 6 décembre) ne contient aucune notice de numéro supérieur à 10392 non rapprochée. Sondages : 1 enquête ajoutée, Ipsos bva-CESI École d'ingénieurs pour Le Monde, le CEVIPOF, la Fondation Jean Jaurès et l'Institut Montaigne (Enquête électorale française, vague 4, terrain du 26 novembre au 3 décembre 2026, 12 490 inscrits, publiée le 6 décembre) : cinq hypothèses de premier tour, sans duel de second tour, saisies d'après le tableau récapitulatif du rapport complet de l'institut et contrôlées par les sommes et par les fourchettes publiées sur la page de présentation d'Ipsos ; la notice de la Commission des sondages n'étant pas encore relevée, elle sera ajoutée les jours suivants. En attente : le baromètre Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (terrain des 2 et 3 décembre 2026, 1 302 personnes dont 1 202 inscrites), publié le 8 décembre, n'est connu que par deux articles de Public Sénat qui ne donnent pas les scores de tous les candidats ; ni le rapport de l'institut ni la notice n'ont été trouvés : rien n'est saisi. Vie de la campagne : 1 déclaration ajoutée, Bruno Retailleau (2 décembre, sur Europe 1-CNews, rapporté par l'AFP). Mesures : 6 mesures ajoutées à partir du compte rendu par Public Sénat du grand oral des candidats sur la liberté d'informer organisé le 7 décembre par l'Association de la presse présidentielle avec LCP-Public Sénat (huit candidats présents : Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon) : Éric Zemmour (privatisation de l'audiovisuel public, suppression de l'Arcom, suppression des règles de répartition des temps de parole), Gabriel Attal (rétablissement de l'interview présidentielle du 14 juillet, éducation aux médias renforcée), Édouard Philippe (conférences de presse régulières à l'Élysée). Choix de méthode : seules ont été saisies les propositions que le compte rendu rapporte entre guillemets ou en termes explicites ; les propos de Dominique de Villepin (bureau de la presse présidentielle), de Raphaël Glucksmann (conférences de presse), de Jean-Luc Mélenchon (conseil de déontologie, groupes de presse), de Marine Le Pen (secret de l'enquête) et de Bruno Retailleau, rapportés sans proposition précise isolable, ne donnent lieu à aucune mesure ; aucune mesure modifiée ni abandonnée. Questionnaire : 1 position renseignée dans la banque, Éric Zemmour sur la réduction du financement public de l'audiovisuel public (+2, d'après la mesure ajoutée ce jour). Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 4 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Natacha Polony, Gilles Platret, David Saforcada et Erwan Rohou passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Bruno Retailleau (voir ci-dessus). Rotation de la banque : thèmes institutions et démocratie et éducation passés en revue à partir des mesures ajoutées ce jour. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
