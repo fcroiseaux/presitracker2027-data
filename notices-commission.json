@@ -2,6 +2,20 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10419,
+      "title": "Pres IV ODOXA 8 decembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "institute": "Odoxa",
+      "sponsors": [
+        "PUBLIC SENAT",
+        "LA PRESSE REGIONALE ET LE NOUVEL OBS"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "sampleRegistered": 1202,
+      "sampleTotal": 1302
+    },
+    {
       "number": 10414,
       "title": "Pres IV TOLUNA HARRIS INTERACTIVE RTL 6 decembre",
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
