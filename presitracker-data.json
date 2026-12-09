@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:12:29Z",
+  "updatedAt": "2026-12-09T05:47:48Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6311,6 +6311,20 @@
       "publisher": "Répop2027",
       "url": "https://repop2027.fr/documents/annexe-diplomatique-repop2027.pdf",
       "kind": "programme"
+    },
+    "publicsenat-2026-12-06-glucksmann-premier-grand-meeting": {
+      "title": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+      "date": "2026-12-06",
+      "kind": "presse"
+    },
+    "lcp-2026-12-06-glucksmann-premier-grand-meeting-parisien": {
+      "title": "Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un « second tour suicidaire » entre Mélenchon et Le Pen",
+      "publisher": "LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+      "date": "2026-12-06",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -20135,6 +20149,121 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-suppression-49-3",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Suppression de l'article 49.3",
+          "detail": "Raphaël Glucksmann propose de supprimer l'article 49.3 de la Constitution. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-proportionnelle-legislatives",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Scrutin proportionnel aux élections législatives",
+          "detail": "Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-dissolution-assemblee",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Dissolution de l'Assemblée nationale après l'élection",
+          "detail": "Raphaël Glucksmann annonce qu'il dissoudrait l'Assemblée nationale s'il est élu, après l'établissement de la proportionnelle aux élections législatives. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-loi-pluriannuelle-finances-locales",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Loi pluriannuelle des finances locales",
+          "detail": "Raphaël Glucksmann s'engage à proposer une loi pluriannuelle des finances locales. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-ent-etat-urgence-industriel",
+          "themeKey": "ent",
+          "subthemeKey": "ent-industrie",
+          "title": "« État d'urgence industriel »",
+          "detail": "Raphaël Glucksmann s'engage à mettre en œuvre un « état d'urgence industriel ». Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-06",
+          "lastChanged": "2026-12-06",
+          "sourceIds": [
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+          ],
+          "history": [
+            {
+              "date": "2026-12-06",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
               ]
             }
           ]
@@ -61795,6 +61924,16 @@
             "sourceIds": [
               "europe1-2026-10-25-congres-du-rn-a-orleans-ce-qu-il-faut-retenir"
             ]
+          },
+          "glucksmann": {
+            "value": 2,
+            "note": "Propose d'établir la proportionnelle aux élections législatives.",
+            "measureIds": [
+              "glucksmann-inst-proportionnelle-legislatives"
+            ],
+            "sourceIds": [
+              "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+            ]
           }
         }
       },
@@ -70404,6 +70543,16 @@
             ],
             "sourceIds": [
               "publicsenat-2026-11-12-projet-bruno-le-maire-non-candidat"
+            ]
+          },
+          "glucksmann": {
+            "value": 2,
+            "note": "Propose de supprimer l'article 49.3.",
+            "measureIds": [
+              "glucksmann-inst-suppression-49-3"
+            ],
+            "sourceIds": [
+              "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
             ]
           }
         }
@@ -87569,9 +87718,27 @@
         "laprovence-2026-11-24-candidat-vauclusien-dernier-des-presidents",
         "repop2027-nd-programme-politique-simplifie"
       ]
+    },
+    {
+      "id": "evt-glucksmann-declaration-2026-12-06",
+      "date": "2026-12-06",
+      "type": "declaration",
+      "candidateIds": [
+        "glucksmann"
+      ],
+      "text": "Lors de son premier grand meeting parisien, au Paris Event Center, présente sa conception de la fonction présidentielle et annonce un programme pour le début de l'année 2027, selon LCP et Public Sénat.",
+      "quote": "« Je serai un président démocrate. Ni Dieu, ni César, ni tribun. »",
+      "sourceIds": [
+        "lcp-2026-12-06-glucksmann-premier-grand-meeting-parisien",
+        "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-09",
+      "text": "Recherche des nouveautés depuis la mise à jour du 8 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, 24 titres ont été lus sur le dossier « Présidentielle 2027 » de LCP (12 titres, du 27 novembre au 1er décembre) et le dossier « Élection présidentielle 2027 » de Public Sénat (12 titres, dont 6 datés du 6 au 8 décembre) : aucun ne signale de candidature, de retrait ni d'investiture nouveaux. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés (une page d'Europe 1 apparue dans les résultats n'a pas pu être ouverte). Signal écarté : un article de La Gazette France selon lequel Xavier Bertrand « confirme qu'il sera bien candidat » rapporte ses propos de l'université d'été du Medef d'août 2026, déjà saisis ; statut de pressenti inchangé. Notices de la Commission des sondages : en attente, notice n° 10419 « Pres IV ODOXA 8 decembre » (Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs, terrain des 2 et 3 décembre 2026, 1 202 inscrits sur 1 302 personnes) : l'article de Public Sénat du 8 décembre ne donne que des scores de second tour et le score de Marine Le Pen au premier tour, sans le détail de chaque hypothèse ; ni le rapport de l'institut ni une reprise complète n'ont été trouvés, rien n'est saisi. La notice de l'enquête Ipsos bva du 6 décembre n'est pas encore relevée. Sondages : aucune enquête ajoutée. Vie de la campagne : 1 déclaration ajoutée, Raphaël Glucksmann (6 décembre, meeting au Paris Event Center, rapporté par LCP et Public Sénat). Signaux écartés : la saisine du Conseil constitutionnel par Bruno Retailleau pour que l'élection ait lieu les 11 et 25 avril 2027 (Public Sénat, 8 décembre) n'est pas publiée comme déclaration, une déclaration du candidat datée du 2 décembre ayant déjà été publiée et la date de la saisine n'étant pas donnée ; les propos de Marine Le Pen sur la censure du budget devant l'Association de la presse présidentielle (Public Sénat, 7 décembre) ne sont pas publiés, la date de l'intervention n'étant pas précisée ; la réunion des parlementaires soutenant David Lisnard le 8 décembre (Public Sénat) ne comporte aucune citation du candidat. Mesures : 5 mesures ajoutées pour Raphaël Glucksmann à partir du compte rendu de son meeting du 6 décembre par Public Sénat (suppression de l'article 49.3, proportionnelle aux élections législatives, dissolution de l'Assemblée nationale après l'élection, loi pluriannuelle des finances locales, « état d'urgence industriel ») ; la hausse des salaires « de 85 à 150 euros » évoquée au même meeting n'est pas saisie, la source ne précisant ni la période ni le financement. Questionnaire : 2 positions renseignées pour Raphaël Glucksmann (test : scrutin proportionnel ; banque : suppression de l'article 49.3). Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 5 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Nicolas Dupont-Aignan, Dominique de Villepin et Marine Le Pen passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Raphaël Glucksmann (voir ci-dessus). Rotation de la banque : thème institutions et démocratie passé en revue à partir des mesures ajoutées ce jour. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-08",
       "text": "Candidature : Martin Dupuy (Répop2027) recensé au statut déclaré, signalé par un message de l'intéressé à la rédaction et vérifié par l'entretien publié par La Provence le 24 novembre 2026 ; la date exacte de l'annonce n'a pas été retrouvée. Fait de campagne ajouté (candidature, 24 novembre). Mesures : 24 mesures ajoutées à partir du programme politique simplifié et de l'annexe diplomatique publiés sur repop2027.fr (institutions et démocratie, finances publiques, Europe, défense, politique étrangère, numérique). Questionnaire : 9 positions renseignées (test : règle d'or, sortie de l'OTAN, sortie de l'Union européenne ; banque : Ukraine hors de l'OTAN, adhésion de l'Ukraine à l'Union européenne, primauté de la Constitution, suppression du Sénat, révision de la Constitution par référendum, référendum sur tous les sujets). Choix de méthode : la question du référendum d'initiative citoyenne n'est pas renseignée, le programme ne prévoyant de référendum déclenché par pétition que pour la révocation d'un ministre."
