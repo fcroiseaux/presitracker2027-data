@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T05:47:48Z",
+  "updatedAt": "2026-12-09T06:51:11Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -85914,6 +85914,246 @@
           ]
         }
       ]
+    },
+    {
+      "id": "odoxa-2026-12-03",
+      "institute": "Odoxa",
+      "sponsors": [
+        "Public Sénat",
+        "la presse régionale",
+        "Le Nouvel Obs"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-08",
+      "population": "Échantillon de 1 302 Français représentatif de la population âgée de 18 ans et plus, dont 1 202 inscrits sur les listes électorales ; intentions établies sur les inscrits comptant voter et exprimant une intention : 929 (hypothèse Philippe et Lisnard), 881 (hypothèse Philippe) et 889 (hypothèse Lisnard) au 1er tour ; 841 (hypothèse Philippe), 770 (hypothèse Mélenchon), 774 (hypothèse Lisnard) et 868 (hypothèse Glucksmann) au 2nd tour",
+      "sampleSize": 1302,
+      "method": "En ligne, méthode des quotas (sexe, âge, profession) après stratification par région et catégorie d'agglomération ; redressement sociodémographique et sur le vote aux deux tours de la présidentielle 2022",
+      "margin": "Entre 1,4 et 3,1 points selon le score",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "reportUrl": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse 1 : Edouard Philippe et David Lisnard candidats",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19.5
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            },
+            {
+              "candidateId": "riner",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse 2 : Edouard Philippe, seul candidat de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 37
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "riner",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse 3 : David Lisnard, seul candidat de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 20
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4.5
+            },
+            {
+              "candidateId": "riner",
+              "value": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-03-t2",
+      "institute": "Odoxa",
+      "sponsors": [
+        "Public Sénat",
+        "la presse régionale",
+        "Le Nouvel Obs"
+      ],
+      "fieldworkStart": "2026-12-02",
+      "fieldworkEnd": "2026-12-03",
+      "publishedAt": "2026-12-08",
+      "population": "Échantillon de 1 302 Français représentatif de la population âgée de 18 ans et plus, dont 1 202 inscrits sur les listes électorales ; intentions établies sur les inscrits comptant voter et exprimant une intention : 929 (hypothèse Philippe et Lisnard), 881 (hypothèse Philippe) et 889 (hypothèse Lisnard) au 1er tour ; 841 (hypothèse Philippe), 770 (hypothèse Mélenchon), 774 (hypothèse Lisnard) et 868 (hypothèse Glucksmann) au 2nd tour",
+      "sampleSize": 1302,
+      "method": "En ligne, méthode des quotas (sexe, âge, profession) après stratification par région et catégorie d'agglomération ; redressement sociodémographique et sur le vote aux deux tours de la présidentielle 2022",
+      "margin": "Entre 1,4 et 3,1 points selon le score",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "reportUrl": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse Mélenchon / Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 36
+            },
+            {
+              "candidateId": "lepen",
+              "value": 64
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse Lisnard / Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 53
+            },
+            {
+              "candidateId": "lepen",
+              "value": 47
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse Philippe / Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 46.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 53.5
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Hypothèse Glucksmann / Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 46
+            },
+            {
+              "candidateId": "lepen",
+              "value": 54
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -87735,6 +87975,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-09",
+      "text": "Sondages : 1 enquête ajoutée, Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (terrain des 2 et 3 décembre 2026, 1 302 personnes dont 1 202 inscrites, publiée le 8 décembre), en attente depuis le 8 décembre : trois hypothèses de premier tour et quatre duels de second tour, saisis d'après le rapport complet de l'institut publié sur odoxa.fr et contrôlés par les sommes ; notice n° 10419 de la Commission des sondages rattachée. La marge d'erreur retenue est celle de la notice (1,4 à 3,1 points) ; la page de méthodologie du rapport indique 1,4 à 3,3 points."
+    },
     {
       "date": "2026-12-09",
       "text": "Recherche des nouveautés depuis la mise à jour du 8 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, 24 titres ont été lus sur le dossier « Présidentielle 2027 » de LCP (12 titres, du 27 novembre au 1er décembre) et le dossier « Élection présidentielle 2027 » de Public Sénat (12 titres, dont 6 datés du 6 au 8 décembre) : aucun ne signale de candidature, de retrait ni d'investiture nouveaux. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés (une page d'Europe 1 apparue dans les résultats n'a pas pu être ouverte). Signal écarté : un article de La Gazette France selon lequel Xavier Bertrand « confirme qu'il sera bien candidat » rapporte ses propos de l'université d'été du Medef d'août 2026, déjà saisis ; statut de pressenti inchangé. Notices de la Commission des sondages : en attente, notice n° 10419 « Pres IV ODOXA 8 decembre » (Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs, terrain des 2 et 3 décembre 2026, 1 202 inscrits sur 1 302 personnes) : l'article de Public Sénat du 8 décembre ne donne que des scores de second tour et le score de Marine Le Pen au premier tour, sans le détail de chaque hypothèse ; ni le rapport de l'institut ni une reprise complète n'ont été trouvés, rien n'est saisi. La notice de l'enquête Ipsos bva du 6 décembre n'est pas encore relevée. Sondages : aucune enquête ajoutée. Vie de la campagne : 1 déclaration ajoutée, Raphaël Glucksmann (6 décembre, meeting au Paris Event Center, rapporté par LCP et Public Sénat). Signaux écartés : la saisine du Conseil constitutionnel par Bruno Retailleau pour que l'élection ait lieu les 11 et 25 avril 2027 (Public Sénat, 8 décembre) n'est pas publiée comme déclaration, une déclaration du candidat datée du 2 décembre ayant déjà été publiée et la date de la saisine n'étant pas donnée ; les propos de Marine Le Pen sur la censure du budget devant l'Association de la presse présidentielle (Public Sénat, 7 décembre) ne sont pas publiés, la date de l'intervention n'étant pas précisée ; la réunion des parlementaires soutenant David Lisnard le 8 décembre (Public Sénat) ne comporte aucune citation du candidat. Mesures : 5 mesures ajoutées pour Raphaël Glucksmann à partir du compte rendu de son meeting du 6 décembre par Public Sénat (suppression de l'article 49.3, proportionnelle aux élections législatives, dissolution de l'Assemblée nationale après l'élection, loi pluriannuelle des finances locales, « état d'urgence industriel ») ; la hausse des salaires « de 85 à 150 euros » évoquée au même meeting n'est pas saisie, la source ne précisant ni la période ni le financement. Questionnaire : 2 positions renseignées pour Raphaël Glucksmann (test : scrutin proportionnel ; banque : suppression de l'article 49.3). Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 5 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Nicolas Dupont-Aignan, Dominique de Villepin et Marine Le Pen passés en revue sans mesure nouvelle ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés) ; Raphaël Glucksmann (voir ci-dessus). Rotation de la banque : thème institutions et démocratie passé en revue à partir des mesures ajoutées ce jour. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
