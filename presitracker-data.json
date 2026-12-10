@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T06:51:11Z",
+  "updatedAt": "2026-12-10T05:40:08Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -62600,6 +62600,16 @@
               "lcp-2026-08-28-villepin-nouvelle-abolition-des-privileges",
               "lafrancehumaniste-nd-programme-economique-20-propositions"
             ]
+          },
+          "revillondapreval": {
+            "value": 2,
+            "note": "Propose de supprimer l’ensemble des cotisations sociales, salariales et patronales, pour que le salaire brut soit intégralement versé (« brut = net »).",
+            "measureIds": [
+              "revillondapreval-fis-suppression-ir-is-cotisations"
+            ],
+            "sourceIds": [
+              "odanie2027-nd-le-manifeste-illustre"
+            ]
           }
         }
       },
@@ -62984,6 +62994,16 @@
             ],
             "sourceIds": [
               "avecretailleau-nd-projet-de-bruno-retailleau-travail-et"
+            ]
+          },
+          "revillondapreval": {
+            "value": 2,
+            "note": "Propose de supprimer la prime d’activité, avec le RSA, les allocations chômage et les APL, au profit d’une garantie d’emploi.",
+            "measureIds": [
+              "revillondapreval-eco-emploi-garanti-fin-aides-inactivite"
+            ],
+            "sourceIds": [
+              "odanie2027-nd-le-manifeste-illustre"
             ]
           }
         }
@@ -87975,6 +87995,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-10",
+      "text": "Recherche des nouveautés depuis la mise à jour du 9 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, 15 titres ont été lus : 4 titres du 9 décembre sur Public Sénat (budget, motion de censure, mouvement lycéen, La Poste) et 11 titres du 8 et du 9 décembre sur Toute l'Europe, dont aucun ne signale de candidature, de retrait ni d'investiture nouveaux ; la liste des candidats de Toute l'Europe (mise à jour le 3 décembre) et celle de LCP (mise à jour le 14 octobre) ne rapportent aucun fait postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés. Signaux écartés : la page d'Europe 1 sur Jean Lassalle, ouverte ce jour, date du 10 juillet 2026 (lancement d'une cagnotte, sans annonce de candidature) ; la page d'Europe 1 apparue lors de la recherche sur Lydie Massard date du 9 juillet 2026 et porte sur la candidature de Marine Le Pen ; le vote des adhérents des Écologistes sur une candidature autonome ou un ralliement, prévu du 10 au 13 décembre (Public Sénat, 21 septembre), n'a pas encore de résultat. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 en attente dans le relevé ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête publiée depuis la dernière mise à jour n'a été trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 6 décembre ou jamais nommés dans une rotation, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d’Apreval passés en revue sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés : la dépêche AFP sur le meeting de Nathalie Arthaud du 26 septembre et le compte rendu du meeting d'Anasse Kazib du 21 novembre par La Izquierda Diario ne contiennent aucune proposition absente du fichier). Rotation de la banque : thèmes économie et pouvoir d'achat et immigration passés en revue pour les candidats de la rotation à partir des mesures déjà saisies ; 2 positions renseignées pour Rémi Revillon d’Apreval (baisse des prélèvements sociaux pour augmenter le salaire net, à partir de la suppression des cotisations sociales ; suppression de la prime d'activité, à partir du remplacement des aides par une garantie d'emploi). Choix de méthode : la position de Jean-François Legendre sur la règle d'or n'est pas renseignée, son manifeste prévoyant des budgets à l'équilibre sans inscription dans la Constitution. Parrainages : aucun relevé nouveau. Aucun changement de statut, aucun fait de campagne ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-09",
       "text": "Sondages : 1 enquête ajoutée, Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (terrain des 2 et 3 décembre 2026, 1 302 personnes dont 1 202 inscrites, publiée le 8 décembre), en attente depuis le 8 décembre : trois hypothèses de premier tour et quatre duels de second tour, saisis d'après le rapport complet de l'institut publié sur odoxa.fr et contrôlés par les sommes ; notice n° 10419 de la Commission des sondages rattachée. La marge d'erreur retenue est celle de la notice (1,4 à 3,1 points) ; la page de méthodologie du rapport indique 1,4 à 3,3 points."
