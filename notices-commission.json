@@ -2,6 +2,20 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10423,
+      "title": "Pres IV IFOP LCI 10 décembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "institute": "Ifop",
+      "sponsors": [
+        "LCI",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-07",
+      "fieldworkEnd": "2026-12-09",
+      "sampleRegistered": 1884,
+      "sampleTotal": 2020
+    },
+    {
       "number": 10419,
       "title": "Pres IV ODOXA 8 decembre",
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
