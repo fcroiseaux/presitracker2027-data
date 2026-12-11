@@ -2,6 +2,20 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10424,
+      "title": "Pres Presitrack Vague 5 OPINIONWAY 10 décembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "Les Echos",
+        "Radio Classique"
+      ],
+      "fieldworkStart": "2026-12-08",
+      "fieldworkEnd": "2026-12-09",
+      "sampleRegistered": 944,
+      "sampleTotal": 1014
+    },
+    {
       "number": 10423,
       "title": "Pres IV IFOP LCI 10 décembre",
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
