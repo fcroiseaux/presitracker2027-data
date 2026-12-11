@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T05:40:08Z",
+  "updatedAt": "2026-12-11T05:48:15Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6324,6 +6324,34 @@
       "publisher": "LCP - Assemblée nationale",
       "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
       "date": "2026-12-06",
+      "kind": "presse"
+    },
+    "sudradio-2026-12-10-lisnard-antidote-aux-extremes": {
+      "title": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+      "publisher": "Sud Radio (AFP)",
+      "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+      "date": "2026-12-10",
+      "kind": "presse"
+    },
+    "boursorama-2026-12-10-lisnard-brigue-l-elysee": {
+      "title": "France-Lisnard brigue l'Elysée en \"antidote aux extrêmes\" et en \"adversaire du conformisme\"",
+      "publisher": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+      "date": "2026-12-10",
+      "kind": "presse"
+    },
+    "sudradio-2026-12-09-philippe-pari-de-la-verite": {
+      "title": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature",
+      "publisher": "Sud Radio (AFP)",
+      "url": "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir",
+      "date": "2026-12-09",
+      "kind": "presse"
+    },
+    "yahoo-2026-12-09-philippe-pari-de-la-verite": {
+      "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
+      "publisher": "Yahoo Actualités (AFP)",
+      "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-pari-v%C3%A9rit%C3%A9-080108512.html",
+      "date": "2026-12-09",
       "kind": "presse"
     }
   },
@@ -28195,7 +28223,8 @@
             "davidlisnard-2026-07-04-grand-meeting-saint-raphael",
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
             "unenouvelleenergie-2026-10-03-programme-chiffre",
-            "boursorama-2026-11-03-lisnard-gouvernement-commando"
+            "boursorama-2026-11-03-lisnard-gouvernement-commando",
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
           ],
           "history": [
             {
@@ -28339,7 +28368,8 @@
           "sourceIds": [
             "europe1-2026-05-27-aujourd-hui-en-france-on-depouille",
             "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
-            "unenouvelleenergie-2026-08-18-normes-et-agences"
+            "unenouvelleenergie-2026-08-18-normes-et-agences",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
           ],
           "history": [
             {
@@ -29285,7 +29315,9 @@
           "lastChanged": "2026-08-31",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-            "unenouvelleenergie-2026-10-03-securite-sociale"
+            "unenouvelleenergie-2026-10-03-securite-sociale",
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
           ],
           "history": [
             {
@@ -29301,16 +29333,18 @@
           "id": "lisnard-ret-desindexation-pensions-2000",
           "themeKey": "ret",
           "subthemeKey": "ret-pensions",
-          "title": "Gel des pensions supérieures à 2 200 € par mois",
-          "detail": "David Lisnard propose de geler les pensions de retraite supérieures à 2 200 € par mois, et non l'ensemble des pensions, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+          "title": "Désindexation partielle et provisoire des pensions supérieures à 2 200 € par mois",
+          "detail": "David Lisnard propose une désindexation « partielle et provisoire » des pensions de retraite supérieures à 2 200 € par mois, qu'il présente comme « la mesure la moins douloureuse », dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et Reuters repris par Boursorama. Dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026, il proposait de geler les pensions supérieures à 2 200 € par mois. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-03",
-          "lastChanged": "2026-10-29",
+          "lastChanged": "2026-12-11",
           "sourceIds": [
             "lecrayon-2026-10-11-lisnard-plan-200-milliards",
             "unenouvelleenergie-2026-08-03-retraite-capitalisation",
-            "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+            "europe1-2026-10-27-lisnard-objectif-elysee-2027",
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
           ],
           "history": [
             {
@@ -29328,6 +29362,17 @@
               "note": "Seuil porté d'environ 2 000 € à 2 200 € par mois, dans l'émission « Objectif Élysée 2027 » du 27 octobre 2026, selon Europe 1.",
               "sourceIds": [
                 "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+              ]
+            },
+            {
+              "date": "2026-12-11",
+              "type": "modification",
+              "before": "Gel des pensions supérieures à 2 200 € par mois — David Lisnard propose de geler les pensions de retraite supérieures à 2 200 € par mois, et non l'ensemble des pensions, précisé dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+              "after": "Désindexation partielle et provisoire des pensions supérieures à 2 200 € par mois — David Lisnard propose une désindexation « partielle et provisoire » des pensions de retraite supérieures à 2 200 € par mois, qu'il présente comme « la mesure la moins douloureuse », dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et Reuters repris par Boursorama. Dans l'émission « Objectif Élysée 2027 » (CNews et Europe 1) du 27 octobre 2026, il proposait de geler les pensions supérieures à 2 200 € par mois. Dans un entretien au Crayon publié le 11 octobre 2026, il proposait de ne plus indexer les pensions à partir d'environ 2 000 € par mois et d'affecter le différentiel à l'amorçage d'un étage obligatoire de retraite par capitalisation.",
+              "note": "Le gel annoncé le 27 octobre devient une désindexation partielle et provisoire, au même seuil de 2 200 €.",
+              "sourceIds": [
+                "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+                "boursorama-2026-12-10-lisnard-brigue-l-elysee"
               ]
             }
           ]
@@ -30163,6 +30208,102 @@
               "type": "ajout",
               "sourceIds": [
                 "boursorama-2026-11-03-lisnard-gouvernement-commando"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fin-400000-fonctionnaires-en-moins",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Réduction de 400 000 du nombre de fonctionnaires",
+          "detail": "David Lisnard propose de réduire de 400 000 le nombre de fonctionnaires, par un « vrai plan de management participatif » donnant la parole aux agents de terrain, sans calendrier précisé par les sources. Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio et selon Reuters repris par Boursorama.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+                "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-imm-titres-sejour-100000",
+          "themeKey": "imm",
+          "subthemeKey": "imm-regularisation",
+          "title": "Titres de séjour limités à 100 000 par an",
+          "detail": "David Lisnard propose de limiter à 100 000 par an le nombre de titres de séjour délivrés, proposition qu'il dit réitérer. Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon l'AFP reprise par Sud Radio.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-imm-decheance-nationalite-binationaux",
+          "themeKey": "imm",
+          "subthemeKey": "imm-nationalite",
+          "title": "Déchéance de nationalité des binationaux naturalisés auteurs d'infractions graves et répétées",
+          "detail": "David Lisnard propose de déchoir de la nationalité française les binationaux récemment naturalisés qui commettent des infractions « graves et répétées », selon l'AFP reprise par Sud Radio ; Reuters, repris par Boursorama, rapporte une déchéance visant les délinquants multirécidivistes ayant une double nationalité. Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+                "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-etr-pas-de-troupes-ukraine",
+          "themeKey": "etr",
+          "subthemeKey": "etr-ukraine",
+          "title": "Opposition à l'envoi de troupes combattantes françaises en Ukraine",
+          "detail": "David Lisnard s'oppose à l'envoi de troupes combattantes françaises en Ukraine (« Il ne faut pas devenir belligérant ») et estime que l'accord mettant fin au conflit « ne peut pas être une victoire de la Russie ». Déclaré dans l'émission « L'Heure de vérité » de France 2 le 10 décembre 2026, selon Reuters repris par Boursorama.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "boursorama-2026-12-10-lisnard-brigue-l-elysee"
               ]
             }
           ]
@@ -38704,7 +38845,9 @@
           "lastChanged": "2026-10-19",
           "sourceIds": [
             "edouardphilippe-nd-edouard-philippe-pour-une-france-plus",
-            "publicsenat-2026-11-18-philippe-projet-massif-serieux"
+            "publicsenat-2026-11-18-philippe-projet-massif-serieux",
+            "sudradio-2026-12-09-philippe-pari-de-la-verite",
+            "yahoo-2026-12-09-philippe-pari-de-la-verite"
           ],
           "history": [
             {
@@ -39656,7 +39799,9 @@
           "sourceIds": [
             "lcp-2026-09-30-retraites-edouard-philippe-veut-porter-l",
             "edouardphilippe-nd-edouard-philippe-pour-une-france-plus",
-            "publicsenat-2026-11-18-philippe-projet-massif-serieux"
+            "publicsenat-2026-11-18-philippe-projet-massif-serieux",
+            "sudradio-2026-12-09-philippe-pari-de-la-verite",
+            "yahoo-2026-12-09-philippe-pari-de-la-verite"
           ],
           "history": [
             {
@@ -40584,6 +40729,31 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-12-07-grand-oral-liberte-d-informer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philippe-inst-votations-annuelles",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Votations annuelles sur de grandes orientations",
+          "detail": "Édouard Philippe propose de « mieux associer les Français à l'exercice du pouvoir » par le retour du référendum et des « votations annuelles sur de grandes orientations », sans modalités précisées par la source. Figure dans son livre « Le Pari de la vérité » (JC Lattès), publié le 9 décembre 2026, selon l'AFP reprise par Sud Radio et Yahoo Actualités.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "sudradio-2026-12-09-philippe-pari-de-la-verite",
+            "yahoo-2026-12-09-philippe-pari-de-la-verite"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "sudradio-2026-12-09-philippe-pari-de-la-verite",
+                "yahoo-2026-12-09-philippe-pari-de-la-verite"
               ]
             }
           ]
@@ -87992,9 +88162,40 @@
         "lcp-2026-12-06-glucksmann-premier-grand-meeting-parisien",
         "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
       ]
+    },
+    {
+      "id": "evt-philippe-declaration-2026-12-09",
+      "date": "2026-12-09",
+      "type": "declaration",
+      "candidateIds": [
+        "philippe"
+      ],
+      "text": "Dans son livre « Le Pari de la vérité », publié le 9 décembre, se prononce sur sa candidature et ses priorités, selon l'AFP.",
+      "quote": "« Je n'ai jamais cru qu'on devait promettre tout et n'importe quoi à tout le monde pour gagner une élection. »",
+      "sourceIds": [
+        "sudradio-2026-12-09-philippe-pari-de-la-verite",
+        "yahoo-2026-12-09-philippe-pari-de-la-verite"
+      ]
+    },
+    {
+      "id": "evt-lisnard-declaration-2026-12-10",
+      "date": "2026-12-10",
+      "type": "declaration",
+      "candidateIds": [
+        "lisnard"
+      ],
+      "text": "Dans l'émission « L'Heure de vérité » de France 2, se prononce sur sa candidature, la dépense publique et l'immigration, selon l'AFP.",
+      "quote": "« Je pense que je suis le meilleur antidote aux extrêmes. »",
+      "sourceIds": [
+        "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-11",
+      "text": "Recherche des nouveautés depuis la mise à jour du 10 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, deux recherches générales sur les candidatures, retraits et ralliements de décembre ont été faites et leurs titres lus (une vingtaine de résultats, listes de candidats de Toute l'Europe, LCP, Public Sénat, CNews et ICI, articles sur le retrait de François Ruffin et sur Gabriel Attal) : aucun ne signale de candidature, de retrait ni d'investiture postérieurs aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés. Signaux écartés : la page d'Europe 1 sur Jean Lassalle, ouverte ce jour, date du 10 juillet 2026 (lancement d'une cagnotte) ; la page d'Europe 1 apparue lors de la recherche sur Lydie Massard date du 9 juillet 2026 et porte sur la candidature de Marine Le Pen ; l'article de La Gazette France sur Matthieu Pigasse date du 24 septembre 2026 ; un article de Sud Radio (AFP) du 2 décembre rapporte que Gabriel Attal entend mener sa campagne « jusqu'à son terme », sans changement de statut (déclaration du 2 décembre déjà saisie) ; trois autres pages d'Europe 1 apparues dans les résultats (dont une sur Élisabeth Borne) n'ont pas pu être ouvertes ; le vote interne des Écologistes, organisé du 10 au 13 décembre selon LCP (21 septembre), n'a pas encore de résultat. Notices de la Commission des sondages : notice n° 10423 « Pres IV IFOP LCI 10 décembre » (Ifop-Fiducial pour LCI et Sud Radio, terrain du 7 au 9 décembre, 2 020 personnes dont 1 884 inscrites) en attente : la page de l'institut (publiée le 10 décembre) a été lue, mais le rapport complet n'a pas pu être ouvert et aucune reprise de presse complète des scores par hypothèse n'a été trouvée ; l'enquête n'est donc pas saisie. La notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune autre enquête nouvelle trouvée. Mesures : David Lisnard, 4 mesures ajoutées d'après son passage dans « L'Heure de vérité » (France 2, 10 décembre), rapporté par l'AFP (Sud Radio) et Reuters (Boursorama) : réduction de 400 000 du nombre de fonctionnaires, titres de séjour limités à 100 000 par an, déchéance de nationalité des binationaux naturalisés auteurs d'infractions graves et répétées, opposition à l'envoi de troupes combattantes en Ukraine ; 1 mesure modifiée (le gel des pensions supérieures à 2 200 € devient une désindexation « partielle et provisoire » au même seuil) ; sources ajoutées à trois mesures confirmées (200 Md€ d'économies, suppression d'agences, mise en concurrence de l'assurance maladie). Édouard Philippe, 1 mesure ajoutée d'après la présentation de son livre « Le Pari de la vérité » (9 décembre) par l'AFP : votations annuelles sur de grandes orientations ; sources ajoutées à la retraite à 65 ans et à la sortie des 35 heures. Faits de campagne : 2 déclarations ajoutées (Édouard Philippe le 9 décembre, David Lisnard le 10 décembre). Choix de méthode : la proposition de David Lisnard de soumettre la fin de vie à référendum n'est pas saisie, l'AFP rapportant seulement qu'il ne l'exclut pas ; aucune position du questionnaire n'est renseignée à partir des mesures ajoutées, aucune question ne portant sur leur objet. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 7 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors Édouard Philippe et David Lisnard (voir ci-dessus), sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés). Rotation de la banque : thèmes finances publiques et retraites et protection sociale passés en revue pour les candidats de la rotation à partir des mesures déjà saisies, sans position nouvelle justifiée (le plan de 140 Md€ d'économies par an publié sur budget2027.fr ne mentionnant pas Éric Zemmour, sa position sur la réduction des dépenses n'est pas renseignée). Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-10",
       "text": "Recherche des nouveautés depuis la mise à jour du 9 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, 15 titres ont été lus : 4 titres du 9 décembre sur Public Sénat (budget, motion de censure, mouvement lycéen, La Poste) et 11 titres du 8 et du 9 décembre sur Toute l'Europe, dont aucun ne signale de candidature, de retrait ni d'investiture nouveaux ; la liste des candidats de Toute l'Europe (mise à jour le 3 décembre) et celle de LCP (mise à jour le 14 octobre) ne rapportent aucun fait postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux ; seuls des articles antérieurs déjà exploités ou des sites agrégateurs ont été trouvés. Signaux écartés : la page d'Europe 1 sur Jean Lassalle, ouverte ce jour, date du 10 juillet 2026 (lancement d'une cagnotte, sans annonce de candidature) ; la page d'Europe 1 apparue lors de la recherche sur Lydie Massard date du 9 juillet 2026 et porte sur la candidature de Marine Le Pen ; le vote des adhérents des Écologistes sur une candidature autonome ou un ralliement, prévu du 10 au 13 décembre (Public Sénat, 21 septembre), n'a pas encore de résultat. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 en attente dans le relevé ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête publiée depuis la dernière mise à jour n'a été trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 6 décembre ou jamais nommés dans une rotation, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d’Apreval passés en revue sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés : la dépêche AFP sur le meeting de Nathalie Arthaud du 26 septembre et le compte rendu du meeting d'Anasse Kazib du 21 novembre par La Izquierda Diario ne contiennent aucune proposition absente du fichier). Rotation de la banque : thèmes économie et pouvoir d'achat et immigration passés en revue pour les candidats de la rotation à partir des mesures déjà saisies ; 2 positions renseignées pour Rémi Revillon d’Apreval (baisse des prélèvements sociaux pour augmenter le salaire net, à partir de la suppression des cotisations sociales ; suppression de la prime d'activité, à partir du remplacement des aides par une garantie d'emploi). Choix de méthode : la position de Jean-François Legendre sur la règle d'or n'est pas renseignée, son manifeste prévoyant des budgets à l'équilibre sans inscription dans la Constitution. Parrainages : aucun relevé nouveau. Aucun changement de statut, aucun fait de campagne ni aucune échéance modifiés."
