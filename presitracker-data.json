@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:10:13Z",
+  "updatedAt": "2026-12-12T05:43:08Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6351,6 +6351,13 @@
       "title": "Présidentielle : Édouard Philippe, le \"pari de la vérité\" pour rebondir",
       "publisher": "Yahoo Actualités (AFP)",
       "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-pari-v%C3%A9rit%C3%A9-080108512.html",
+      "date": "2026-12-09",
+      "kind": "presse"
+    },
+    "publicsenat-2026-12-09-retailleau-propositions-concretes": {
+      "title": "Présidentielle : « Les Français ont le droit de connaître les propositions concrètes, pas seulement les images, des uns et des autres », lance Bruno Retailleau",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
       "date": "2026-12-09",
       "kind": "presse"
     }
@@ -47409,6 +47416,29 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-17-restos-du-coeur-debat-solidarite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-fin-collectif-budgetaire",
+          "themeKey": "fin",
+          "subthemeKey": "fin-economies",
+          "title": "Projet de loi de finances rectificative (« collectif budgétaire ») en cas d'élection",
+          "detail": "Bruno Retailleau annonce que, s'il est élu président de la République, il fera « un collectif budgétaire », soit un projet de loi de finances rectificative, estimant que le budget en cours d'examen sera adopté par le 49.3, selon Public Sénat (9 décembre 2026). La source ne précise ni le contenu ni le calendrier de ce collectif.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-09",
+          "lastChanged": "2026-12-09",
+          "sourceIds": [
+            "publicsenat-2026-12-09-retailleau-propositions-concretes"
+          ],
+          "history": [
+            {
+              "date": "2026-12-09",
+              "type": "ajout",
+              "sourceIds": [
+                "publicsenat-2026-12-09-retailleau-propositions-concretes"
               ]
             }
           ]
@@ -88524,6 +88554,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-12",
+      "text": "Recherche des nouveautés depuis la mise à jour du 11 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, une recherche générale sur les candidatures de décembre a été faite et ses titres lus (une quinzaine de résultats : listes de candidats de LCP, Public Sénat, Sud Radio et Slate, articles sur la candidature de Dominique de Villepin et de Bruno Retailleau), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article de LCP selon lequel François Hollande se déclarerait en décembre s'il devait être candidat date du 29 mai 2026, sans annonce depuis ; la page d'Europe 1 sur la cagnotte de Jean Lassalle date du 10 juillet 2026 ; l'article de Public Sénat sur les candidatures à droite et au centre (dont celle de Xavier Bertrand) date du 27 août 2026 ; le vote des adhérents des Écologistes sur l'accord avec La France insoumise se poursuit jusqu'au 13 décembre et n'a pas encore de résultat. Notices de la Commission des sondages : notice n° 10424 « Pres Presitrack Vague 5 OPINIONWAY 10 décembre » (OpinionWay pour Les Echos et Radio Classique, terrain du 8 au 9 décembre, 1 014 personnes dont 944 inscrites) en attente : ni la notice ni le rapport de l'institut n'ont pu être ouverts, la page de publication d'OpinionWay (« Présitrack 2027 – vague 5 ») ne donne que des fourchettes par candidat et aucune reprise de presse complète des scores par hypothèse n'a été trouvée ; l'enquête n'est donc pas saisie. La notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune autre enquête nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 8 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Natacha Polony, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue ; hors Bruno Retailleau, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés). Mesures : Bruno Retailleau, 1 mesure ajoutée d'après Public Sénat (9 décembre) : projet de loi de finances rectificative (« collectif budgétaire ») s'il est élu, contenu non précisé. Faits de campagne : aucun ajouté ; les propos de Bruno Retailleau rapportés par Public Sénat le 9 décembre ne sont pas publiés comme déclaration, l'article ne précisant ni le lieu ni la date de l'intervention. Rotation de la banque : thèmes santé et défense passés en revue pour les candidats de la rotation à partir des mesures déjà saisies, sans position nouvelle justifiée. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-11",
       "text": "Sondages : 1 enquête ajoutée, Ifop-Fiducial pour LCI et Sud Radio (terrain du 7 au 9 décembre 2026, 2 020 personnes dont 1 884 inscrites, publiée le 10 décembre), en attente depuis ce matin : cinq hypothèses de premier tour et quatre duels de second tour, saisis d'après la notice n° 10423 de la Commission des sondages, qui donne les scores par hypothèse, et contrôlés par les sommes. Dans l'hypothèse « offre élargie », la notice porte un tiret pour Nathalie Arthaud : aucun score n'est saisi pour elle. La marge d'erreur retenue est celle de la notice (0,4 à 2,8 points au premier tour, 2,9 à 3,1 points au second). Le rapport complet de l'institut n'a pas été ouvert : l'enquête est publiée sans lien vers le rapport."
