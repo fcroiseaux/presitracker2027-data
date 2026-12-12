@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:43:08Z",
+  "updatedAt": "2026-12-12T07:04:29Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -86706,6 +86706,183 @@
           ]
         }
       ]
+    },
+    {
+      "id": "opinionway-2026-12-09-les-echos",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "Les Echos",
+        "Radio Classique"
+      ],
+      "fieldworkStart": "2026-12-08",
+      "fieldworkEnd": "2026-12-09",
+      "publishedAt": "2026-12-10",
+      "population": "Échantillon de 944 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 014 personnes représentatif de la population française âgée de 18 ans et plus ; intentions de vote calculées sur les 663 personnes certaines d'aller voter (note 9 ou 10)",
+      "sampleSize": 1014,
+      "method": "Questionnaire auto-administré en ligne (CAWI), méthode des quotas (sexe, âge, catégorie socioprofessionnelle, catégorie d'agglomération, région de résidence) ; redressement sociodémographique et sur les votes au premier tour de la présidentielle 2022 et des législatives 2024",
+      "margin": "Entre 1,4 et 3,2 points pour 944 personnes, entre 1,7 et 3,8 points pour 663 personnes, entre 1,7 et 4,0 points pour 600 personnes (niveau de confiance de 95 %)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse 1 : Gabriel Attal et Édouard Philippe candidats (moins de 1 % : Teddy Riner)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "villepin",
+              "value": 1
+            },
+            {
+              "candidateId": "attal",
+              "value": 2
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse 2 : Édouard Philippe candidat du centre (moins de 1 % : Teddy Riner)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 16
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse 3 : Philippe et Lisnard candidats sans Attal et Retailleau (moins de 1 % : Teddy Riner)",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -88554,6 +88731,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-12",
+      "text": "Complément du 12 décembre : saisie de l'enquête OpinionWay pour Les Echos et Radio Classique (PrésiTrack, vague 5, terrain du 8 au 9 décembre 2026, 1 014 personnes dont 944 inscrites sur les listes électorales), restée en attente ce matin, à partir de la notice n° 10424 de la Commission des sondages, ouverte et lue ce jour. Trois hypothèses de premier tour, saisies d'après la colonne « Publié » de la notice ; Teddy Riner, crédité de moins de 1 % dans les trois hypothèses, n'a pas de score chiffré et figure dans le libellé de chaque hypothèse. L'enquête ne comporte pas de second tour. Les autres questions de l'enquête (intérêt pour la campagne, enjeux, image des candidats, budget) ne sont pas des intentions de vote et ne sont pas saisies."
+    },
     {
       "date": "2026-12-12",
       "text": "Recherche des nouveautés depuis la mise à jour du 11 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, une recherche générale sur les candidatures de décembre a été faite et ses titres lus (une quinzaine de résultats : listes de candidats de LCP, Public Sénat, Sud Radio et Slate, articles sur la candidature de Dominique de Villepin et de Bruno Retailleau), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article de LCP selon lequel François Hollande se déclarerait en décembre s'il devait être candidat date du 29 mai 2026, sans annonce depuis ; la page d'Europe 1 sur la cagnotte de Jean Lassalle date du 10 juillet 2026 ; l'article de Public Sénat sur les candidatures à droite et au centre (dont celle de Xavier Bertrand) date du 27 août 2026 ; le vote des adhérents des Écologistes sur l'accord avec La France insoumise se poursuit jusqu'au 13 décembre et n'a pas encore de résultat. Notices de la Commission des sondages : notice n° 10424 « Pres Presitrack Vague 5 OPINIONWAY 10 décembre » (OpinionWay pour Les Echos et Radio Classique, terrain du 8 au 9 décembre, 1 014 personnes dont 944 inscrites) en attente : ni la notice ni le rapport de l'institut n'ont pu être ouverts, la page de publication d'OpinionWay (« Présitrack 2027 – vague 5 ») ne donne que des fourchettes par candidat et aucune reprise de presse complète des scores par hypothèse n'a été trouvée ; l'enquête n'est donc pas saisie. La notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune autre enquête nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 8 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Natacha Polony, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue ; hors Bruno Retailleau, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés). Mesures : Bruno Retailleau, 1 mesure ajoutée d'après Public Sénat (9 décembre) : projet de loi de finances rectificative (« collectif budgétaire ») s'il est élu, contenu non précisé. Faits de campagne : aucun ajouté ; les propos de Bruno Retailleau rapportés par Public Sénat le 9 décembre ne sont pas publiés comme déclaration, l'article ne précisant ni le lieu ni la date de l'intervention. Rotation de la banque : thèmes santé et défense passés en revue pour les candidats de la rotation à partir des mesures déjà saisies, sans position nouvelle justifiée. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
