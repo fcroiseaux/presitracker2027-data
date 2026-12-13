@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:04:29Z",
+  "updatedAt": "2026-12-13T05:35:31Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6359,6 +6359,13 @@
       "publisher": "Public Sénat",
       "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
       "date": "2026-12-09",
+      "kind": "presse"
+    },
+    "outremers360-2026-11-27-le-pen-projet-outre-mer": {
+      "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
+      "publisher": "Outremers 360",
+      "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
+      "date": "2026-11-27",
       "kind": "presse"
     }
   },
@@ -26070,7 +26077,8 @@
           "firstSeen": "2026-11-27",
           "lastChanged": "2026-11-27",
           "sourceIds": [
-            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+            "outremers360-2026-11-27-le-pen-projet-outre-mer"
           ],
           "history": [
             {
@@ -26093,7 +26101,8 @@
           "firstSeen": "2026-11-27",
           "lastChanged": "2026-11-27",
           "sourceIds": [
-            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+            "outremers360-2026-11-27-le-pen-projet-outre-mer"
           ],
           "history": [
             {
@@ -26116,7 +26125,8 @@
           "firstSeen": "2026-11-27",
           "lastChanged": "2026-11-27",
           "sourceIds": [
-            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+            "outremers360-2026-11-27-le-pen-projet-outre-mer"
           ],
           "history": [
             {
@@ -26139,7 +26149,8 @@
           "firstSeen": "2026-11-27",
           "lastChanged": "2026-11-27",
           "sourceIds": [
-            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer"
+            "lcp-2026-11-27-ce-que-promet-marine-le-pen-aux-outre-mer",
+            "outremers360-2026-11-27-le-pen-projet-outre-mer"
           ],
           "history": [
             {
@@ -26170,6 +26181,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lcp-2026-11-27-le-pen-secret-de-l-instruction"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lepen-log-conseil-interministeriel-outre-mer",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Conseil interministériel consacré aux outre-mer au moins deux fois par an",
+          "detail": "Marine Le Pen propose de réunir un conseil interministériel consacré aux outre-mer « deux fois par an au moins », aux côtés de la création d'un ministère d'État des Outre-mer et du domaine maritime. Présenté lors de sa conférence de presse consacrée aux outre-mer du 27 novembre 2026, selon Outremers 360.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-11-27",
+          "lastChanged": "2026-11-27",
+          "sourceIds": [
+            "outremers360-2026-11-27-le-pen-projet-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-11-27",
+              "type": "ajout",
+              "sourceIds": [
+                "outremers360-2026-11-27-le-pen-projet-outre-mer"
               ]
             }
           ]
@@ -88731,6 +88765,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-13",
+      "text": "Recherche des nouveautés depuis la mise à jour du 12 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures de décembre ont été faites et leurs titres lus (une trentaine de résultats : listes de candidats de LCP, Public Sénat, Sud Radio, Slate et Toute l'Europe, articles sur les candidatures de Dominique de Villepin, de Bruno Retailleau et de Gabriel Attal), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis ; la liste de LCP n'a pas été mise à jour depuis le 3 décembre. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article de Public Sénat selon lequel Jean Lassalle « envisage fortement de se retirer » date du 15 mars 2022 et porte sur l'élection de 2022 ; l'article d'Europe 1 titré « Bernard Cazeneuve annonce sa candidature » date du 29 avril 2026, antérieur au statut déjà saisi ; la dépêche AFP sur la confirmation de la candidature de Xavier Bertrand n'a pas pu être ouverte et le fait correspondant (27 août 2026) est déjà saisi ; l'article du JDD « de Hollande à Bertrand, le retour des candidats » date du 2 septembre 2026 ; le vote des adhérents des Écologistes sur l'accord avec La France insoumise se termine le 13 décembre et n'a pas encore de résultat. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celles d'Ifop-Fiducial et d'OpinionWay publiées le 10 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 9 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue ; hors Marine Le Pen, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; l'entretien de Dominique de Villepin à LCP rapporté le 1er décembre ne donne pas de date d'enregistrement et n'est pas publié comme déclaration ; l'intervention de Raphaël Glucksmann du 7 décembre devant la presse présidentielle n'est pas publiée, une déclaration du 6 décembre étant déjà saisie pour la semaine). Mesures : Marine Le Pen, 1 mesure ajoutée d'après Outremers 360 (conférence de presse du 27 novembre 2026 sur les outre-mer) : conseil interministériel consacré aux outre-mer au moins deux fois par an ; le même article est ajouté comme source des mesures déjà saisies sur la loi de programmation pour les outre-mer, le ministère d'État des Outre-mer, la base interarmées de Nouméa et l'aller-retour annuel vers l'Hexagone. Les propositions présentées lors de la même conférence par Jordan Bardella (budget des outre-mer, octroi de mer, droit du sol, aide aux Comores, plan pour l'eau) ne sont pas attribuées à Marine Le Pen ; le plan pour l'eau à Mayotte, attribué à la candidate par Mayotte Hebdo et à Jordan Bardella par Outremers 360, n'est pas saisi. Faits de campagne : aucun ajouté ; les propos tenus par Marine Le Pen à son arrivée à Mayotte le 12 décembre n'ont pas pu être vérifiés (articles d'Outre-mer La 1ère et de France 24 inaccessibles) et ne sont pas publiés. Rotation de la banque : thème logement et territoires (outre-mer) passé en revue pour les candidats de la rotation à partir des mesures déjà saisies, sans position nouvelle justifiée. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-12",
       "text": "Complément du 12 décembre : saisie de l'enquête OpinionWay pour Les Echos et Radio Classique (PrésiTrack, vague 5, terrain du 8 au 9 décembre 2026, 1 014 personnes dont 944 inscrites sur les listes électorales), restée en attente ce matin, à partir de la notice n° 10424 de la Commission des sondages, ouverte et lue ce jour. Trois hypothèses de premier tour, saisies d'après la colonne « Publié » de la notice ; Teddy Riner, crédité de moins de 1 % dans les trois hypothèses, n'a pas de score chiffré et figure dans le libellé de chaque hypothèse. L'enquête ne comporte pas de second tour. Les autres questions de l'enquête (intérêt pour la campagne, enjeux, image des candidats, budget) ne sont pas des intentions de vote et ne sont pas saisies."
