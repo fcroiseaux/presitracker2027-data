@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:38:57Z",
+  "updatedAt": "2026-12-14T06:18:35Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -86931,6 +86931,328 @@
           ]
         }
       ]
+    },
+    {
+      "id": "elabe-2026-12-11",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldworkStart": "2026-12-10",
+      "fieldworkEnd": "2026-12-11",
+      "publishedAt": "2026-12-12",
+      "population": "Échantillon de 1 506 personnes, représentatif des résidents de France hexagonale âgés de 18 ans et plus, dont 1 420 inscrits sur les listes électorales ; intentions de vote calculées sur les inscrits ayant l'intention d'aller voter",
+      "sampleSize": 1506,
+      "method": "Questionnaire en ligne, méthode des quotas (sexe, âge, profession, région, catégorie d'agglomération) ; redressement sociodémographique et politique (législatives 2024 T1, présidentielle 2022 T1 et T2)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "reportUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+      "margin": "Entre 1,1 et 3,4 points",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Configuration 1 : offre large",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 17
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 1.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11.5
+            },
+            {
+              "candidateId": "polony",
+              "value": 1.5
+            },
+            {
+              "candidateId": "riner",
+              "value": 1.5
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 14.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 30
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Configuration 2 : Raphaël Glucksmann, Édouard Philippe et David Lisnard candidats",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 13
+            },
+            {
+              "candidateId": "philippe",
+              "value": 9.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Configuration 3 : François Hollande, Édouard Philippe et David Lisnard candidats",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "hollande",
+              "value": 8
+            },
+            {
+              "candidateId": "philippe",
+              "value": 10.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 19.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Configuration 4 : Raphaël Glucksmann et David Lisnard candidats",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 17
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 21
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Configuration 5 : Raphaël Glucksmann et Édouard Philippe candidats",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 15.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 38.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-12-11-t2",
+      "institute": "Elabe",
+      "sponsors": [
+        "BFMTV",
+        "La Tribune Dimanche"
+      ],
+      "fieldworkStart": "2026-12-10",
+      "fieldworkEnd": "2026-12-11",
+      "publishedAt": "2026-12-12",
+      "population": "Échantillon de 1 506 personnes, représentatif des résidents de France hexagonale âgés de 18 ans et plus, dont 1 420 inscrits sur les listes électorales ; intentions de vote calculées sur les inscrits ayant l'intention d'aller voter",
+      "sampleSize": 1506,
+      "method": "Questionnaire en ligne, méthode des quotas (sexe, âge, profession, région, catégorie d'agglomération) ; redressement sociodémographique et politique (législatives 2024 T1, présidentielle 2022 T1 et T2)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "reportUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+      "margin": "Entre 1,1 et 3,4 points",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "2nd tour : Mélenchon / Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 32.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 67.5
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "2nd tour : Glucksmann / Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 44
+            },
+            {
+              "candidateId": "lepen",
+              "value": 56
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "2nd tour : Philippe / Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 44
+            },
+            {
+              "candidateId": "lepen",
+              "value": 56
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "2nd tour : Lisnard / Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 50.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 49.5
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -88793,6 +89115,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-14",
+      "text": "Complément du 14 décembre : saisie de l'enquête Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026, 1 506 personnes dont 1 420 inscrites, publiée le 12 décembre), restée en attente ce matin. Le rapport complet de l'institut et la notice n° 10430 de la Commission des sondages ont été ouverts et lus ce jour ; les scores des deux documents concordent. Cinq hypothèses de premier tour et quatre duels de second tour, saisis un par un et contrôlés par les sommes ; le duel David Lisnard / Marine Le Pen est testé pour la première fois par l'institut. La marge d'erreur retenue est celle de la fiche technique (1,1 à 3,4 points). Les autres questions de l'enquête (sûreté du choix, intérêt pour la campagne, reports de voix) ne sont pas des intentions de vote et ne sont pas saisies. La notice n° 10430, dont le titre ne porte pas la mention habituelle, ne figure pas dans notices-commission.json : elle est rattachée directement à l'enquête."
+    },
     {
       "date": "2026-12-14",
       "text": "Recherche des nouveautés depuis la mise à jour du 13 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures et l'actualité de la campagne des 12 au 14 décembre ont été faites et leurs titres lus (une quarantaine de résultats : listes de candidats de LCP, Toute l'Europe, Le JDD, franceinfo et Public Sénat, articles sur le vote des adhérents des Écologistes et sur L'Après), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article de LCP selon lequel François Hollande se déclarerait en décembre s'il devait être candidat date du 29 mai 2026, sans annonce depuis ; le Parlement de L'Après des 12 et 13 décembre est suivi d'un vote des militants clos le 15 décembre, dont le résultat n'est pas connu (articles de Planet, de 20 Minutes repris par Yahoo! Actualités et de Parlons Politique des 20 et 25 novembre). Faits de campagne : 1 fait ajouté, alliance (Jean-Luc Mélenchon, Marine Tondelier) : l'accord de coalition entre Les Écologistes et La France insoumise est approuvé par 67 % des suffrages exprimés des adhérents des Écologistes, participation de 75 %, à l'issue d'un vote électronique du 10 au 13 décembre, d'après Public Sénat et LCP (13 décembre) ; les deux articles divergent sur les options soumises au vote, ce point n'est pas repris. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json (dernier relevé : notice n° 10424) ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : enquête Elabe pour BFMTV et La Tribune Dimanche publiée le 12 décembre en attente, non saisie : le rapport de l'institut (elabe.fr) n'a pas pu être ouvert (accès refusé par l'environnement d'exécution), la notice n'est pas encore relevée, et les reprises de presse trouvées (Le JDD du 13 décembre, BFMTV repris par Beloud) ne donnent ni les dates de terrain, ni l'échantillon, ni les scores complets de chaque hypothèse ; les chiffres d'un site agrégateur ne sont pas utilisés. Aucune autre enquête nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 10 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés). Mesures : aucune ajoutée, modifiée ni abandonnée. Questionnaire et banque : aucune position nouvelle renseignée, aucune mesure n'ayant été ajoutée ; la rotation de la banque n'a pas été faite ce jour et reprendra à la prochaine mise à jour. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
