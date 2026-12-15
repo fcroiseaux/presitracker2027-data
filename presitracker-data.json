@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T06:18:35Z",
+  "updatedAt": "2026-12-15T05:36:14Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6380,6 +6380,34 @@
       "publisher": "LCP-Assemblée nationale",
       "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
       "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "lyonmag-2026-12-13-lisnard-candidature-de-rupture": {
+      "title": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+      "publisher": "Lyon Mag",
+      "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+      "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "europe1-2026-12-14-attal-absence-de-primaire": {
+      "title": "Présidentielle : Gabriel Attal prend acte de l'absence de primaire et entend «maintenir» sa candidature",
+      "publisher": "Europe 1 (avec AFP)",
+      "url": "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004",
+      "date": "2026-12-14",
+      "kind": "presse"
+    },
+    "lcp-2026-12-14-attal-primaire-n-aura-pas-lieu": {
+      "title": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+      "publisher": "LCP-Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+      "date": "2026-12-14",
+      "kind": "presse"
+    },
+    "arabnews-2026-12-14-melenchon-martinique": {
+      "title": "En meeting depuis la Martinique, Mélenchon adresse un «0/20» à Lisnard",
+      "publisher": "Arab News en français (AFP)",
+      "url": "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888",
+      "date": "2026-12-14",
       "kind": "presse"
     }
   },
@@ -27323,7 +27351,8 @@
           "lastChanged": "2026-07-04",
           "sourceIds": [
             "davidlisnard-2026-07-04-grand-meeting-saint-raphael",
-            "unenouvelleenergie-2026-08-18-allocation-unique"
+            "unenouvelleenergie-2026-08-18-allocation-unique",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -28065,7 +28094,8 @@
           "lastChanged": "2026-08-31",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
-            "unenouvelleenergie-2026-10-03-assouplir-les-35-heures"
+            "unenouvelleenergie-2026-10-03-assouplir-les-35-heures",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -28279,7 +28309,8 @@
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
             "unenouvelleenergie-2026-10-03-programme-chiffre",
             "boursorama-2026-11-03-lisnard-gouvernement-commando",
-            "sudradio-2026-12-10-lisnard-antidote-aux-extremes"
+            "sudradio-2026-12-10-lisnard-antidote-aux-extremes",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -28441,15 +28472,16 @@
           "themeKey": "fis",
           "subthemeKey": "fis-revenu",
           "title": "Alignement par la baisse de la CSG des actifs sur celle des inactifs",
-          "detail": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+          "detail": "David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie. Lors de son meeting de Lyon le 13 décembre 2026, il promet de diminuer de trois points la CSG des actifs pour augmenter leur salaire net, selon Lyon Mag.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-08-31",
-          "lastChanged": "2026-08-31",
+          "lastChanged": "2026-12-15",
           "sourceIds": [
             "nouvelleenergie-2026-08-31-discours-de-la-gagne",
             "unenouvelleenergie-2026-10-03-travail-paie-plus",
-            "europe1-2026-10-27-lisnard-objectif-elysee-2027"
+            "europe1-2026-10-27-lisnard-objectif-elysee-2027",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -28457,6 +28489,16 @@
               "type": "ajout",
               "sourceIds": [
                 "nouvelleenergie-2026-08-31-discours-de-la-gagne"
+              ]
+            },
+            {
+              "date": "2026-12-15",
+              "type": "modification",
+              "before": "Alignement par la baisse de la CSG des actifs sur celle des inactifs — David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie.",
+              "after": "Alignement par la baisse de la CSG des actifs sur celle des inactifs — David Lisnard propose d'aligner à la baisse le taux de CSG des actifs sur celui des inactifs (taux qu'il cite de mémoire : 9,2 % et 6,6 %), en le finançant par la réduction d'un tiers, puis de moitié, d'organismes publics qu'il juge inutiles. Annoncé au discours de La Gagne (Cannes) fin août 2026, selon le site de Nouvelle Énergie. Lors de son meeting de Lyon le 13 décembre 2026, il promet de diminuer de trois points la CSG des actifs pour augmenter leur salaire net, selon Lyon Mag.",
+              "note": "Ampleur de la baisse précisée : trois points.",
+              "sourceIds": [
+                "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
               ]
             }
           ]
@@ -28498,7 +28540,8 @@
           "sourceIds": [
             "davidlisnard-2026-01-21-meeting-de-paris",
             "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
-            "unenouvelleenergie-2026-08-03-200-milliards-economies"
+            "unenouvelleenergie-2026-08-03-200-milliards-economies",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -28761,7 +28804,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "unenouvelleenergie-nd-reussir-une-nouvelle-ambition"
+            "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -29346,7 +29390,8 @@
           "sourceIds": [
             "unenouvelleenergie-nd-reussir-une-nouvelle-ambition",
             "lecrayon-2026-10-11-lisnard-plan-200-milliards",
-            "unenouvelleenergie-2026-08-03-retraite-capitalisation"
+            "unenouvelleenergie-2026-08-03-retraite-capitalisation",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -29724,7 +29769,8 @@
           "firstSeen": "2026-10-19",
           "lastChanged": "2026-10-19",
           "sourceIds": [
-            "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard"
+            "unenouvelleenergie-nd-sante-le-projet-de-david-lisnard",
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
           ],
           "history": [
             {
@@ -30359,6 +30405,121 @@
               "type": "ajout",
               "sourceIds": [
                 "boursorama-2026-12-10-lisnard-brigue-l-elysee"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fis-suppression-part-etat-accise-electricite",
+          "themeKey": "fis",
+          "subthemeKey": "fis-consommation",
+          "title": "Suppression de la part de l'accise sur l'électricité revenant à l'État",
+          "detail": "David Lisnard propose de supprimer la part de l'accise sur l'électricité revenant à l'État. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-ent-exoneration-jeunes-entrepreneurs",
+          "themeKey": "ent",
+          "subthemeKey": "ent-pme",
+          "title": "Douze mois d'exonération de cotisations sociales pour les jeunes entrepreneurs",
+          "detail": "David Lisnard propose douze mois d'exonération de cotisations sociales pour les jeunes entrepreneurs. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fin-silence-administration-vaut-accord",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Généralisation du principe selon lequel le silence de l'administration vaut accord",
+          "detail": "David Lisnard propose de généraliser le principe selon lequel le silence de l'administration vaut accord, et d'empêcher les services publics de réclamer plusieurs fois des documents dont ils disposent déjà. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-san-guichet-unique-secu-complementaires",
+          "themeKey": "san",
+          "subthemeKey": "san-organisation",
+          "title": "Guichet unique entre la Sécurité sociale et les complémentaires",
+          "detail": "David Lisnard propose de mettre fin à la double gestion entre la Sécurité sociale et les complémentaires par un guichet unique, au libre choix des assurés. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-sec-analyse-video-ia",
+          "themeKey": "sec",
+          "subthemeKey": "sec-police",
+          "title": "Généralisation de l'analyse vidéo par intelligence artificielle",
+          "detail": "David Lisnard propose de généraliser l'analyse vidéo par intelligence artificielle pour faciliter les interpellations lors de violences. Annoncé lors de son meeting de Lyon (Eurexpo) le 13 décembre 2026, selon Lyon Mag.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
               ]
             }
           ]
@@ -37575,7 +37736,8 @@
           "firstSeen": "2026-11-06",
           "lastChanged": "2026-11-06",
           "sourceIds": [
-            "lcp-2026-11-06-ce-qui-change-programme-melenchon"
+            "lcp-2026-11-06-ce-qui-change-programme-melenchon",
+            "arabnews-2026-12-14-melenchon-martinique"
           ],
           "history": [
             {
@@ -89112,9 +89274,40 @@
         "publicsenat-2026-12-13-ecologistes-approuvent-coalition-lfi",
         "lcp-2026-12-13-ecologistes-approuvent-accord-coalition-lfi"
       ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-13",
+      "date": "2026-12-13",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Lors d'un meeting au Robert (Martinique), se prononce sur l'indépendance de la Nouvelle-Calédonie, selon l'AFP reprise par Arab News en français.",
+      "quote": "« faire un referendum de tout le pays, puis en Kanaky-Nouvelle Calédonie, pour reposer la question de l'indépendance »",
+      "sourceIds": [
+        "arabnews-2026-12-14-melenchon-martinique"
+      ]
+    },
+    {
+      "id": "evt-attal-declaration-2026-12-14",
+      "date": "2026-12-14",
+      "type": "declaration",
+      "candidateIds": [
+        "attal"
+      ],
+      "text": "Dans un entretien au Figaro publié le 14 décembre, se prononce sur l'absence de primaire et sur le maintien de sa candidature, selon Europe 1 et LCP.",
+      "quote": "« Dès lors que cette primaire n'a pas lieu, il n'y a plus d'outil de sélection des candidatures avant le premier tour. L'important maintenant, c'est que chacun fasse campagne avec son projet, sa ligne politique. »",
+      "sourceIds": [
+        "europe1-2026-12-14-attal-absence-de-primaire",
+        "lcp-2026-12-14-attal-primaire-n-aura-pas-lieu"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-15",
+      "text": "Recherche des nouveautés depuis la mise à jour du 14 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures et l'actualité de la campagne des 13 au 15 décembre ont été faites et leurs titres lus (une cinquantaine de résultats : listes de candidats de LCP, Toute l'Europe, ICI et CNews, articles sur Teddy Riner, sur le meeting de David Lisnard à Lyon, sur le meeting de Jean-Luc Mélenchon en Martinique et sur l'entretien de Gabriel Attal au Figaro), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article du site Le Rempart selon lequel François Hollande « annoncera sa candidature fin décembre » date du 3 septembre 2026 et ne rapporte aucune annonce ; l'article d'Europe Infos du 2 décembre évoquant une rumeur de retrait de Teddy Riner ne fait état d'aucune confirmation, et l'article d'Ouest-France sur sa campagne n'a pas pu être ouvert. Le résultat du vote des militants de L'Après, clos le 15 décembre, n'est pas encore connu. Faits de campagne : 2 déclarations ajoutées, Jean-Luc Mélenchon (meeting au Robert, Martinique, le 13 décembre, sur l'indépendance de la Nouvelle-Calédonie, d'après l'AFP reprise par Arab News en français, l'article de France 24 n'ayant pas pu être ouvert) et Gabriel Attal (entretien au Figaro publié le 14 décembre, sur l'absence de primaire et le maintien de sa candidature, d'après Europe 1 et LCP ; il y déclare disposer « des parrainages pour me présenter », sans chiffre, ce qui n'est pas saisi comme relevé de parrainages). Le meeting de David Lisnard à Lyon du 13 décembre n'est pas publié comme déclaration, une déclaration ayant déjà été saisie pour la même semaine (10 décembre). Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json (dernier relevé du 11 décembre) ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celle d'Elabe publiée le 12 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 11 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors David Lisnard, Gabriel Attal et Jean-Luc Mélenchon (voir ci-dessus et ci-dessous), sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; la proposition de « votations annuelles » d'Édouard Philippe rapportée par LCP est déjà saisie). Mesures : David Lisnard, 5 mesures ajoutées d'après le compte rendu par Lyon Mag de son meeting de Lyon (Eurexpo) du 13 décembre : suppression de la part de l'accise sur l'électricité revenant à l'État, douze mois d'exonération de cotisations sociales pour les jeunes entrepreneurs, généralisation du principe selon lequel le silence de l'administration vaut accord, guichet unique entre la Sécurité sociale et les complémentaires, généralisation de l'analyse vidéo par intelligence artificielle ; 1 mesure modifiée (alignement par la baisse de la CSG des actifs : ampleur précisée à trois points) ; la même source est ajoutée, sans changement, à 7 mesures qu'elle confirme (temps de travail fixé par accord d'entreprise, impôts de production divisés par deux, suppression des ARS, allocation sociale unique plafonnée, passage progressif à la capitalisation, référendum sur la politique migratoire, 80 Md€ d'économies). Jean-Luc Mélenchon : la dépêche AFP sur le meeting de Martinique est ajoutée comme source de la mesure sur l'indépendance de la Kanaky-Nouvelle-Calédonie, sans changement. Questionnaire et banque : aucune position nouvelle renseignée ; les thèmes fiscalité, entreprises et travail, santé et sécurité de la banque ont été passés en revue pour David Lisnard à partir des mesures ajoutées, sans position nouvelle justifiée (le guichet unique au libre choix des assurés est cohérent avec la position déjà renseignée sur le choix de l'organisme d'assurance maladie). Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-14",
       "text": "Complément du 14 décembre : saisie de l'enquête Elabe pour BFMTV et La Tribune Dimanche (terrain du 10 au 11 décembre 2026, 1 506 personnes dont 1 420 inscrites, publiée le 12 décembre), restée en attente ce matin. Le rapport complet de l'institut et la notice n° 10430 de la Commission des sondages ont été ouverts et lus ce jour ; les scores des deux documents concordent. Cinq hypothèses de premier tour et quatre duels de second tour, saisis un par un et contrôlés par les sommes ; le duel David Lisnard / Marine Le Pen est testé pour la première fois par l'institut. La marge d'erreur retenue est celle de la fiche technique (1,1 à 3,4 points). Les autres questions de l'enquête (sûreté du choix, intérêt pour la campagne, reports de voix) ne sont pas des intentions de vote et ne sont pas saisies. La notice n° 10430, dont le titre ne porte pas la mention habituelle, ne figure pas dans notices-commission.json : elle est rattachée directement à l'enquête."
