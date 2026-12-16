@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:14:28Z",
+  "updatedAt": "2026-12-16T05:34:53Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6541,6 +6541,13 @@
       "url": "https://www.npolony.fr/projet/carburants",
       "kind": "programme",
       "date": "2026-09-23"
+    },
+    "mesinfos-2026-12-16-roussel-isere": {
+      "title": "Présidentielle 2027 : pourquoi Fabien Roussel s'est rendu en Isère mardi 15 décembre ?",
+      "publisher": "mesinfos (ESSOR Isère)",
+      "url": "https://mesinfos.fr/auvergne-rhone-alpes/presidentielle-2027-pourquoi-fabien-roussel-s-est-rendu-en-isere-mardi-15-decembre-345413.html",
+      "kind": "presse",
+      "date": "2026-12-16"
     }
   },
   "candidates": [
@@ -92032,9 +92039,26 @@
       "sourceIds": [
         "npolony-2026-12-12-discours-premier-meeting"
       ]
+    },
+    {
+      "id": "evt-roussel-declaration-2026-12-15",
+      "date": "2026-12-15",
+      "type": "declaration",
+      "candidateIds": [
+        "roussel"
+      ],
+      "text": "Lors d'un déplacement en Isère, se prononce sur la part de l'industrie dans le PIB, en citant une étude de France Stratégie, selon ESSOR Isère.",
+      "quote": "« Et si on atteint ces 15 %, on pourrait recréer deux millions d'emplois dans notre pays. »",
+      "sourceIds": [
+        "mesinfos-2026-12-16-roussel-isere"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-16",
+      "text": "Recherche des nouveautés depuis la mise à jour du 15 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures et l'actualité de la campagne des 15 et 16 décembre ont été faites et leurs titres lus (une soixantaine de résultats : listes de candidats de Public Sénat et de LCP, articles sur le ralliement des Écologistes à Jean-Luc Mélenchon, sur le déplacement de Fabien Roussel en Isère et sur la mise en retrait de David Lisnard de la présidence de l'Association des maires de France), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : le ralliement des Écologistes à Jean-Luc Mélenchon (vote du 13 décembre) est déjà saisi ; la mise en retrait de David Lisnard de la présidence de l'Association des maires de France à compter du 15 janvier, annoncée par un communiqué de l'association du 15 décembre (rapporté par L'Express via Orange Actualités), ne relève d'aucun type de fait de campagne et ne change pas encore ses fonctions ; les pages Europe 1 sur la cagnotte de Jean Lassalle et sur la primaire du PS datent du 10 juillet 2026. Le résultat du vote des militants de L'Après n'a été trouvé dans aucune source ouverte (l'article de CNews du 15 décembre sur ce sujet n'a pas pu être ouvert). Faits de campagne : 1 déclaration ajoutée, Fabien Roussel (déplacement en Isère le 15 décembre, sur la part de l'industrie dans le PIB, d'après ESSOR Isère sur mesinfos, publié le 16 décembre) ; le chiffre de 15 % du PIB y est présenté comme un scénario d'une étude de France Stratégie et non comme un objectif du candidat, il n'est donc pas saisi comme mesure. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json (dernier relevé du 11 décembre) ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celle d'Elabe publiée le 12 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 12 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés : l'article de Sud Radio du 11 décembre sur Teddy Riner ne donne ni proposition ni chiffre de parrainages, les entretiens de Bruno Retailleau à Sud Radio du 18 novembre et à Public Sénat du 1er décembre portent sur des propositions déjà saisies) ; Natacha Polony, dont la fiche a été complétée le 15 décembre, n'a pas été revue de nouveau. Mesures : aucune ajoutée, modifiée ni abandonnée. Questionnaire et banque : aucune position nouvelle renseignée, aucune mesure n'ayant été ajoutée. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-15",
       "text": "Mise à jour complémentaire de la fiche de Natacha Polony, à la suite d'un signalement reçu par l'adresse d'assistance : la fiche ne reposait que sur quatre sources de presse et d'entretiens antérieures au 14 octobre, et le site de campagne de la candidate (npolony.fr) n'y était pas enregistré. Les pages signalées ont toutes été ouvertes et lues ce jour : le texte du discours du premier meeting (Paris, 12 décembre 2026), le document « 15 mesures pour changer la France » (non daté, décembre 2026), les programmes Outre-mer (version du 29 novembre) et Handicap (version du 1er décembre) et les quinze propositions de la page « Le projet ». 19 sources ajoutées, toutes du site de campagne. 100 mesures ajoutées, datées de leur source (la date du jour pour celles qui ne figurent que dans le document non daté) ; les mesures tirées de vidéos antérieures portent la date indiquée par la page. 1 mesure modifiée : la hausse des salaires annoncée « de 20 à 30 % » le 14 octobre est désormais formulée en montant, 250 € nets par mois jusqu'à 4 500 € brut. 10 mesures existantes reçoivent une source de confirmation, sans changement de texte. Lorsque le discours et le document écrit donnent des chiffres différents (fonds souverain : 40 Md€ par an sur dix ans et 2037 dans le discours, 27 Md€ par an sur quinze ans et 2040 dans le document), les deux sont rapportés. Positions renseignées : 6 sur le test (ISF, successions, pôle public du médicament, peines planchers, référendum d'initiative citoyenne, encadrement des loyers) et 14 sur la banque, chacune rattachée à une mesure sourcée. 1 fait de campagne ajouté (déclaration du 12 décembre sur les salaires, citée d'après le texte publié par la campagne, qui précise que seul le prononcé fait foi). Adresses du site et du projet renseignées sur la fiche. Non repris : les passages du discours sans proposition isolable, les mesures propres à chaque territoire du programme Outre-mer au-delà de ses quinze engagements, les pages « Actualités », « Vidéos » et la revue de presse, qui renvoient à des contenus déjà couverts ou à la presse."
