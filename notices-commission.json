@@ -2,6 +2,47 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10436,
+      "title": "Pres IV YOUGOV Le HuffPost 17 décembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldworkStart": "2026-12-09",
+      "fieldworkEnd": "2026-12-15",
+      "sampleRegistered": null,
+      "sampleTotal": 1135
+    },
+    {
+      "number": 10434,
+      "title": "Pres IV IFOP 16 decembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "institute": "Ifop",
+      "sponsors": [
+        "LCI",
+        "le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-16",
+      "sampleRegistered": 1605,
+      "sampleTotal": 1703
+    },
+    {
+      "number": 10433,
+      "title": "Pres IV OPINIONWAY Cnews 15 decembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-15",
+      "sampleRegistered": 1001,
+      "sampleTotal": 1032
+    },
+    {
       "number": 10424,
       "title": "Pres Presitrack Vague 5 OPINIONWAY 10 décembre",
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
