@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T05:34:53Z",
+  "updatedAt": "2026-12-17T05:37:40Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6548,6 +6548,33 @@
       "url": "https://mesinfos.fr/auvergne-rhone-alpes/presidentielle-2027-pourquoi-fabien-roussel-s-est-rendu-en-isere-mardi-15-decembre-345413.html",
       "kind": "presse",
       "date": "2026-12-16"
+    },
+    "melenchon2027-2026-12-10-plan-outre-mer": {
+      "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+      "publisher": "La France insoumise (melenchon2027.fr)",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+      "date": "2026-12-10",
+      "kind": "programme"
+    },
+    "melenchon2027-2026-12-10-plan-outre-mer-pdf": {
+      "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique, version PDF)",
+      "publisher": "La France insoumise (melenchon2027.fr)",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_version-web.pdf",
+      "kind": "programme"
+    },
+    "outremers360-2026-12-13-lfi-plan-outre-mer": {
+      "title": "Présidentielle 2027 : LFI souhaite « faire des dits Outre-mer les avant-postes du progrès humain »",
+      "publisher": "Outremers 360",
+      "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-souhaite-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain",
+      "date": "2026-12-13",
+      "kind": "presse"
+    },
+    "orange-2026-12-16-le-pen-boulet-au-pied": {
+      "title": "Présidentielle 2027 : prête à \"faire campagne avec un boulet au pied\", Marine Le Pen se confie sur la course à l’Élysée",
+      "publisher": "Orange Actualités (6Médias avec L'Express)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-prete-a-faire-campagne-avec-un-boulet-au-pied-marine-le-pen-se-confie-sur-la-course-a-l-elysee-l-express-via-6medias-CNT000002uhyZN.html",
+      "date": "2026-12-16",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -35932,7 +35959,8 @@
           "firstSeen": "2026-01-22",
           "lastChanged": "2026-01-22",
           "sourceIds": [
-            "melenchon2027-2026-01-22-laec-ch14-s3-le-droit-a-leau-dans-les"
+            "melenchon2027-2026-01-22-laec-ch14-s3-le-droit-a-leau-dans-les",
+            "melenchon2027-2026-12-10-plan-outre-mer"
           ],
           "history": [
             {
@@ -36001,7 +36029,8 @@
           "firstSeen": "2026-01-22",
           "lastChanged": "2026-01-22",
           "sourceIds": [
-            "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des"
+            "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des",
+            "melenchon2027-2026-12-10-plan-outre-mer"
           ],
           "history": [
             {
@@ -36095,7 +36124,8 @@
           "firstSeen": "2026-01-22",
           "lastChanged": "2026-01-22",
           "sourceIds": [
-            "melenchon2027-2026-01-22-laec-ch12-s3-les-outre-mer-avant-postes"
+            "melenchon2027-2026-01-22-laec-ch12-s3-les-outre-mer-avant-postes",
+            "melenchon2027-2026-12-10-plan-outre-mer"
           ],
           "history": [
             {
@@ -36143,7 +36173,8 @@
           "firstSeen": "2026-01-22",
           "lastChanged": "2026-01-22",
           "sourceIds": [
-            "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des"
+            "melenchon2027-2026-01-22-laec-ch7-s2-en-finir-avec-labandon-des",
+            "melenchon2027-2026-12-10-plan-outre-mer"
           ],
           "history": [
             {
@@ -38047,6 +38078,258 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-11-12-grand-oral-services-publics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-log-outre-mer-plan-investissement-2-md",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Plan d'investissement de 2 Md€ par an pour les Outre-mer",
+          "detail": "Jean-Luc Mélenchon propose d'engager 2 milliards d'euros par an, soit 10 milliards sur le quinquennat, dans un plan pluriannuel d'investissement pour les Outre-mer (canalisations, énergies renouvelables, agriculture, services publics). Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+            "outremers360-2026-12-13-lfi-plan-outre-mer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf",
+                "outremers360-2026-12-13-lfi-plan-outre-mer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-log-outre-mer-prix-billets-avion",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Contrôle des prix des billets d'avion entre les Outre-mer et l'Hexagone",
+          "detail": "Jean-Luc Mélenchon propose de contrôler, « et bloquer si nécessaire », le prix des billets d'avion entre les Outre-mer et l'Hexagone, et de lancer un audit de l'oligopole du secteur aérien. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-log-outre-mer-colis-postaux",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Prix des colis postaux vers les Outre-mer aligné sur le tarif intra-Hexagone",
+          "detail": "Jean-Luc Mélenchon propose d'aligner le prix des colis postaux à destination des Outre-mer sur le tarif pratiqué à l'intérieur de l'Hexagone. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-eco-outre-mer-distribution-25-pourcent",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Plafond de 25 % de parts de marché pour les groupes de distribution dans les Outre-mer",
+          "detail": "Jean-Luc Mélenchon propose d'interdire aux groupes de distribution de détenir plus de 25 % de parts de marché dans les Outre-mer et de durcir le plafonnement des marges arrière. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-eco-outre-mer-prime-vie-chere",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prestations",
+          "title": "Extension de la prime de vie chère dans les Outre-mer",
+          "detail": "Jean-Luc Mélenchon propose d'étendre la prime de vie chère aux bénéficiaires des minima sociaux et aux personnes vivant sous le seuil de pauvreté dans les Outre-mer. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-log-outre-mer-annulation-dettes-eau",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Annulation des dettes d'eau liées aux défaillances des opérateurs dans les Outre-mer",
+          "detail": "Jean-Luc Mélenchon propose d'annuler la « dette citoyenne » liée aux erreurs de facturation des anciens opérateurs de l'eau ou aux impayés pour service non rendu, d'arrêter le recouvrement forcé et, en cas de pénurie, de distribuer de l'eau en bouteille (plan ORSEC-eau) en plafonnant son prix là où le service est défaillant. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-san-outre-mer-coefficient-geographique",
+          "themeKey": "san",
+          "subthemeKey": "san-hopital",
+          "title": "Revalorisation du coefficient géographique des hôpitaux d'Outre-mer",
+          "detail": "Jean-Luc Mélenchon propose de revaloriser le coefficient géographique des établissements de santé de La Réunion, de Mayotte, de la Guadeloupe, de la Martinique et de la Guyane, et de constituer une réserve médicale stratégique. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-inst-outre-mer-conference-avenir-institutionnel",
+          "themeKey": "inst",
+          "subthemeKey": "inst-decentralisation",
+          "title": "Conférence sur l'avenir institutionnel des Outre-mer",
+          "detail": "Jean-Luc Mélenchon propose d'organiser « une conférence sur l'avenir institutionnel des territoires insulaires et éloignés » et de respecter le degré d'autonomie que chaque population exige, « selon le calendrier qu'elles décident ». Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-imm-mayotte-fin-regime-exception",
+          "themeKey": "imm",
+          "subthemeKey": "imm-nationalite",
+          "title": "Fin du régime d'exception à Mayotte et garantie du droit du sol",
+          "detail": "Jean-Luc Mélenchon propose de mettre fin à l'état d'exception à Mayotte, qui concentre selon le plan 96 % des placements en rétention des Outre-mer, et d'y garantir le droit du sol. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "melenchon-agr-outre-mer-posei",
+          "themeKey": "agr",
+          "subthemeKey": "agr-revenus",
+          "title": "Maintien et revalorisation du POSEI",
+          "detail": "Jean-Luc Mélenchon propose de maintenir le programme européen d'aide à l'agriculture ultramarine (POSEI) comme programme spécifique, d'en revaloriser le budget et de maintenir au minimum, en euros constants, les enveloppes des régions ultrapériphériques. Figure dans le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne.",
+          "kind": "programme",
+          "status": "active",
+          "firstSeen": "2026-12-10",
+          "lastChanged": "2026-12-10",
+          "sourceIds": [
+            "melenchon2027-2026-12-10-plan-outre-mer",
+            "melenchon2027-2026-12-10-plan-outre-mer-pdf"
+          ],
+          "history": [
+            {
+              "date": "2026-12-10",
+              "type": "ajout",
+              "sourceIds": [
+                "melenchon2027-2026-12-10-plan-outre-mer",
+                "melenchon2027-2026-12-10-plan-outre-mer-pdf"
               ]
             }
           ]
@@ -92052,9 +92335,26 @@
       "sourceIds": [
         "mesinfos-2026-12-16-roussel-isere"
       ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-12-16",
+      "date": "2026-12-16",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Dans un entretien à BFMTV depuis Saint-Pierre, à La Réunion, se prononce sur sa candidature dans l'hypothèse d'une campagne sous bracelet électronique, rapporté par Orange Actualités d'après L'Express.",
+      "quote": "« Je ferai campagne avec un boulet au pied, les mains liées dans le dos, s’il s’agit de sauver mon pays. »",
+      "sourceIds": [
+        "orange-2026-12-16-le-pen-boulet-au-pied"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-17",
+      "text": "Recherche des nouveautés depuis la mise à jour du 16 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les sondages et l'actualité de la campagne des 16 et 17 décembre ont été faites et leurs titres lus (une soixantaine de résultats : listes de candidats de LCP, Public Sénat et Slate, articles sur l'entretien de Marine Le Pen à BFMTV depuis La Réunion, sur l'étape antillaise de Jean-Luc Mélenchon et sur le plan Outre-mer de La France insoumise), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la dépêche AFP « Xavier Bertrand confirme qu'il sera bien candidat » (La Gazette France) date du 27 août 2026 et sa confirmation est déjà saisie ; l'analyse de Parlons Politique du 10 décembre décrit une candidature indépendante en préparation, sans déclaration ; l'article d'info.fr sur la réunion de soutiens de François Hollande au Sénat date du 16 juillet 2026 ; l'article de 24matins sur Thierry Breton date du 18 août 2026 ; les pages Europe 1 sur la cagnotte de Jean Lassalle et sur un sondage Elabe datent des 10 et 11 juillet 2026. Le résultat du vote des militants de L'Après n'a été trouvé dans aucune source ouverte. Faits de campagne : 1 déclaration ajoutée, Marine Le Pen (entretien à BFMTV le 16 décembre depuis Saint-Pierre, à La Réunion, sur sa candidature dans l'hypothèse d'une campagne sous bracelet électronique, rapporté par Orange Actualités d'après L'Express). Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celle d'Elabe publiée le 12 décembre (l'article de Toute l'Europe sur un « nouveau sondage » se rapporte à l'enquête Toluna Harris Interactive du 6 décembre, déjà saisie). Mesures : Jean-Luc Mélenchon, 10 mesures ajoutées d'après le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne (page web et version PDF non datée) et signalé par Outremers 360 le 13 décembre : plan d'investissement de 2 Md€ par an pour les Outre-mer, contrôle des prix des billets d'avion vers l'Hexagone, alignement du prix des colis postaux, plafond de 25 % de parts de marché pour les groupes de distribution, extension de la prime de vie chère, annulation des dettes d'eau liées aux défaillances des opérateurs, revalorisation du coefficient géographique des hôpitaux, conférence sur l'avenir institutionnel des Outre-mer, fin du régime d'exception à Mayotte et garantie du droit du sol, maintien et revalorisation du POSEI ; le plan est ajouté comme source, sans changement de texte, à 4 mesures qu'il confirme (accès à l'eau potable, 50 % de recrutements locaux, 100 % renouvelable et autosuffisance alimentaire, encadrement des prix et des marges). Non repris : les propositions propres à chaque territoire et les passages du plan qui n'ont pu être lus que de façon incomplète, ainsi que l'article de La 1ère sur les propositions pour la Guadeloupe, qui n'a pas pu être ouvert ; la proposition d'un jour férié le 4 février en mémoire des victimes de l'esclavage n'est pas saisie faute de thème adapté dans la grille. Les écarts de formulation relevés entre la page web et la version PDF (« autonomie » ou « indépendance » énergétique) ne portent pas sur les mesures saisies. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 13 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue ; hors Marine Le Pen (voir ci-dessus), sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés : l'article de LCP du 7 décembre sur le meeting de Raphaël Glucksmann porte sur des propositions de la semaine précédente, l'entretien de Dominique de Villepin à LCP rapporté le 1er décembre reste sans date d'enregistrement). Questionnaire et banque : aucune position nouvelle renseignée ; les thèmes logement (Outre-mer), immigration et économie (prix) ont été passés en revue pour Jean-Luc Mélenchon à partir des mesures ajoutées, les positions déjà renseignées (encadrement des prix dans les Outre-mer, droit du sol) restant inchangées. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
+    },
     {
       "date": "2026-12-16",
       "text": "Recherche des nouveautés depuis la mise à jour du 15 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures et l'actualité de la campagne des 15 et 16 décembre ont été faites et leurs titres lus (une soixantaine de résultats : listes de candidats de Public Sénat et de LCP, articles sur le ralliement des Écologistes à Jean-Luc Mélenchon, sur le déplacement de Fabien Roussel en Isère et sur la mise en retrait de David Lisnard de la présidence de l'Association des maires de France), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : le ralliement des Écologistes à Jean-Luc Mélenchon (vote du 13 décembre) est déjà saisi ; la mise en retrait de David Lisnard de la présidence de l'Association des maires de France à compter du 15 janvier, annoncée par un communiqué de l'association du 15 décembre (rapporté par L'Express via Orange Actualités), ne relève d'aucun type de fait de campagne et ne change pas encore ses fonctions ; les pages Europe 1 sur la cagnotte de Jean Lassalle et sur la primaire du PS datent du 10 juillet 2026. Le résultat du vote des militants de L'Après n'a été trouvé dans aucune source ouverte (l'article de CNews du 15 décembre sur ce sujet n'a pas pu être ouvert). Faits de campagne : 1 déclaration ajoutée, Fabien Roussel (déplacement en Isère le 15 décembre, sur la part de l'industrie dans le PIB, d'après ESSOR Isère sur mesinfos, publié le 16 décembre) ; le chiffre de 15 % du PIB y est présenté comme un scénario d'une étude de France Stratégie et non comme un objectif du candidat, il n'est donc pas saisi comme mesure. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json (dernier relevé du 11 décembre) ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celle d'Elabe publiée le 12 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 12 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés : l'article de Sud Radio du 11 décembre sur Teddy Riner ne donne ni proposition ni chiffre de parrainages, les entretiens de Bruno Retailleau à Sud Radio du 18 novembre et à Public Sénat du 1er décembre portent sur des propositions déjà saisies) ; Natacha Polony, dont la fiche a été complétée le 15 décembre, n'a pas été revue de nouveau. Mesures : aucune ajoutée, modifiée ni abandonnée. Questionnaire et banque : aucune position nouvelle renseignée, aucune mesure n'ayant été ajoutée. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
