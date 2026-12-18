@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:37:40Z",
+  "updatedAt": "2026-12-18T05:40:40Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6574,6 +6574,13 @@
       "publisher": "Orange Actualités (6Médias avec L'Express)",
       "url": "https://actu.orange.fr/politique/presidentielle-2027-prete-a-faire-campagne-avec-un-boulet-au-pied-marine-le-pen-se-confie-sur-la-course-a-l-elysee-l-express-via-6medias-CNT000002uhyZN.html",
       "date": "2026-12-16",
+      "kind": "presse"
+    },
+    "ouestfrance-2026-12-01-le-maire-pas-candidat": {
+      "title": "Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6",
+      "date": "2026-12-01",
       "kind": "presse"
     }
   },
@@ -23430,11 +23437,12 @@
       "sortName": "le maire",
       "party": "Renaissance",
       "partyShort": "RE",
-      "status": "pressenti",
-      "statusDate": "2026-06-02",
+      "status": "retire",
+      "statusDate": "2026-12-01",
       "statusSourceIds": [
         "lcp-2026-10-14-presidentielle-2027-la-liste-des-candidats",
-        "tf1info-2026-09-12-presidentielle-2027-bruno-le-maire-candid"
+        "tf1info-2026-09-12-presidentielle-2027-bruno-le-maire-candid",
+        "ouestfrance-2026-12-01-le-maire-pas-candidat"
       ],
       "statusHistory": [
         {
@@ -23443,6 +23451,14 @@
           "note": "Ne ferme pas la porte à une candidature en 2027.",
           "sourceIds": [
             "lefigaro-2026-06-02-je-ne-compte-rester-ni-muet"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "status": "retire",
+          "note": "Annonce sur LCI qu'il ne sera pas candidat à l'élection présidentielle (« Je ne suis pas candidat »), sans apporter son soutien à un autre candidat, selon Ouest-France.",
+          "sourceIds": [
+            "ouestfrance-2026-12-01-le-maire-pas-candidat"
           ]
         }
       ],
@@ -90423,6 +90439,840 @@
           ]
         }
       ]
+    },
+    {
+      "id": "opinionway-2026-12-15-cnews",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-15",
+      "population": "Échantillon de 1 001 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 032 personnes représentatif de la population française âgée de 18 ans et plus ; intentions de vote calculées sur les 757 personnes certaines d'aller voter (note 9 ou 10)",
+      "sampleSize": 1032,
+      "method": "Questionnaire auto-administré en ligne (CAWI), méthode des quotas (sexe, âge, catégorie socioprofessionnelle, catégorie d'agglomération, région de résidence) ; redressement sociodémographique et sur les votes au premier tour de la présidentielle 2022 et des législatives 2024",
+      "margin": "Entre 1,4 et 3,1 points pour 1 001 personnes, entre 1,6 et 3,6 points pour 757 personnes (notice)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse unique (moins de 1 % : Nathalie Arthaud)",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 2
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-12-15-cnews-t2",
+      "institute": "OpinionWay",
+      "sponsors": [
+        "CNews"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-15",
+      "population": "Échantillon de 1 001 personnes inscrites sur les listes électorales, issu d'un échantillon de 1 032 personnes représentatif de la population française âgée de 18 ans et plus ; intentions de vote calculées sur les 757 personnes certaines d'aller voter (note 9 ou 10)",
+      "sampleSize": 1032,
+      "method": "Questionnaire auto-administré en ligne (CAWI), méthode des quotas (sexe, âge, catégorie socioprofessionnelle, catégorie d'agglomération, région de résidence) ; redressement sociodémographique et sur les votes au premier tour de la présidentielle 2022 et des législatives 2024",
+      "margin": "Entre 1,4 et 3,1 points pour 1 001 personnes, entre 1,6 et 3,6 points pour 757 personnes (notice)",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "reportUrl": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse 1 : Jean-Luc Mélenchon contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 32
+            },
+            {
+              "candidateId": "lepen",
+              "value": 68
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse 2 du rapport (hypothèse 3 de la notice) : David Lisnard contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 51
+            },
+            {
+              "candidateId": "lepen",
+              "value": 49
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse 3 du rapport (hypothèse 2 de la notice) : Raphaël Glucksmann contre Marine Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 45
+            },
+            {
+              "candidateId": "lepen",
+              "value": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "population": "Échantillon de 1 605 personnes inscrites sur les listes électorales, extrait d'un échantillon de 1 703 personnes représentatif de la population française âgée de 18 ans et plus ; résultats en pourcentage des suffrages exprimés",
+      "sampleSize": 1605,
+      "method": "Questionnaire auto-administré en ligne, méthode des quotas (sexe, âge, profession) après stratification par région et catégorie d'agglomération",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse offre élargie",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11.5
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 1.5
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2.5
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse Édouard Philippe et David Lisnard (Nathalie Arthaud : tiret dans le rapport)",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 20
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2.5
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Édouard Philippe candidat unique de la droite et du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 0.5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 21.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15.5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 16.5
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2.5
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35.5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "David Lisnard candidat unique de la droite et du centre (Nathalie Arthaud : tiret dans le rapport)",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 21.5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 23
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-16-t2",
+      "institute": "Ifop-Fiducial",
+      "sponsors": [
+        "LCI",
+        "Le Figaro",
+        "Sud Radio"
+      ],
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-16",
+      "publishedAt": "2026-12-16",
+      "population": "Échantillon de 1 605 personnes inscrites sur les listes électorales, extrait d'un échantillon de 1 703 personnes représentatif de la population française âgée de 18 ans et plus ; résultats en pourcentage des suffrages exprimés",
+      "sampleSize": 1605,
+      "method": "Questionnaire auto-administré en ligne, méthode des quotas (sexe, âge, profession) après stratification par région et catégorie d'agglomération",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "reportUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/12/123025-resultats-ensemble.pdf",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "2nd tour – Mélenchon / Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 34
+            },
+            {
+              "candidateId": "lepen",
+              "value": 66
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "2nd tour – Glucksmann / Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 45
+            },
+            {
+              "candidateId": "lepen",
+              "value": 55
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "2nd tour – Philippe / Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 43
+            },
+            {
+              "candidateId": "lepen",
+              "value": 57
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "2nd tour – Lisnard / Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 49
+            },
+            {
+              "candidateId": "lepen",
+              "value": 51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12-15",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldworkStart": "2026-12-09",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-16",
+      "population": "1 135 personnes représentatives de la population nationale française âgée de 18 ans et plus, dont 1 045 inscrites sur les listes électorales ; intentions calculées sur les votants décidés (bases brutes 746 à 786 au 1er tour, 520 à 733 au 2nd tour)",
+      "sampleSize": 1135,
+      "method": "En ligne, panel propriétaire YouGov France",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "reportUrl": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse 1 (Édouard Philippe et Gabriel Attal candidats)",
+          "results": [
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "philippe",
+              "value": 5
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "attal",
+              "value": 4
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 15
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 2
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 15
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse 2 – G. Attal",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 15
+            },
+            {
+              "candidateId": "lepen",
+              "value": 34
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 3
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "villepin",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse 3 – E. Philippe",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 7
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 14
+            },
+            {
+              "candidateId": "lepen",
+              "value": 33
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 2
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "villepin",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Hypothèse 4 – D. Lisnard (sans Gabriel Attal, Édouard Philippe, Bruno Retailleau ni Marine Tondelier)",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "lepen",
+              "value": 35
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 3
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 14
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 20
+            },
+            {
+              "candidateId": "villepin",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Hypothèse 5 – E. Philippe (sans David Lisnard, Gabriel Attal, Bruno Retailleau ni Marine Tondelier)",
+          "results": [
+            {
+              "candidateId": "zemmour",
+              "value": 5
+            },
+            {
+              "candidateId": "roussel",
+              "value": 3
+            },
+            {
+              "candidateId": "philippe",
+              "value": 12
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 16
+            },
+            {
+              "candidateId": "lepen",
+              "value": 39
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 2
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 4
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 15
+            },
+            {
+              "candidateId": "villepin",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "h6",
+          "label": "Hypothèse 6 (avec Teddy Riner et Natacha Polony)",
+          "results": [
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "attal",
+              "value": 3
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 13
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "tondelier",
+              "value": 2
+            },
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 12
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 14
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            },
+            {
+              "candidateId": "polony",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "institute": "YouGov",
+      "sponsors": [
+        "Le HuffPost"
+      ],
+      "fieldworkStart": "2026-12-09",
+      "fieldworkEnd": "2026-12-15",
+      "publishedAt": "2026-12-16",
+      "population": "1 135 personnes représentatives de la population nationale française âgée de 18 ans et plus, dont 1 045 inscrites sur les listes électorales ; intentions calculées sur les votants décidés (bases brutes 746 à 786 au 1er tour, 520 à 733 au 2nd tour)",
+      "sampleSize": 1135,
+      "method": "En ligne, panel propriétaire YouGov France",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
+      "reportUrl": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse 1 : Philippe / Le Pen",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 42
+            },
+            {
+              "candidateId": "lepen",
+              "value": 58
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse 2 : Glucksmann / Le Pen",
+          "results": [
+            {
+              "candidateId": "glucksmann",
+              "value": 44
+            },
+            {
+              "candidateId": "lepen",
+              "value": 56
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse 3 : Mélenchon / Le Pen",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 33
+            },
+            {
+              "candidateId": "lepen",
+              "value": 67
+            }
+          ]
+        },
+        {
+          "id": "h4",
+          "label": "Hypothèse 4 : Attal / Le Pen",
+          "results": [
+            {
+              "candidateId": "attal",
+              "value": 40
+            },
+            {
+              "candidateId": "lepen",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "id": "h5",
+          "label": "Hypothèse 5 : Philippe / Mélenchon",
+          "results": [
+            {
+              "candidateId": "philippe",
+              "value": 62
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 38
+            }
+          ]
+        },
+        {
+          "id": "h6",
+          "label": "Hypothèse 6 : Lisnard / Le Pen",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 47
+            },
+            {
+              "candidateId": "lepen",
+              "value": 53
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -92348,9 +93198,26 @@
       "sourceIds": [
         "orange-2026-12-16-le-pen-boulet-au-pied"
       ]
+    },
+    {
+      "id": "evt-lemaire-retrait-2026-12-01",
+      "date": "2026-12-01",
+      "type": "retrait",
+      "candidateIds": [
+        "lemaire"
+      ],
+      "text": "Annonce sur LCI qu'il ne sera pas candidat à l'élection présidentielle, sans apporter son soutien à un autre candidat, selon Ouest-France.",
+      "quote": "« Je ne suis pas candidat »",
+      "sourceIds": [
+        "ouestfrance-2026-12-01-le-maire-pas-candidat"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-18",
+      "text": "Recherche des nouveautés depuis la mise à jour du 17 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une centaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls). Changement de statut : Bruno Le Maire passe de pressenti à retiré au 1er décembre 2026, d'après l'article d'Ouest-France publié le même jour, qui rapporte qu'il a déclaré sur LCI ne pas être candidat (« Je ne suis pas candidat »), sans apporter son soutien à un autre candidat ; cette annonce, antérieure à la présente mise à jour, n'avait pas été relevée lors des contrôles précédents ; un fait de campagne « retrait » est ajouté à la même date et avec la même source. Aucune déclaration, aucun retrait ni aucune investiture nouveaux pour les autres pressentis. Signaux écartés : l'article d'Europe 1 titré sur l'annonce de la candidature de Bernard Cazeneuve date du 29 avril 2026, déjà écarté ; l'article de Ko@fé du 13 décembre sur le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon porte sur des faits déjà saisis (30 novembre) ; les articles de LCP sur l'éventuelle annonce de François Hollande en décembre et sur la confirmation de Xavier Bertrand (27 août) sont antérieurs et déjà exploités ; des titres du 16 décembre (CNews, Boursorama) indiquent que la Cour de cassation a rejeté les questions prioritaires de constitutionnalité de Marine Le Pen, sans effet sur son statut ; le direct de franceinfo qui rapporte la réaction de Jean-Luc Mélenchon n'a pas pu être ouvert, aucune déclaration n'est donc publiée. Le résultat du vote des militants de L'Après n'a été trouvé dans aucune source ouverte. Notices de la Commission des sondages : 3 notices nouvelles de numéro supérieur à 10392 non rattachées dans notices-commission.json (n° 10433 OpinionWay pour CNews, n° 10434 Ifop pour LCI, Le Figaro et Sud Radio, n° 10436 YouGov pour Le HuffPost), qui correspondent aux 3 enquêtes ajoutées ci-dessous ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : 3 enquêtes ajoutées, chacune en deux fiches (premier et second tour). OpinionWay pour CNews (terrain des 14 et 15 décembre, publiée le 15 décembre, d'après le rapport de l'institut et la notice n° 10433) : 1 hypothèse de premier tour, Nathalie Arthaud à moins de 1 % étant indiquée dans l'intitulé, et 3 duels ; le rapport et la notice numérotent différemment les duels Lisnard / Le Pen et Glucksmann / Le Pen (scores identiques), ce que les intitulés précisent. Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (vague 9, terrain du 14 au 16 décembre, publiée le 16 décembre, d'après le rapport de l'institut, rattaché à la notice n° 10434 par l'institut, les commanditaires, les dates de terrain et les effectifs) : 4 hypothèses de premier tour (Nathalie Arthaud notée d'un tiret dans deux d'entre elles, non saisie) et 4 duels ; aucune marge d'erreur propre à l'enquête n'est donnée dans le rapport, le champ est laissé vide. YouGov pour Le HuffPost (terrain du 9 au 15 décembre, rapport daté du 16 décembre, d'après le rapport de l'institut, rattaché à la notice n° 10436 par l'institut, le commanditaire, les dates de terrain et l'effectif ; la notice elle-même n'a pas pu être ouverte) : 6 hypothèses de premier tour et 6 duels ; le rapport ne donne ni marge d'erreur ni détail du redressement, ces champs ne sont pas renseignés. Les sommes des hypothèses YouGov s'écartent de 100 d'un point au plus du fait des arrondis de l'institut ; les scores sont saisis tels que publiés. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 14 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des listes de candidats déjà exploitées ont été trouvés). Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire et banque : aucune position nouvelle renseignée, faute de mesure nouvelle. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle."
+    },
     {
       "date": "2026-12-17",
       "text": "Recherche des nouveautés depuis la mise à jour du 16 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les sondages et l'actualité de la campagne des 16 et 17 décembre ont été faites et leurs titres lus (une soixantaine de résultats : listes de candidats de LCP, Public Sénat et Slate, articles sur l'entretien de Marine Le Pen à BFMTV depuis La Réunion, sur l'étape antillaise de Jean-Luc Mélenchon et sur le plan Outre-mer de La France insoumise), sans signal de candidature, de retrait ni d'investiture postérieur aux faits déjà saisis. La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la dépêche AFP « Xavier Bertrand confirme qu'il sera bien candidat » (La Gazette France) date du 27 août 2026 et sa confirmation est déjà saisie ; l'analyse de Parlons Politique du 10 décembre décrit une candidature indépendante en préparation, sans déclaration ; l'article d'info.fr sur la réunion de soutiens de François Hollande au Sénat date du 16 juillet 2026 ; l'article de 24matins sur Thierry Breton date du 18 août 2026 ; les pages Europe 1 sur la cagnotte de Jean Lassalle et sur un sondage Elabe datent des 10 et 11 juillet 2026. Le résultat du vote des militants de L'Après n'a été trouvé dans aucune source ouverte. Faits de campagne : 1 déclaration ajoutée, Marine Le Pen (entretien à BFMTV le 16 décembre depuis Saint-Pierre, à La Réunion, sur sa candidature dans l'hypothèse d'une campagne sous bracelet électronique, rapporté par Orange Actualités d'après L'Express). Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celle d'Elabe publiée le 12 décembre (l'article de Toute l'Europe sur un « nouveau sondage » se rapporte à l'enquête Toluna Harris Interactive du 6 décembre, déjà saisie). Mesures : Jean-Luc Mélenchon, 10 mesures ajoutées d'après le plan thématique « Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain », publié le 10 décembre 2026 sur le site de campagne (page web et version PDF non datée) et signalé par Outremers 360 le 13 décembre : plan d'investissement de 2 Md€ par an pour les Outre-mer, contrôle des prix des billets d'avion vers l'Hexagone, alignement du prix des colis postaux, plafond de 25 % de parts de marché pour les groupes de distribution, extension de la prime de vie chère, annulation des dettes d'eau liées aux défaillances des opérateurs, revalorisation du coefficient géographique des hôpitaux, conférence sur l'avenir institutionnel des Outre-mer, fin du régime d'exception à Mayotte et garantie du droit du sol, maintien et revalorisation du POSEI ; le plan est ajouté comme source, sans changement de texte, à 4 mesures qu'il confirme (accès à l'eau potable, 50 % de recrutements locaux, 100 % renouvelable et autosuffisance alimentaire, encadrement des prix et des marges). Non repris : les propositions propres à chaque territoire et les passages du plan qui n'ont pu être lus que de façon incomplète, ainsi que l'article de La 1ère sur les propositions pour la Guadeloupe, qui n'a pas pu être ouvert ; la proposition d'un jour férié le 4 février en mémoire des victimes de l'esclavage n'est pas saisie faute de thème adapté dans la grille. Les écarts de formulation relevés entre la page web et la version PDF (« autonomie » ou « indépendance » énergétique) ne portent pas sur les mesures saisies. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 13 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue ; hors Marine Le Pen (voir ci-dessus), sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés : l'article de LCP du 7 décembre sur le meeting de Raphaël Glucksmann porte sur des propositions de la semaine précédente, l'entretien de Dominique de Villepin à LCP rapporté le 1er décembre reste sans date d'enregistrement). Questionnaire et banque : aucune position nouvelle renseignée ; les thèmes logement (Outre-mer), immigration et économie (prix) ont été passés en revue pour Jean-Luc Mélenchon à partir des mesures ajoutées, les positions déjà renseignées (encadrement des prix dans les Outre-mer, droit du sol) restant inchangées. Parrainages : aucun relevé nouveau. Aucun changement de statut ni aucune échéance modifiés."
