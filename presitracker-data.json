@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:40:40Z",
+  "updatedAt": "2026-12-19T05:40:28Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6581,6 +6581,27 @@
       "publisher": "Ouest-France",
       "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6",
       "date": "2026-12-01",
+      "kind": "presse"
+    },
+    "lcp-2026-12-18-cazeneuve-soutien-glucksmann": {
+      "title": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+      "publisher": "LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+      "date": "2026-12-18",
+      "kind": "presse"
+    },
+    "publicsenat-2026-12-18-cazeneuve-je-suis-la-pour-vous-aider": {
+      "title": "Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche",
+      "publisher": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
+      "date": "2026-12-18",
+      "kind": "presse"
+    },
+    "lcp-2026-12-14-que-propose-david-lisnard": {
+      "title": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+      "publisher": "LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+      "date": "2026-12-14",
       "kind": "presse"
     }
   },
@@ -14302,13 +14323,15 @@
       "sortName": "cazeneuve",
       "party": "La Convention",
       "partyShort": "La Convention",
-      "status": "pressenti",
-      "statusDate": "2026-05-19",
+      "status": "retire",
+      "statusDate": "2026-12-18",
       "statusSourceIds": [
         "lcp-2026-05-19-presidentielle-2027-bernard-cazeneuve-fait-pa",
         "lcp-2026-07-16-presidentielle-2027-pret-a-se-lancer",
         "la-convention-2026-07-15-lettre-aux-francais",
-        "publicsenat-2026-10-14-election-presidentielle-2027-qui-sont"
+        "publicsenat-2026-10-14-election-presidentielle-2027-qui-sont",
+        "lcp-2026-12-18-cazeneuve-soutien-glucksmann",
+        "publicsenat-2026-12-18-cazeneuve-je-suis-la-pour-vous-aider"
       ],
       "statusHistory": [
         {
@@ -14317,6 +14340,15 @@
           "note": "Sur France Inter, il déclare que sa « volonté à être candidat est pleine et entière », sans annonce formelle de candidature.",
           "sourceIds": [
             "lcp-2026-05-19-presidentielle-2027-bernard-cazeneuve-fait-pa"
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "status": "retire",
+          "note": "Lors d'une conférence de presse commune à Paris, officialise son soutien à la candidature de Raphaël Glucksmann, après avoir un temps envisagé de se présenter, selon LCP ; il récuse le terme de « ralliement », selon Public Sénat.",
+          "sourceIds": [
+            "lcp-2026-12-18-cazeneuve-soutien-glucksmann",
+            "publicsenat-2026-12-18-cazeneuve-je-suis-la-pour-vous-aider"
           ]
         }
       ],
@@ -30648,7 +30680,8 @@
           "firstSeen": "2026-12-13",
           "lastChanged": "2026-12-13",
           "sourceIds": [
-            "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+            "lyonmag-2026-12-13-lisnard-candidature-de-rupture",
+            "lcp-2026-12-14-que-propose-david-lisnard"
           ],
           "history": [
             {
@@ -30702,6 +30735,282 @@
               "type": "ajout",
               "sourceIds": [
                 "lyonmag-2026-12-13-lisnard-candidature-de-rupture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fin-droit-a-l-erreur-effectif",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Droit à l'erreur effectif face à l'administration",
+          "detail": "David Lisnard propose un droit à l'erreur « effectif », la preuve de la faute revenant à l'administration. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-log-expulsion-immediate-squatteurs",
+          "themeKey": "log",
+          "subthemeKey": "log-locatif",
+          "title": "Expulsion immédiate des squatteurs",
+          "detail": "David Lisnard propose l'expulsion immédiate des squatteurs, « sans délai ni procédure dilatoire », et l'inversion de la charge de la preuve, l'occupant illicite devant justifier de son maintien dans les lieux. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-imm-retrait-titre-six-mois-chomage",
+          "themeKey": "imm",
+          "subthemeKey": "imm-regularisation",
+          "title": "Retrait du titre de séjour après six mois de chômage",
+          "detail": "David Lisnard propose le retrait du titre de séjour après six mois de chômage. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-imm-asile-combattants-liberte",
+          "themeKey": "imm",
+          "subthemeKey": "imm-asile",
+          "title": "Droit d'asile réservé aux « combattants de la liberté »",
+          "detail": "David Lisnard propose de réserver le droit d'asile aux « combattants de la liberté ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-def-reserve-zone-defense",
+          "themeKey": "def",
+          "subthemeKey": "def-service",
+          "title": "Création d'une réserve entraînée dans chaque zone de défense",
+          "detail": "David Lisnard propose la création, « dans chaque zone de défense », d'une « réserve d'unité entraînée » qui « sera prête à répondre aux crises simultanées ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-sec-doublement-juridictions-correctionnelles",
+          "themeKey": "sec",
+          "subthemeKey": "sec-justice",
+          "title": "Doublement des effectifs des juridictions correctionnelles",
+          "detail": "David Lisnard propose de doubler les effectifs des juridictions correctionnelles. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-ret-libre-choix-age-depart",
+          "themeKey": "ret",
+          "subthemeKey": "ret-age",
+          "title": "Libre choix de l'âge de départ en fonction des cotisations",
+          "detail": "David Lisnard propose que chacun puisse choisir librement son âge de départ à la retraite en fonction de ce qu'il aura cotisé. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-ret-part-transmissible",
+          "themeKey": "ret",
+          "subthemeKey": "ret-financement",
+          "title": "Part de la retraite transmissible aux enfants",
+          "detail": "David Lisnard propose qu'une part de la retraite soit « transmissible à ses enfants ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-san-acces-direct-specialistes",
+          "themeKey": "san",
+          "subthemeKey": "san-acces",
+          "title": "Accès direct aux médecins spécialistes",
+          "detail": "David Lisnard propose l'ouverture de « l'accès direct aux spécialistes ». Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-ent-sortie-35-heures",
+          "themeKey": "ent",
+          "subthemeKey": "ent-temps-travail",
+          "title": "Sortie des 35 heures",
+          "detail": "David Lisnard propose la sortie du « carcan rigide » des 35 heures. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-fis-liberation-succession-donation",
+          "themeKey": "fis",
+          "subthemeKey": "fis-patrimoine",
+          "title": "« Libération » des droits de succession et de donation",
+          "detail": "David Lisnard propose la « libération » des droits de succession et des droits de donation du vivant. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-fin-nominations-complaisance",
+          "themeKey": "inst",
+          "subthemeKey": "inst-ethique",
+          "title": "Fin des « nominations de complaisance » dans les hautes juridictions",
+          "detail": "David Lisnard propose la fin des « nominations de complaisance » au Conseil constitutionnel, à la Cour des comptes et au Conseil d'État. Mesure citée parmi celles déjà annoncées qu'il a énumérées lors de son meeting de Lyon le 13 décembre 2026, selon LCP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-13",
+          "lastChanged": "2026-12-13",
+          "sourceIds": [
+            "lcp-2026-12-14-que-propose-david-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-13",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-14-que-propose-david-lisnard"
               ]
             }
           ]
@@ -93211,9 +93520,41 @@
       "sourceIds": [
         "ouestfrance-2026-12-01-le-maire-pas-candidat"
       ]
+    },
+    {
+      "id": "evt-cazeneuve-retrait-2026-12-18",
+      "date": "2026-12-18",
+      "type": "retrait",
+      "candidateIds": [
+        "cazeneuve"
+      ],
+      "text": "Officialise son soutien à la candidature de Raphaël Glucksmann lors d'une conférence de presse commune à Paris, après avoir un temps envisagé de se présenter, selon LCP.",
+      "sourceIds": [
+        "lcp-2026-12-18-cazeneuve-soutien-glucksmann",
+        "publicsenat-2026-12-18-cazeneuve-je-suis-la-pour-vous-aider"
+      ]
+    },
+    {
+      "id": "evt-cazeneuve-ralliement-2026-12-18",
+      "date": "2026-12-18",
+      "type": "ralliement",
+      "candidateIds": [
+        "cazeneuve",
+        "glucksmann"
+      ],
+      "text": "Annonce son soutien à Raphaël Glucksmann lors d'une conférence de presse commune à Paris, en récusant le terme de « ralliement », selon Public Sénat.",
+      "quote": "« Je suis là pour vous aider. »",
+      "sourceIds": [
+        "lcp-2026-12-18-cazeneuve-soutien-glucksmann",
+        "publicsenat-2026-12-18-cazeneuve-je-suis-la-pour-vous-aider"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-19",
+      "text": "Recherche des nouveautés depuis la mise à jour du 18 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une centaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls). Changement de statut : Bernard Cazeneuve passe de pressenti à retiré au 18 décembre 2026 ; lors d'une conférence de presse commune à Paris avec Raphaël Glucksmann, il a officialisé son soutien à la candidature de ce dernier, d'après LCP (article du 18 décembre, qui indique qu'il avait « un temps envisagé » de se présenter) et Public Sénat (même date, qui rapporte qu'il récuse le terme de « ralliement ») ; aucune des deux sources ne cite de phrase de sa part sur sa propre candidature, le retrait est retenu parce qu'il soutient la candidature d'un autre candidat recensé. Un fait « retrait » et un fait « ralliement » sont ajoutés à la même date et avec les mêmes sources, la citation « Je suis là pour vous aider. » étant reprise de Public Sénat (confirmée par Orange Actualités d'après L'Express). Aucune déclaration, aucun retrait ni aucune investiture nouveaux pour les autres pressentis. Signaux écartés : les pages d'Europe 1 sur la cagnotte de Jean Lassalle, le meeting d'Édouard Philippe à l'Adidas Arena et le sondage Elabe de juillet datent des 5, 10 et 11 juillet 2026 ; les articles de LCP sur l'éventuelle annonce de François Hollande en décembre et sur la confirmation de Xavier Bertrand sont antérieurs et déjà exploités ; l'article de La Gazette France sur Jean-Noël Barrot (28 juin) est déjà saisi ; les autres résultats sont des sites agrégateurs ou des articles antérieurs. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celles saisies le 18 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 15 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Natacha Polony, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors David Lisnard, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; le meeting de Natacha Polony à Strasbourg n'est signalé que par un site non conforme au §3, rien n'est saisi). Mesures : David Lisnard, 12 mesures ajoutées d'après l'article de LCP du 14 décembre « Que propose David Lisnard ? », qui reprend la liste de mesures déjà annoncées qu'il a énumérée lors de son meeting de Lyon le 13 décembre : droit à l'erreur effectif, expulsion immédiate des squatteurs, retrait du titre de séjour après six mois de chômage, droit d'asile réservé aux « combattants de la liberté », réserve entraînée dans chaque zone de défense, doublement des effectifs des juridictions correctionnelles, libre choix de l'âge de départ en fonction des cotisations, part de retraite transmissible aux enfants, accès direct aux spécialistes, sortie des 35 heures, « libération » des droits de succession et de donation, fin des « nominations de complaisance » ; l'article est ajouté comme source, sans changement de texte, à la mesure sur le silence de l'administration valant accord (« dites-le nous une fois »). Non repris : les mesures de la liste déjà saisies ; la baisse de trois points de la CSG des actifs, qui précise une mesure existante sans source primaire nouvelle ; le conditionnement des prestations non contributives à dix ans de résidence régulière, qui s'écarte de la durée de cinq ans donnée par le programme de Nouvelle Énergie déjà saisi et ne repose que sur ce compte rendu de presse, la mesure existante restant inchangée dans l'attente d'une source primaire. Questionnaire et banque : aucune position nouvelle renseignée ; les thèmes retraites, immigration et logement ont été passés en revue pour David Lisnard à partir des mesures ajoutées, les positions déjà renseignées restant inchangées. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle."
+    },
     {
       "date": "2026-12-18",
       "text": "Recherche des nouveautés depuis la mise à jour du 17 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une centaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Bruno Le Maire, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls). Changement de statut : Bruno Le Maire passe de pressenti à retiré au 1er décembre 2026, d'après l'article d'Ouest-France publié le même jour, qui rapporte qu'il a déclaré sur LCI ne pas être candidat (« Je ne suis pas candidat »), sans apporter son soutien à un autre candidat ; cette annonce, antérieure à la présente mise à jour, n'avait pas été relevée lors des contrôles précédents ; un fait de campagne « retrait » est ajouté à la même date et avec la même source. Aucune déclaration, aucun retrait ni aucune investiture nouveaux pour les autres pressentis. Signaux écartés : l'article d'Europe 1 titré sur l'annonce de la candidature de Bernard Cazeneuve date du 29 avril 2026, déjà écarté ; l'article de Ko@fé du 13 décembre sur le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon porte sur des faits déjà saisis (30 novembre) ; les articles de LCP sur l'éventuelle annonce de François Hollande en décembre et sur la confirmation de Xavier Bertrand (27 août) sont antérieurs et déjà exploités ; des titres du 16 décembre (CNews, Boursorama) indiquent que la Cour de cassation a rejeté les questions prioritaires de constitutionnalité de Marine Le Pen, sans effet sur son statut ; le direct de franceinfo qui rapporte la réaction de Jean-Luc Mélenchon n'a pas pu être ouvert, aucune déclaration n'est donc publiée. Le résultat du vote des militants de L'Après n'a été trouvé dans aucune source ouverte. Notices de la Commission des sondages : 3 notices nouvelles de numéro supérieur à 10392 non rattachées dans notices-commission.json (n° 10433 OpinionWay pour CNews, n° 10434 Ifop pour LCI, Le Figaro et Sud Radio, n° 10436 YouGov pour Le HuffPost), qui correspondent aux 3 enquêtes ajoutées ci-dessous ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : 3 enquêtes ajoutées, chacune en deux fiches (premier et second tour). OpinionWay pour CNews (terrain des 14 et 15 décembre, publiée le 15 décembre, d'après le rapport de l'institut et la notice n° 10433) : 1 hypothèse de premier tour, Nathalie Arthaud à moins de 1 % étant indiquée dans l'intitulé, et 3 duels ; le rapport et la notice numérotent différemment les duels Lisnard / Le Pen et Glucksmann / Le Pen (scores identiques), ce que les intitulés précisent. Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (vague 9, terrain du 14 au 16 décembre, publiée le 16 décembre, d'après le rapport de l'institut, rattaché à la notice n° 10434 par l'institut, les commanditaires, les dates de terrain et les effectifs) : 4 hypothèses de premier tour (Nathalie Arthaud notée d'un tiret dans deux d'entre elles, non saisie) et 4 duels ; aucune marge d'erreur propre à l'enquête n'est donnée dans le rapport, le champ est laissé vide. YouGov pour Le HuffPost (terrain du 9 au 15 décembre, rapport daté du 16 décembre, d'après le rapport de l'institut, rattaché à la notice n° 10436 par l'institut, le commanditaire, les dates de terrain et l'effectif ; la notice elle-même n'a pas pu être ouverte) : 6 hypothèses de premier tour et 6 duels ; le rapport ne donne ni marge d'erreur ni détail du redressement, ces champs ne sont pas renseignés. Les sommes des hypothèses YouGov s'écartent de 100 d'un point au plus du fait des arrondis de l'institut ; les scores sont saisis tels que publiés. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 14 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des listes de candidats déjà exploitées ont été trouvés). Mesures : aucune mesure ajoutée, modifiée ou abandonnée. Questionnaire et banque : aucune position nouvelle renseignée, faute de mesure nouvelle. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle."
