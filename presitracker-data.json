@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T05:40:28Z",
+  "updatedAt": "2026-12-20T05:34:54Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6602,6 +6602,13 @@
       "publisher": "LCP - Assemblée nationale",
       "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
       "date": "2026-12-14",
+      "kind": "presse"
+    },
+    "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer": {
+      "title": "Bruno Retailleau : “Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement”",
+      "publisher": "Acteurs publics",
+      "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+      "date": "2026-12-16",
       "kind": "presse"
     }
   },
@@ -49227,7 +49234,8 @@
           "sourceIds": [
             "avecretailleau-nd-projet-de-bruno-retailleau-comptes-publics",
             "publicsenat-2026-10-12-presidentielle-2027-bruno-retailleau",
-            "publicsenat-2026-11-12-grand-oral-services-publics"
+            "publicsenat-2026-11-12-grand-oral-services-publics",
+            "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
           ],
           "history": [
             {
@@ -50286,14 +50294,15 @@
           "id": "retailleau-num-ia-emplois-publics",
           "themeKey": "num",
           "subthemeKey": "num-etat",
-          "title": "Environ 250 000 emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032",
-          "detail": "Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet chiffre à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+          "title": "Environ 300 000 postes publics économisés grâce à l'IA, dont 150 000 rendus au terrain",
+          "detail": "Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet publié sur son site de campagne (page consultée le 19 octobre 2026) chiffrait à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Dans un entretien à Acteurs publics publié le 16 décembre 2026, il indique que l'IA « peut permettre de réaliser 300 000 économies de postes », dont 150 000 non remplacés lors des départs à la retraite et 150 000 « rendus au terrain », sans préciser d'horizon.",
           "kind": "programme",
           "status": "active",
           "firstSeen": "2026-10-19",
-          "lastChanged": "2026-10-19",
+          "lastChanged": "2026-12-20",
           "sourceIds": [
-            "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+            "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+            "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
           ],
           "history": [
             {
@@ -50301,6 +50310,16 @@
               "type": "ajout",
               "sourceIds": [
                 "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "type": "modification",
+              "before": "Environ 250 000 emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032 — Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet chiffre à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Figure dans le projet publié sur son site de campagne (page consultée le 19 octobre 2026).",
+              "after": "Environ 300 000 postes publics économisés grâce à l'IA, dont 150 000 rendus au terrain — Bruno Retailleau propose de simplifier les démarches grâce à l'IA ; son projet publié sur son site de campagne (page consultée le 19 octobre 2026) chiffrait à environ 250 000 les emplois publics concernés à l'horizon 2032 (125 000 agents redéployés et 125 000 départs à la retraite non remplacés), sans licenciement. Dans un entretien à Acteurs publics publié le 16 décembre 2026, il indique que l'IA « peut permettre de réaliser 300 000 économies de postes », dont 150 000 non remplacés lors des départs à la retraite et 150 000 « rendus au terrain », sans préciser d'horizon.",
+              "note": "Chiffrage porté de 250 000 à 300 000 postes (150 000 non remplacés et 150 000 rendus au terrain), sans horizon précisé.",
+              "sourceIds": [
+                "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
               ]
             }
           ]
@@ -50772,6 +50791,29 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-12-09-retailleau-propositions-concretes"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retailleau-fin-contrat-engagement",
+          "themeKey": "fin",
+          "subthemeKey": "fin-etat",
+          "title": "Création d'un « contrat d'engagement » pour les recrutements publics hors fonctions à « devoirs et contraintes particulières »",
+          "detail": "Bruno Retailleau propose de conserver le statut de fonctionnaire pour les fonctions comportant des « devoirs et contraintes particulières » et de recruter les autres agents sous « un contrat d'engagement » ; les agents en poste bénéficieraient d'« une clause de sauvegarde » leur permettant de conserver leur statut ou d'opter pour ce contrat. Entretien à Acteurs publics publié le 16 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-16",
+          "lastChanged": "2026-12-16",
+          "sourceIds": [
+            "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
+          ],
+          "history": [
+            {
+              "date": "2026-12-16",
+              "type": "ajout",
+              "sourceIds": [
+                "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
               ]
             }
           ]
@@ -63002,7 +63044,8 @@
             ],
             "sourceIds": [
               "avecretailleau-nd-projet-de-bruno-retailleau-comptes-publics",
-              "publicsenat-2026-10-12-presidentielle-2027-bruno-retailleau"
+              "publicsenat-2026-10-12-presidentielle-2027-bruno-retailleau",
+              "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
             ]
           },
           "zemmour": {
@@ -68669,6 +68712,16 @@
             ],
             "sourceIds": [
               "publicsenat-2026-11-12-projet-bruno-le-maire-non-candidat"
+            ]
+          },
+          "retailleau": {
+            "value": 2,
+            "note": "Propose de recruter sous « un contrat d'engagement » les agents des fonctions sans « devoirs et contraintes particulières », le statut étant conservé pour celles-ci.",
+            "measureIds": [
+              "retailleau-fin-contrat-engagement"
+            ],
+            "sourceIds": [
+              "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
             ]
           }
         }
@@ -75183,12 +75236,13 @@
         "stances": {
           "retailleau": {
             "value": 2,
-            "note": "Chiffre à environ 250 000 les emplois publics redéployés ou non remplacés grâce à l'IA d'ici 2032, sans licenciement.",
+            "note": "Chiffre à environ 300 000 les postes publics économisés grâce à l'IA, dont 150 000 départs non remplacés, sans licenciement.",
             "measureIds": [
               "retailleau-num-ia-emplois-publics"
             ],
             "sourceIds": [
-              "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar"
+              "avecretailleau-nd-projet-de-bruno-retailleau-intelligence-ar",
+              "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
             ]
           },
           "labib": {
@@ -93548,9 +93602,26 @@
         "lcp-2026-12-18-cazeneuve-soutien-glucksmann",
         "publicsenat-2026-12-18-cazeneuve-je-suis-la-pour-vous-aider"
       ]
+    },
+    {
+      "id": "evt-retailleau-declaration-2026-12-16",
+      "date": "2026-12-16",
+      "type": "declaration",
+      "candidateIds": [
+        "retailleau"
+      ],
+      "text": "Dans un entretien à Acteurs publics, se prononce sur la suppression de postes dans la fonction publique.",
+      "quote": "« Sur les 400 000 postes à supprimer, je ne procéderai à aucun licenciement : personne ne perdra son travail. »",
+      "sourceIds": [
+        "acteurspublics-2026-12-16-bruno-retailleau-je-veux-supprimer"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-20",
+      "text": "Recherche des nouveautés depuis la mise à jour du 19 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une cinquantaine de résultats), complétées par la lecture des pages d'actualité de la présidentielle de La Libre et de Public Sénat (aucun titre daté des 19 ou 20 décembre). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article d'Europe 1 sur la cagnotte de Jean Lassalle date du 10 juillet 2026 et l'article de Public Sénat selon lequel il « envisage fortement de se retirer » date du 15 mars 2022 (campagne précédente) ; l'article d'Europe 1 sur l'officialisation de la candidature de Marine Le Pen date du 9 juillet 2026 ; l'article de La Libre du 18 décembre sur le pourvoi en cassation de Marine Le Pen est sans effet sur son statut, et une déclaration de Marine Le Pen a déjà été publiée cette semaine ; les articles de LCP sur François Hollande et Xavier Bertrand sont antérieurs et déjà exploités ; les autres résultats sont des sites agrégateurs ou des articles antérieurs. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celles saisies le 18 décembre ; l'étude Verian pour Le Monde signalée par Public Sénat le 18 décembre porte sur l'image du Rassemblement national et ne comporte pas d'intentions de vote, elle n'est pas saisie. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 16 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue ; hors Bruno Retailleau, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; l'article de RCF sur le lancement de campagne du Mouvement écologiste indépendant n'a pas pu être ouvert, rien n'est saisi). Mesures : Bruno Retailleau, d'après son entretien à Acteurs publics publié le 16 décembre 2026 : 1 mesure ajoutée (création d'un « contrat d'engagement » pour les recrutements publics hors fonctions comportant des « devoirs et contraintes particulières », avec une clause de sauvegarde pour les agents en poste) ; 1 mesure modifiée (postes publics concernés par l'IA : chiffrage porté d'environ 250 000 à l'horizon 2032 à environ 300 000, dont 150 000 départs non remplacés et 150 000 postes « rendus au terrain », sans horizon précisé) ; l'entretien est ajouté comme source, sans changement de texte, à la mesure sur les 400 000 départs de fonctionnaires non remplacés, qu'il confirme (« Sur les 400 000 postes à supprimer, je ne procéderai à aucun licenciement »). Non repris : la hausse du temps de travail à 1 623 heures annuelles mentionnée dans l'entretien, dont la source ne permet pas d'établir si elle vise les seuls agents publics ou s'il s'agit de la mesure générale déjà saisie sur les heures au-delà de 1 607 heures. Faits de campagne : 1 déclaration ajoutée, Bruno Retailleau (entretien à Acteurs publics du 16 décembre sur la suppression de postes dans la fonction publique). Questionnaire et banque : 1 position renseignée dans la banque, Bruno Retailleau sur le recrutement sous contrat hors fonctions régaliennes (+2) ; la note de sa position sur la réduction du nombre d'agents publics grâce à l'IA est mise à jour avec le nouveau chiffrage, la valeur restant inchangée ; l'entretien est ajouté comme source de sa position sur la réduction du nombre d'agents de la fonction publique. Thèmes de la banque passés en revue pour Bruno Retailleau : finances publiques et numérique. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-19",
       "text": "Recherche des nouveautés depuis la mise à jour du 18 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une centaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, Bernard Cazeneuve, François Hollande, Jean Lassalle, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls). Changement de statut : Bernard Cazeneuve passe de pressenti à retiré au 18 décembre 2026 ; lors d'une conférence de presse commune à Paris avec Raphaël Glucksmann, il a officialisé son soutien à la candidature de ce dernier, d'après LCP (article du 18 décembre, qui indique qu'il avait « un temps envisagé » de se présenter) et Public Sénat (même date, qui rapporte qu'il récuse le terme de « ralliement ») ; aucune des deux sources ne cite de phrase de sa part sur sa propre candidature, le retrait est retenu parce qu'il soutient la candidature d'un autre candidat recensé. Un fait « retrait » et un fait « ralliement » sont ajoutés à la même date et avec les mêmes sources, la citation « Je suis là pour vous aider. » étant reprise de Public Sénat (confirmée par Orange Actualités d'après L'Express). Aucune déclaration, aucun retrait ni aucune investiture nouveaux pour les autres pressentis. Signaux écartés : les pages d'Europe 1 sur la cagnotte de Jean Lassalle, le meeting d'Édouard Philippe à l'Adidas Arena et le sondage Elabe de juillet datent des 5, 10 et 11 juillet 2026 ; les articles de LCP sur l'éventuelle annonce de François Hollande en décembre et sur la confirmation de Xavier Bertrand sont antérieurs et déjà exploités ; l'article de La Gazette France sur Jean-Noël Barrot (28 juin) est déjà saisi ; les autres résultats sont des sites agrégateurs ou des articles antérieurs. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête nouvelle trouvée depuis celles saisies le 18 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 15 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Natacha Polony, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors David Lisnard, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés ; le meeting de Natacha Polony à Strasbourg n'est signalé que par un site non conforme au §3, rien n'est saisi). Mesures : David Lisnard, 12 mesures ajoutées d'après l'article de LCP du 14 décembre « Que propose David Lisnard ? », qui reprend la liste de mesures déjà annoncées qu'il a énumérée lors de son meeting de Lyon le 13 décembre : droit à l'erreur effectif, expulsion immédiate des squatteurs, retrait du titre de séjour après six mois de chômage, droit d'asile réservé aux « combattants de la liberté », réserve entraînée dans chaque zone de défense, doublement des effectifs des juridictions correctionnelles, libre choix de l'âge de départ en fonction des cotisations, part de retraite transmissible aux enfants, accès direct aux spécialistes, sortie des 35 heures, « libération » des droits de succession et de donation, fin des « nominations de complaisance » ; l'article est ajouté comme source, sans changement de texte, à la mesure sur le silence de l'administration valant accord (« dites-le nous une fois »). Non repris : les mesures de la liste déjà saisies ; la baisse de trois points de la CSG des actifs, qui précise une mesure existante sans source primaire nouvelle ; le conditionnement des prestations non contributives à dix ans de résidence régulière, qui s'écarte de la durée de cinq ans donnée par le programme de Nouvelle Énergie déjà saisi et ne repose que sur ce compte rendu de presse, la mesure existante restant inchangée dans l'attente d'une source primaire. Questionnaire et banque : aucune position nouvelle renseignée ; les thèmes retraites, immigration et logement ont été passés en revue pour David Lisnard à partir des mesures ajoutées, les positions déjà renseignées restant inchangées. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle."
