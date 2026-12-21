@@ -2,6 +2,21 @@
   "source": "https://www.commission-des-sondages.fr/notices/",
   "notices": [
     {
+      "number": 10442,
+      "title": "Pres IV TOLUNA HARRIS INTERACTIVE 20 décembre",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L’Express"
+      ],
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-17",
+      "sampleRegistered": 2059,
+      "sampleTotal": 2388
+    },
+    {
       "number": 10436,
       "title": "Pres IV YOUGOV Le HuffPost 17 décembre",
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
