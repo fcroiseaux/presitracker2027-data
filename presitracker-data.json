@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T05:41:29Z",
+  "updatedAt": "2026-12-22T06:13:36Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -91857,6 +91857,240 @@
           ]
         }
       ]
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-17",
+      "publishedAt": "2026-12-20",
+      "population": "Échantillon de 2 059 personnes inscrites sur les listes électorales, issu d'un échantillon de 2 388 personnes représentatif de la population française âgée de 18 ans et plus",
+      "sampleSize": 2388,
+      "method": "Méthode des quotas et redressement (sexe, âge, CSP, région, comportement électoral antérieur) ; questionnaire en ligne",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "margin": "Entre 1,4 et 2,9 points au 1er tour",
+      "round": 1,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse Gabriel Attal et Édouard Philippe",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 1
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "attal",
+              "value": 5
+            },
+            {
+              "candidateId": "philippe",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 17
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 3
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse Édouard Philippe candidat unique du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 19
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 10
+            },
+            {
+              "candidateId": "philippe",
+              "value": 8
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 3
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 31
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "h3",
+          "label": "Hypothèse Gabriel Attal candidat unique du centre",
+          "results": [
+            {
+              "candidateId": "arthaud",
+              "value": 1
+            },
+            {
+              "candidateId": "melenchon",
+              "value": 18
+            },
+            {
+              "candidateId": "roussel",
+              "value": 2
+            },
+            {
+              "candidateId": "glucksmann",
+              "value": 11
+            },
+            {
+              "candidateId": "attal",
+              "value": 6
+            },
+            {
+              "candidateId": "villepin",
+              "value": 2
+            },
+            {
+              "candidateId": "lisnard",
+              "value": 18
+            },
+            {
+              "candidateId": "retailleau",
+              "value": 4
+            },
+            {
+              "candidateId": "dupontaignan",
+              "value": 1
+            },
+            {
+              "candidateId": "lepen",
+              "value": 32
+            },
+            {
+              "candidateId": "zemmour",
+              "value": 4
+            },
+            {
+              "candidateId": "riner",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toluna-harris-interactive-2026-12-17-t2",
+      "institute": "Toluna Harris Interactive",
+      "sponsors": [
+        "M6",
+        "RTL",
+        "L'Express"
+      ],
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-17",
+      "publishedAt": "2026-12-20",
+      "population": "Échantillon de 2 059 personnes inscrites sur les listes électorales, issu d'un échantillon de 2 388 personnes représentatif de la population française âgée de 18 ans et plus",
+      "sampleSize": 2388,
+      "method": "Méthode des quotas et redressement (sexe, âge, CSP, région, comportement électoral antérieur) ; questionnaire en ligne",
+      "noticeUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+      "margin": "Entre 2,9 et 3,1 points au 2nd tour",
+      "round": 2,
+      "hypotheses": [
+        {
+          "id": "h1",
+          "label": "Hypothèse Marine Le Pen et Jean-Luc Mélenchon",
+          "results": [
+            {
+              "candidateId": "melenchon",
+              "value": 34
+            },
+            {
+              "candidateId": "lepen",
+              "value": 66
+            }
+          ]
+        },
+        {
+          "id": "h2",
+          "label": "Hypothèse Marine Le Pen et David Lisnard",
+          "results": [
+            {
+              "candidateId": "lisnard",
+              "value": 50
+            },
+            {
+              "candidateId": "lepen",
+              "value": 50
+            }
+          ]
+        }
+      ]
     }
   ],
   "agenda": [
@@ -93878,6 +94112,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-22",
+      "text": "Complément du 22 décembre : saisie de l'enquête Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 15 au 17 décembre 2026, 2 059 inscrits sur 2 388 personnes, publiée le 20 décembre), à partir de la notice n° 10442 de la Commission des sondages, qui contient les résultats détaillés. Premier tour : 3 hypothèses (Gabriel Attal et Édouard Philippe ; Édouard Philippe candidat unique du centre ; Gabriel Attal candidat unique du centre). Second tour : 2 duels publiés (Marine Le Pen et Jean-Luc Mélenchon ; Marine Le Pen et David Lisnard) ; le questionnaire en prévoyait 6, les 4 autres ne figurent pas dans la notice et ne sont pas saisis. La notice n° 10442 n'est plus en attente."
+    },
     {
       "date": "2026-12-22",
       "text": "Recherche des nouveautés depuis la mise à jour du 21 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une soixantaine de résultats), complétées par la lecture des pages d'actualité de la présidentielle de La Libre et de Public Sénat (titres datés des 20 et 21 décembre : une étude sur le profil des électeurs potentiels de trois candidats, le coût de l'élection, un projet d'attentat déjoué contre le siège de LFI, sans changement de candidature). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : le billet de blog selon lequel François Hollande fixerait à janvier ou février sa décision n'est pas une source conforme ; les articles de LCP sur François Hollande, Xavier Bertrand et Élisabeth Borne, celui de La Gazette France sur Jean-Noël Barrot, celui de 24matins sur Thierry Breton et ceux de Public Sénat et d'Europe 1 sur Jean Lassalle et Manuel Valls sont antérieurs et déjà exploités ou portent sur des campagnes précédentes ; les autres résultats sont des sites agrégateurs. Notices de la Commission des sondages : 1 notice nouvelle de numéro supérieur à 10392 non rattachée, n° 10442 « Pres IV TOLUNA HARRIS INTERACTIVE 20 décembre » (M6, RTL, L'Express ; terrain du 15 au 17 décembre 2026 ; 2 059 inscrits sur 2 388 personnes), qui ne correspond à aucune enquête saisie. L'enquête n'est pas saisie et la notice reste en attente : le rapport de l'institut n'a pas pu être ouvert ce jour (site de l'institut inaccessible depuis l'environnement d'exécution) et les reprises de presse lues (BFMTV via Yahoo, RTL via Head Topics, 20 décembre) ne donnent que des fourchettes de premier tour, sans score par hypothèse ni duel de second tour ; elles divergent en outre sur le nom de la personne créditée de 2 % pour la France humaniste. Sondages : aucune autre enquête d'intentions de vote nouvelle trouvée depuis celles saisies le 18 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 18 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Raphaël Glucksmann : reprise de l'entretien au Grand Continent publié le 18 décembre 2026, laissé en attente le 21 décembre ; seule la première partie du texte, en accès libre, a pu être lue, et seules les propositions qui y figurent sont reprises. Mesures : Raphaël Glucksmann, 3 mesures ajoutées (vote de confiance obligatoire pour tout nouveau gouvernement ; motion de censure constructive ; référendum, par la voie de l'article 11, sur la proportionnelle si les parlementaires ne se mettent pas d'accord) ; 1 mesure modifiée (proportionnelle aux élections législatives : mode de scrutin précisé, scrutin régional avec des circonscriptions infrarégionales à définir) ; l'entretien est ajouté comme source, sans changement de texte, à la mesure sur la suppression de l'article 49.3, qu'il confirme. Faits de campagne : 1 déclaration ajoutée, Raphaël Glucksmann (entretien au Grand Continent du 18 décembre sur la proportionnelle et l'organisation des pouvoirs). Questionnaire et banque : aucune position nouvelle ; l'entretien est ajouté comme source des positions de Raphaël Glucksmann sur la proportionnelle et sur la suppression du 49.3, dont les valeurs restent inchangées ; aucune question du test ni de la banque ne porte sur le vote de confiance, la motion de censure constructive ou un référendum sur le mode de scrutin. Thèmes de la banque passés en revue : institutions (Raphaël Glucksmann). Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
