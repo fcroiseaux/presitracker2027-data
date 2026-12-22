@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:39:35Z",
+  "updatedAt": "2026-12-22T05:41:29Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6631,6 +6631,13 @@
       "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
       "date": "2026-12-09",
       "kind": "presse"
+    },
+    "legrandcontinent-2026-12-18-glucksmann-presider-la-france": {
+      "title": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+      "publisher": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "date": "2026-12-18",
+      "kind": "entretien"
     }
   },
   "candidates": [
@@ -20481,7 +20488,8 @@
           "firstSeen": "2026-12-06",
           "lastChanged": "2026-12-06",
           "sourceIds": [
-            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
           ],
           "history": [
             {
@@ -20497,14 +20505,15 @@
           "id": "glucksmann-inst-proportionnelle-legislatives",
           "themeKey": "inst",
           "subthemeKey": "inst-scrutin",
-          "title": "Scrutin proportionnel aux élections législatives",
-          "detail": "Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+          "title": "Scrutin proportionnel régional aux élections législatives",
+          "detail": "Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat. Dans un entretien au Grand Continent publié le 18 décembre 2026, il précise vouloir « aller vers un scrutin régional », avec des « circonscriptions infrarégionales à définir, pour garantir la représentation des territoires ». Le programme doit être présenté en début d'année 2027.",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-12-06",
-          "lastChanged": "2026-12-06",
+          "lastChanged": "2026-12-22",
           "sourceIds": [
-            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+            "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
           ],
           "history": [
             {
@@ -20512,6 +20521,16 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "type": "modification",
+              "before": "Scrutin proportionnel aux élections législatives — Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat ; le programme doit être présenté en début d'année 2027.",
+              "after": "Scrutin proportionnel régional aux élections législatives — Raphaël Glucksmann propose d'établir la proportionnelle aux élections législatives, avant de dissoudre l'Assemblée nationale s'il est élu. Annonce faite lors de son meeting du 6 décembre 2026 au Paris Event Center, rapportée par Public Sénat. Dans un entretien au Grand Continent publié le 18 décembre 2026, il précise vouloir « aller vers un scrutin régional », avec des « circonscriptions infrarégionales à définir, pour garantir la représentation des territoires ». Le programme doit être présenté en début d'année 2027.",
+              "note": "Mode de scrutin précisé : scrutin proportionnel à l'échelle régionale, avec des circonscriptions infrarégionales à définir.",
+              "sourceIds": [
+                "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
               ]
             }
           ]
@@ -20581,6 +20600,75 @@
               "type": "ajout",
               "sourceIds": [
                 "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-vote-confiance-obligatoire",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Vote de confiance obligatoire pour tout nouveau gouvernement",
+          "detail": "Raphaël Glucksmann propose de rendre obligatoire le vote de confiance de l'Assemblée nationale pour tout nouveau gouvernement, aujourd'hui optionnel, dans un « paquet de réformes » accompagnant le passage à la proportionnelle. Entretien au Grand Continent publié le 18 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-motion-censure-constructive",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Création d'une motion de censure constructive",
+          "detail": "Raphaël Glucksmann propose d'instaurer une « motion de censure constructive », c'est-à-dire « l'impossibilité de renverser un gouvernement si l'on n'a pas une majorité alternative à proposer », allant de pair avec la suppression de l'article 49.3. Entretien au Grand Continent publié le 18 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "glucksmann-inst-referendum-proportionnelle",
+          "themeKey": "inst",
+          "subthemeKey": "inst-referendum",
+          "title": "Référendum sur la proportionnelle à défaut d'accord du Parlement",
+          "detail": "Raphaël Glucksmann indique que, si les parlementaires ne se mettent pas d'accord sur le passage à la proportionnelle, « il y aura de toute façon un référendum », par la voie de l'article 11 de la Constitution, immédiatement après l'élection et avant toute élection législative ; il situe l'aboutissement de la réforme à « la fin de l'été ». Entretien au Grand Continent publié le 18 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-18",
+          "lastChanged": "2026-12-18",
+          "sourceIds": [
+            "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+          ],
+          "history": [
+            {
+              "date": "2026-12-18",
+              "type": "ajout",
+              "sourceIds": [
+                "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
               ]
             }
           ]
@@ -65693,7 +65781,8 @@
               "glucksmann-inst-proportionnelle-legislatives"
             ],
             "sourceIds": [
-              "publicsenat-2026-12-06-glucksmann-premier-grand-meeting"
+              "publicsenat-2026-12-06-glucksmann-premier-grand-meeting",
+              "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
             ]
           }
         }
@@ -93773,9 +93862,26 @@
       "sourceIds": [
         "rci-2026-12-18-villepin-outre-mer-elysee"
       ]
+    },
+    {
+      "id": "evt-glucksmann-declaration-2026-12-18",
+      "date": "2026-12-18",
+      "type": "declaration",
+      "candidateIds": [
+        "glucksmann"
+      ],
+      "text": "Dans un entretien au Grand Continent, se prononce sur le passage à la proportionnelle et l'organisation des pouvoirs.",
+      "quote": "« Le président est chef de l'État. Il n'est pas chef de la majorité. »",
+      "sourceIds": [
+        "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-22",
+      "text": "Recherche des nouveautés depuis la mise à jour du 21 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une soixantaine de résultats), complétées par la lecture des pages d'actualité de la présidentielle de La Libre et de Public Sénat (titres datés des 20 et 21 décembre : une étude sur le profil des électeurs potentiels de trois candidats, le coût de l'élection, un projet d'attentat déjoué contre le siège de LFI, sans changement de candidature). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : le billet de blog selon lequel François Hollande fixerait à janvier ou février sa décision n'est pas une source conforme ; les articles de LCP sur François Hollande, Xavier Bertrand et Élisabeth Borne, celui de La Gazette France sur Jean-Noël Barrot, celui de 24matins sur Thierry Breton et ceux de Public Sénat et d'Europe 1 sur Jean Lassalle et Manuel Valls sont antérieurs et déjà exploités ou portent sur des campagnes précédentes ; les autres résultats sont des sites agrégateurs. Notices de la Commission des sondages : 1 notice nouvelle de numéro supérieur à 10392 non rattachée, n° 10442 « Pres IV TOLUNA HARRIS INTERACTIVE 20 décembre » (M6, RTL, L'Express ; terrain du 15 au 17 décembre 2026 ; 2 059 inscrits sur 2 388 personnes), qui ne correspond à aucune enquête saisie. L'enquête n'est pas saisie et la notice reste en attente : le rapport de l'institut n'a pas pu être ouvert ce jour (site de l'institut inaccessible depuis l'environnement d'exécution) et les reprises de presse lues (BFMTV via Yahoo, RTL via Head Topics, 20 décembre) ne donnent que des fourchettes de premier tour, sans score par hypothèse ni duel de second tour ; elles divergent en outre sur le nom de la personne créditée de 2 % pour la France humaniste. Sondages : aucune autre enquête d'intentions de vote nouvelle trouvée depuis celles saisies le 18 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 18 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Raphaël Glucksmann : reprise de l'entretien au Grand Continent publié le 18 décembre 2026, laissé en attente le 21 décembre ; seule la première partie du texte, en accès libre, a pu être lue, et seules les propositions qui y figurent sont reprises. Mesures : Raphaël Glucksmann, 3 mesures ajoutées (vote de confiance obligatoire pour tout nouveau gouvernement ; motion de censure constructive ; référendum, par la voie de l'article 11, sur la proportionnelle si les parlementaires ne se mettent pas d'accord) ; 1 mesure modifiée (proportionnelle aux élections législatives : mode de scrutin précisé, scrutin régional avec des circonscriptions infrarégionales à définir) ; l'entretien est ajouté comme source, sans changement de texte, à la mesure sur la suppression de l'article 49.3, qu'il confirme. Faits de campagne : 1 déclaration ajoutée, Raphaël Glucksmann (entretien au Grand Continent du 18 décembre sur la proportionnelle et l'organisation des pouvoirs). Questionnaire et banque : aucune position nouvelle ; l'entretien est ajouté comme source des positions de Raphaël Glucksmann sur la proportionnelle et sur la suppression du 49.3, dont les valeurs restent inchangées ; aucune question du test ni de la banque ne porte sur le vote de confiance, la motion de censure constructive ou un référendum sur le mode de scrutin. Thèmes de la banque passés en revue : institutions (Raphaël Glucksmann). Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-21",
       "text": "Recherche des nouveautés depuis la mise à jour du 20 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements et les sondages ont été faites et leurs titres lus (une quarantaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Matthieu Pigasse, Sandrine Rousseau, Manuel Valls). Changement de statut : Matthieu Pigasse passe de pressenti à retiré au 20 décembre 2026, d'après l'article d'Ouest-France publié le même jour, qui rapporte qu'il a déclaré sur Sud Radio ne pas être candidat (« Je ne suis pas candidat ») et appelé à une « coalition » de la gauche menée par « celui qui est aujourd'hui en tête des sondages, en l'occurrence Jean-Luc Mélenchon » ; un fait de campagne « retrait » est ajouté à la même date et avec la même source. Aucun fait « ralliement » n'est ajouté : la source ne rapporte ni soutien explicite à la candidature de Jean-Luc Mélenchon ni appel à voter pour lui. Aucune déclaration, aucun retrait ni aucune investiture nouveaux pour les autres pressentis. Signaux écartés : un billet de blog daté du 18 décembre selon lequel François Hollande fixerait à janvier ou février sa décision n'est pas une source conforme et ne change pas son statut ; l'article de LCP selon lequel Élisabeth Borne ne voterait pour aucun des deux candidats en cas de duel RN-LFI ne porte pas sur sa candidature ; les articles de LCP sur Xavier Bertrand et François Hollande et ceux de Public Sénat sur Jean Lassalle et Manuel Valls sont antérieurs et déjà exploités ; les autres résultats sont des sites agrégateurs. Notices de la Commission des sondages : aucune notice nouvelle de numéro supérieur à 10392 non rattachée dans notices-commission.json (relevé non modifié depuis le 17 décembre) ; la notice de l'enquête Ipsos bva du 6 décembre n'est toujours pas relevée. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celles saisies le 18 décembre ; un site agrégateur indique un « dernier sondage » au 21 décembre sans en donner l'institut ni les dates, rien n'est saisi. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 17 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Mira Markovic, Antoine Mikolajczak, Sylvain Durif, Clara Egger, Mélody Delmur, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue ; hors Dominique de Villepin et Marine Le Pen, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Raphaël Glucksmann : l'entretien au Grand Continent du 18 décembre 2026 (proportionnelle régionale, référendum, motion de censure constructive) n'a pas pu être ouvert ce jour ; seule une reprise de seconde main sans citation a été lue, rien n'est saisi et l'entretien sera repris lors d'une prochaine mise à jour. Mesures : Dominique de Villepin, d'après son entretien au journal de 13 heures de RCI (Martinique) du 18 décembre 2026 : 3 mesures ajoutées (rattachement d'un secrétariat général aux Outre-mer à la présidence de la République avec un conseil des Outre-mer mensuel ; trois préfets maritimes outre-mer à Fort-de-France, Saint-Denis de La Réunion et Papeete ; tarif résident pour les vols entre la Martinique et l'Hexagone). Non repris faute de précision suffisante dans la source : l'adaptation de la fiscalité ultramarine, dont l'octroi de mer, et la coordination contre le narcotrafic. Marine Le Pen, d'après la dépêche AFP reprise par La Gazette France le 9 décembre 2026 (entretien au Grand Continent du même jour) : 1 mesure ajoutée (référendum d'initiative populaire à partir de deux millions de signatures, sans possibilité de modifier la Constitution) ; le retour au septennat évoqué dans la même dépêche n'est pas repris, ses modalités étant présentées comme encore en discussion. Faits de campagne : 1 retrait (Matthieu Pigasse) et 1 déclaration (Dominique de Villepin, entretien à RCI du 18 décembre sur les Outre-mer) ajoutés ; aucune déclaration n'est ajoutée pour Marine Le Pen, dont une déclaration a déjà été publiée cette semaine. Questionnaire et banque : 1 position renseignée dans le test, Marine Le Pen sur le référendum déclenché par pétition (+1). Thèmes de la banque passés en revue : institutions (Marine Le Pen) et logement, volet Outre-mer (Dominique de Villepin), sans position nouvelle. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle."
