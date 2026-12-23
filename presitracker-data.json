@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:13:36Z",
+  "updatedAt": "2026-12-23T05:38:52Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-18",
@@ -6637,6 +6637,13 @@
       "publisher": "Le Grand Continent",
       "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
       "date": "2026-12-18",
+      "kind": "entretien"
+    },
+    "legrandcontinent-2026-12-21-melenchon-presider-la-france": {
+      "title": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+      "publisher": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+      "date": "2026-12-21",
       "kind": "entretien"
     }
   },
@@ -36191,7 +36198,8 @@
           "firstSeen": "2026-01-22",
           "lastChanged": "2026-01-22",
           "sourceIds": [
-            "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant"
+            "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant",
+            "legrandcontinent-2026-12-21-melenchon-presider-la-france"
           ],
           "history": [
             {
@@ -36260,7 +36268,8 @@
           "firstSeen": "2026-03-23",
           "lastChanged": "2026-03-23",
           "sourceIds": [
-            "melenchon2027-2026-03-23-laec-ch1-s1-reunir-une-assemblee"
+            "melenchon2027-2026-03-23-laec-ch1-s1-reunir-une-assemblee",
+            "legrandcontinent-2026-12-21-melenchon-presider-la-france"
           ],
           "history": [
             {
@@ -65524,7 +65533,8 @@
               "melenchon-inst-ric"
             ],
             "sourceIds": [
-              "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant"
+              "melenchon2027-2026-01-22-laec-frc-s4-une-republique-permettant",
+              "legrandcontinent-2026-12-21-melenchon-presider-la-france"
             ]
           },
           "tondelier": {
@@ -94109,9 +94119,26 @@
       "sourceIds": [
         "legrandcontinent-2026-12-18-glucksmann-presider-la-france"
       ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-21",
+      "date": "2026-12-21",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Dans un entretien au Grand Continent, se prononce sur la convocation d'une Assemblée constituante et le référendum d'initiative citoyenne.",
+      "quote": "« Nous utiliserons l’article 11 de la Constitution pour convoquer l’Assemblée constituante par un référendum portant sur ladite convocation. Ceux qui expliquent que ce n’est pas possible sont hypocrites. »",
+      "sourceIds": [
+        "legrandcontinent-2026-12-21-melenchon-presider-la-france"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-23",
+      "text": "Recherche des nouveautés depuis la mise à jour du 22 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les débats et les sondages ont été faites et leurs titres lus (une centaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la dépêche AFP et l'article de LCP sur la confirmation de la candidature de Xavier Bertrand datent du 27 août 2026 et sont déjà exploités ; les articles sur Jean Lassalle (cagnotte, retrait envisagé) datent de juillet 2026 ou de la campagne de 2022 ; les articles de Public Sénat sur Manuel Valls portent sur des campagnes précédentes ; les autres résultats sur les pressentis sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 19 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Natacha Polony, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors Jean-Luc Mélenchon, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Jean-Luc Mélenchon : entretien au Grand Continent publié le 21 décembre 2026 ; seule la première partie du texte a pu être lue, et seuls les propos qui y figurent sont repris. L'entretien est ajouté comme source, sans changement de texte, aux mesures sur la VIe République par une Assemblée constituante (convocation par un référendum fondé sur l'article 11) et sur le référendum d'initiative citoyenne (y compris révocatoire), qu'il confirme. L'annonce, rapportée par le chapeau de l'entretien, d'une demande de départ adressée au gouverneur de la Banque de France n'est pas saisie : les propos du candidat sur ce point figurent dans la partie du texte qui n'a pas pu être lue. Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : 1 déclaration ajoutée, Jean-Luc Mélenchon (entretien au Grand Continent du 21 décembre sur l'Assemblée constituante et le référendum d'initiative citoyenne). Questionnaire et banque : aucune position nouvelle ; l'entretien est ajouté comme source de la position de Jean-Luc Mélenchon sur le référendum d'initiative citoyenne, dont la valeur reste inchangée. Thèmes de la banque passés en revue : institutions (Jean-Luc Mélenchon). Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-22",
       "text": "Complément du 22 décembre : saisie de l'enquête Toluna Harris Interactive pour M6, RTL et L'Express (terrain du 15 au 17 décembre 2026, 2 059 inscrits sur 2 388 personnes, publiée le 20 décembre), à partir de la notice n° 10442 de la Commission des sondages, qui contient les résultats détaillés. Premier tour : 3 hypothèses (Gabriel Attal et Édouard Philippe ; Édouard Philippe candidat unique du centre ; Gabriel Attal candidat unique du centre). Second tour : 2 duels publiés (Marine Le Pen et Jean-Luc Mélenchon ; Marine Le Pen et David Lisnard) ; le questionnaire en prévoyait 6, les 4 autres ne figurent pas dans la notice et ne sont pas saisis. La notice n° 10442 n'est plus en attente."
