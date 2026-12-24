@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T05:38:52Z",
+  "updatedAt": "2026-12-24T05:40:41Z",
   "election": {
     "name": "Élection présidentielle 2027",
-    "round1": "2027-04-18",
-    "round2": "2027-05-02",
-    "round1Overseas": "2027-04-17",
-    "round2Overseas": "2027-05-01",
+    "round1": "2027-04-11",
+    "round2": "2027-04-25",
+    "round1Overseas": "2027-04-10",
+    "round2Overseas": "2027-04-24",
     "sourceIds": [
-      "service-public-gouv-2026-07-02-les-dates-de-l-election-presi"
+      "elysee-2026-12-23-communique-de-presse",
+      "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles"
     ]
   },
   "themes": [
@@ -6645,6 +6646,27 @@
       "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
       "date": "2026-12-21",
       "kind": "entretien"
+    },
+    "elysee-2026-12-23-communique-de-presse": {
+      "title": "Communiqué de presse.",
+      "publisher": "Présidence de la République",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+      "date": "2026-12-23",
+      "kind": "officiel"
+    },
+    "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles": {
+      "title": "Présidentielle 2027 : les dates officielles",
+      "publisher": "Service d'information du Gouvernement (info.gouv.fr)",
+      "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+      "date": "2026-12-23",
+      "kind": "officiel"
+    },
+    "info-gouv-2026-12-23-presidentielle-comment-voter": {
+      "title": "Présidentielle : comment voter ?",
+      "publisher": "Service d'information du Gouvernement (info.gouv.fr)",
+      "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
+      "date": "2026-12-23",
+      "kind": "officiel"
     }
   },
   "candidates": [
@@ -92127,79 +92149,92 @@
       ]
     },
     {
+      "id": "communique-elysee-nouvelles-dates-2027",
+      "date": "2026-12-23",
+      "title": "L'Élysée annonce de nouvelles dates pour la présidentielle",
+      "description": "Communiqué de la Présidence de la République : premier tour fixé au dimanche 11 avril 2027 et second tour au dimanche 25 avril 2027, au lieu des 18 avril et 2 mai retenus le 1er juillet 2026 ; vote le samedi (10 et 24 avril) dans sept collectivités d'outre-mer ; la période de parrainage débutera le lendemain de la publication du décret convoquant les électeurs, annoncée pour fin janvier 2027.",
+      "kind": "autre",
+      "sourceIds": [
+        "elysee-2026-12-23-communique-de-presse",
+        "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles"
+      ]
+    },
+    {
       "id": "date-limite-inscription-listes-electorales",
       "date": "2027-03-12",
       "title": "Date limite d'inscription sur les listes électorales",
-      "description": "Date limite de droit commun pour s'inscrire sur les listes électorales en vue du premier tour (vendredi 12 mars 2027), en ligne ou en mairie selon info.gouv.fr. Des cas dérogatoires existent (jeunes majeurs, déménagement pour motif professionnel, naturalisation, etc.).",
+      "description": "Date limite de droit commun pour s'inscrire sur les listes électorales en vue du premier tour (vendredi 12 mars 2027), en ligne ou en mairie selon info.gouv.fr. Des cas dérogatoires existent (jeunes majeurs, déménagement pour motif professionnel, naturalisation, etc.). Date maintenue sur la page d'info.gouv.fr mise à jour le 23 décembre 2026, après le changement de calendrier.",
       "kind": "echeance",
       "sourceIds": [
         "info-gouv-2026-10-06-election-presidentielle-2027",
-        "info-gouv-2026-09-02-comment-voter-a-la-presidentielle-2027"
+        "info-gouv-2026-09-02-comment-voter-a-la-presidentielle-2027",
+        "info-gouv-2026-12-23-presidentielle-comment-voter"
       ]
     },
     {
       "id": "cloture-parrainages",
       "date": "2027-03-12",
       "title": "Clôture des parrainages",
-      "description": "Clôture du recueil des présentations (parrainages) de candidats par le Conseil constitutionnel. Un candidat doit réunir 500 présentations d'élus habilités issus d'au moins 30 départements ou collectivités d'outre-mer, sans qu'un même département ou collectivité en fournisse plus d'un dixième.",
+      "description": "Clôture du recueil des présentations (parrainages) de candidats par le Conseil constitutionnel. Un candidat doit réunir 500 présentations d'élus habilités issus d'au moins 30 départements ou collectivités d'outre-mer, sans qu'un même département ou collectivité en fournisse plus d'un dixième. Date annoncée avant le changement de calendrier du 23 décembre 2026 : sur la page d'info.gouv.fr mise à jour le 23 décembre, la date de clôture des parrainages est « confirmée ultérieurement ».",
       "kind": "echeance",
       "sourceIds": [
-        "info-gouv-2026-10-06-election-presidentielle-2027"
+        "info-gouv-2026-10-06-election-presidentielle-2027",
+        "info-gouv-2026-12-23-presidentielle-comment-voter"
       ]
     },
     {
       "id": "publication-liste-officielle-candidats",
       "date": "2027-03-26",
       "title": "Publication de la liste officielle des candidats (au plus tard)",
-      "description": "Le Conseil constitutionnel arrête et publie la liste officielle des candidats au Journal officiel ; info.gouv.fr indique une publication « au plus tard le 26 mars 2027 ».",
+      "description": "Le Conseil constitutionnel arrête et publie la liste officielle des candidats au Journal officiel ; info.gouv.fr indique une publication « au plus tard le 26 mars 2027 ». Date annoncée avant le changement de calendrier du 23 décembre 2026 : sur la page d'info.gouv.fr mise à jour le 23 décembre, la date de publication de la liste officielle est « confirmée ultérieurement ».",
       "kind": "echeance",
       "sourceIds": [
-        "info-gouv-2026-10-06-election-presidentielle-2027"
+        "info-gouv-2026-10-06-election-presidentielle-2027",
+        "info-gouv-2026-12-23-presidentielle-comment-voter"
       ]
     },
     {
       "id": "premier-tour-outre-mer",
-      "date": "2027-04-17",
+      "date": "2027-04-10",
       "title": "Premier tour dans certaines collectivités d'outre-mer",
-      "description": "Vote du premier tour le samedi 17 avril 2027 en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française, en raison du décalage horaire.",
+      "description": "Vote du premier tour le samedi 10 avril 2027 en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française, en raison du décalage horaire (date retenue le 23 décembre 2026, en remplacement du samedi 17 avril).",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "service-public-gouv-2026-07-01-quelles-sont-les-dates-des-pr"
+        "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles",
+        "elysee-2026-12-23-communique-de-presse"
       ]
     },
     {
       "id": "premier-tour",
-      "date": "2027-04-18",
+      "date": "2027-04-11",
       "title": "Premier tour de l'élection présidentielle",
-      "description": "Premier tour de scrutin le dimanche 18 avril 2027. En Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française, le vote a lieu la veille, le samedi 17 avril.",
+      "description": "Premier tour de scrutin le dimanche 11 avril 2027 (date retenue le 23 décembre 2026, en remplacement du dimanche 18 avril). En Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française, le vote a lieu la veille, le samedi 10 avril.",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres",
-        "info-gouv-2026-09-02-presidentielle-2027-dates-a-retenir-et"
+        "elysee-2026-12-23-communique-de-presse",
+        "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles"
       ]
     },
     {
       "id": "second-tour-outre-mer",
-      "date": "2027-05-01",
+      "date": "2027-04-24",
       "title": "Second tour dans certaines collectivités d'outre-mer",
-      "description": "Vote du second tour le samedi 1er mai 2027 en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française.",
+      "description": "Vote du second tour le samedi 24 avril 2027 en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française (date retenue le 23 décembre 2026, en remplacement du samedi 1er mai).",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "service-public-gouv-2026-07-01-quelles-sont-les-dates-des-pr"
+        "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles",
+        "elysee-2026-12-23-communique-de-presse"
       ]
     },
     {
       "id": "second-tour",
-      "date": "2027-05-02",
+      "date": "2027-04-25",
       "title": "Second tour de l'élection présidentielle",
-      "description": "Second tour le dimanche 2 mai 2027 entre les deux candidats arrivés en tête, si aucun candidat n'a obtenu la majorité absolue des suffrages exprimés au premier tour. Dans les sept collectivités d'outre-mer qui votent le samedi, le vote a lieu le samedi 1er mai.",
+      "description": "Second tour le dimanche 25 avril 2027 (date retenue le 23 décembre 2026, en remplacement du dimanche 2 mai) entre les deux candidats arrivés en tête, si aucun candidat n'a obtenu la majorité absolue des suffrages exprimés au premier tour. Dans les sept collectivités d'outre-mer qui votent le samedi, le vote a lieu le samedi 24 avril.",
       "kind": "scrutin",
       "sourceIds": [
-        "service-public-gouv-2026-07-02-les-dates-de-l-election-presi",
-        "elysee-2026-07-01-compte-rendu-du-conseil-des-ministres"
+        "elysee-2026-12-23-communique-de-presse",
+        "info-gouv-2026-12-23-presidentielle-2027-les-dates-officielles"
       ]
     },
     {
@@ -94135,6 +94170,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-24",
+      "text": "Recherche des nouveautés depuis la mise à jour du 23 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et le calendrier ont été faites et leurs titres lus (environ quatre-vingts résultats), complétées par la lecture de la page d'actualité de la présidentielle de La Libre (titres datés des 21 au 23 décembre : changement des dates du scrutin, départ d'une personnalité des Écologistes après l'accord avec LFI, entretien sur une hypothèse de retrait d'Édouard Philippe, vote catholique, projet d'attentat déjoué contre le siège de LFI ; aucun changement de candidature). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : les dépêches AFP reprises par Sud Radio et le Journal du Net sur le maintien de la candidature de Gabriel Attal (14 et 15 décembre) et l'article de La Gazette France sur un possible ralliement de Bruno Retailleau à David Lisnard (16 décembre) sont antérieurs à la semaine ; l'article d'Europe 1 du 22 décembre sur un rapprochement entre Bruno Retailleau et David Lisnard ne rapporte aucun propos des deux candidats ni aucune décision ; les articles de LCP sur François Hollande et Xavier Bertrand, de Public Sénat sur Jean Lassalle et Manuel Valls sont antérieurs et déjà exploités ; les autres résultats sont des sites agrégateurs. Calendrier : la Présidence de la République a annoncé par un communiqué du 23 décembre 2026 que le premier tour aura lieu le dimanche 11 avril 2027 et le second tour le dimanche 25 avril 2027, au lieu des 18 avril et 2 mai ; info.gouv.fr précise le même jour que le vote aura lieu les samedis 10 et 24 avril dans sept collectivités d'outre-mer, et que la période de parrainage débutera le lendemain de la publication du décret de convocation des électeurs, attendue fin janvier 2027. Les dates de l'élection et les quatre échéances de scrutin de l'agenda sont mises à jour avec ces sources, et une échéance est ajoutée pour le communiqué du 23 décembre. Les échéances de clôture des parrainages (12 mars) et de publication de la liste officielle (26 mars) gardent leur date, faute de date officielle nouvelle, avec la mention que la page d'info.gouv.fr mise à jour le 23 décembre les indique « confirmée ultérieurement » ; la date limite d'inscription sur les listes électorales (12 mars) reste celle indiquée par cette même page. Les sources qui donnaient les anciennes dates de scrutin restent dans le fichier ; deux d’entre elles ne sont plus citées. Aucune date dérivée n'est calculée par la rédaction ; la page du ministère de l'Intérieur sur l'élection présidentielle affichait encore les anciennes dates lors de sa lecture. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 20 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés ; la lettre de Teddy Riner publiée le 15 décembre énonce des priorités sans mesure précise ; le compte rendu du meeting de Bruno Retailleau à Belfort le 22 décembre par ICI Belfort-Montbéliard n'a pas pu être ouvert). Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle ; aucun thème de la banque passé en revue faute de mesure nouvelle. Parrainages : aucun relevé nouveau. Aucun changement de statut."
+    },
     {
       "date": "2026-12-23",
       "text": "Recherche des nouveautés depuis la mise à jour du 22 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les débats et les sondages ont été faites et leurs titres lus (une centaine de résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la dépêche AFP et l'article de LCP sur la confirmation de la candidature de Xavier Bertrand datent du 27 août 2026 et sont déjà exploités ; les articles sur Jean Lassalle (cagnotte, retrait envisagé) datent de juillet 2026 ou de la campagne de 2022 ; les articles de Public Sénat sur Manuel Valls portent sur des campagnes précédentes ; les autres résultats sur les pressentis sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 19 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Natacha Polony, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors Jean-Luc Mélenchon, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Jean-Luc Mélenchon : entretien au Grand Continent publié le 21 décembre 2026 ; seule la première partie du texte a pu être lue, et seuls les propos qui y figurent sont repris. L'entretien est ajouté comme source, sans changement de texte, aux mesures sur la VIe République par une Assemblée constituante (convocation par un référendum fondé sur l'article 11) et sur le référendum d'initiative citoyenne (y compris révocatoire), qu'il confirme. L'annonce, rapportée par le chapeau de l'entretien, d'une demande de départ adressée au gouverneur de la Banque de France n'est pas saisie : les propos du candidat sur ce point figurent dans la partie du texte qui n'a pas pu être lue. Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : 1 déclaration ajoutée, Jean-Luc Mélenchon (entretien au Grand Continent du 21 décembre sur l'Assemblée constituante et le référendum d'initiative citoyenne). Questionnaire et banque : aucune position nouvelle ; l'entretien est ajouté comme source de la position de Jean-Luc Mélenchon sur le référendum d'initiative citoyenne, dont la valeur reste inchangée. Thèmes de la banque passés en revue : institutions (Jean-Luc Mélenchon). Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
