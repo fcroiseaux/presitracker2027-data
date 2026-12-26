@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T05:33:04Z",
+  "updatedAt": "2026-12-26T05:33:34Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -6667,6 +6667,13 @@
       "url": "https://www.info.gouv.fr/grand-dossier/chacun-pour-tous/election-presidentielle-2027-comment-participer-au-vote",
       "date": "2026-12-23",
       "kind": "officiel"
+    },
+    "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal": {
+      "title": "\"Seule candidate\" écologiste, Batho assure que ses parrainages \"avancent pas mal\"",
+      "publisher": "Bourse Direct (AFP)",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-afp-3015994aafa0cf137716f90ffa9eb32798f50a2d",
+      "date": "2026-12-24",
+      "kind": "presse"
     }
   },
   "candidates": [
@@ -10798,6 +10805,29 @@
               "type": "ajout",
               "sourceIds": [
                 "librejournal-2026-06-26-delphine-batho-son-projet-pour-l"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batho-agr-interdiction-pesticides-cancerogenes",
+          "themeKey": "agr",
+          "subthemeKey": "agr-normes",
+          "title": "Interdiction des pesticides cancérogènes",
+          "detail": "Interrogée sur sa première mesure en cas d'élection, Delphine Batho promet « l'interdiction des pesticides cancérogènes ». Position rapportée par l'AFP d'après un entretien sur Sud Radio le 24 décembre 2026.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-24",
+          "lastChanged": "2026-12-24",
+          "sourceIds": [
+            "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal"
+          ],
+          "history": [
+            {
+              "date": "2026-12-24",
+              "type": "ajout",
+              "sourceIds": [
+                "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal"
               ]
             }
           ]
@@ -94167,9 +94197,26 @@
       "sourceIds": [
         "legrandcontinent-2026-12-21-melenchon-presider-la-france"
       ]
+    },
+    {
+      "id": "evt-batho-declaration-2026-12-24",
+      "date": "2026-12-24",
+      "type": "declaration",
+      "candidateIds": [
+        "batho"
+      ],
+      "text": "Sur Sud Radio, se prononce sur la collecte de ses parrainages et sur l'écologie dans la campagne.",
+      "quote": "« Ça avance pas mal, parce que je suis désormais la seule candidate pour défendre la cause de l'écologie, la cause de la protection de la nature, de la santé environnementale, de la lutte contre le réchauffement climatique »",
+      "sourceIds": [
+        "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-26",
+      "text": "Recherche des nouveautés depuis la mise à jour du 25 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cent quarante résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la vidéo de vœux relayée par François Hollande sur son compte X le 25 décembre (« Retour pour un meilleur futur »), rapportée par Europe 1 avec l'AFP, n'est pas une déclaration de candidature, l'article précisant qu'il ne s'est toujours pas déclaré candidat ; l'article d'ICI sur cette vidéo et le récapitulatif hebdomadaire de France 24 du 25 décembre n'ont pas pu être ouverts ; l'article de Libnanews du 25 décembre (site non conforme au §3) rapporte le renoncement de Bruno Le Maire, déjà au statut retiré, et le soutien d'un élu marseillais non candidat à Raphaël Glucksmann ; l'annonce d'un débat le 12 janvier entre Édouard Philippe, Gabriel Attal et Bruno Retailleau devant des parlementaires n'est signalée que par un site non conforme au §3, sans source de l'organisateur trouvée, et n'est pas ajoutée à l'agenda ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 22 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue ; hors Delphine Batho, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Delphine Batho : dans un entretien sur Sud Radio le 24 décembre, rapporté par une dépêche AFP reprise par Bourse Direct, elle indique que la collecte de ses parrainages « avance pas mal », sans nombre cité, ce qui ne donne lieu à aucun relevé de parrainages, et présente « l'interdiction des pesticides cancérogènes » comme sa première mesure en cas d'élection. Mesures : 1 ajoutée, Delphine Batho (interdiction des pesticides cancérogènes, sourcée par la presse) ; aucune modifiée ou abandonnée. Faits de campagne : 1 déclaration ajoutée, Delphine Batho (Sud Radio, 24 décembre, sur ses parrainages). Questionnaire et banque : aucune position nouvelle ; thème de la banque passé en revue : agriculture et alimentation (Delphine Batho), la mesure ajoutée ne portant pas sur le glyphosate nommément, aucune position n'est déduite sur la question relative au glyphosate. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-25",
       "text": "Aucun changement relevé. Recherche des nouveautés depuis la mise à jour du 24 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cent cinquante résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : les articles de Quartz (18 novembre) et d'Atlasinfo (17 novembre) sur l'accord de principe des équipes de Gabriel Attal, Bruno Retailleau et David Lisnard pour une primaire de la droite et du centre sont antérieurs et ne changent la situation d'aucun candidat ; l'article d'Outremers 360 du 24 décembre annonce des déplacements de Teddy Riner en Guadeloupe (26 décembre), Martinique et Guyane, sans propos du candidat, sans mesure ni annonce chiffrée de parrainages, et un meeting de campagne n'est pas une échéance officielle de l'agenda ; l'article de Paris Match du 22 décembre porte sur le soutien d'une personnalité non candidate ; les articles de France 24 (24 décembre), du JDD et de La Gazette France sur la campagne n'ont pas pu être ouverts ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 21 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Sylvain Durif, Mira Markovic, Antoine Mikolajczak, Mélody Delmur, Clara Egger, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs déjà exploités ont été trouvés). Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle ; aucun thème de la banque passé en revue faute de mesure nouvelle. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
