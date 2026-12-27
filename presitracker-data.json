@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T05:33:34Z",
+  "updatedAt": "2026-12-27T05:34:28Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -6673,6 +6673,20 @@
       "publisher": "Bourse Direct (AFP)",
       "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-afp-3015994aafa0cf137716f90ffa9eb32798f50a2d",
       "date": "2026-12-24",
+      "kind": "presse"
+    },
+    "ouestfrance-2026-12-23-elysee-avance-dates-scrutin": {
+      "title": "Présidentielle 2027 : l'Élysée a avancé les dates du scrutin aux 11 et 25 avril, Jean-Luc Mélenchon dénonce « une situation insupportable »",
+      "publisher": "Ouest-France",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-a-avance-les-dates-du-scrutin-aux-11-et-25-avril-jean-luc-melenchon-denonce-une-situation-insupportable-8393151d-a7db-45e3-9e4b-7c72cbc202e8",
+      "date": "2026-12-23",
+      "kind": "presse"
+    },
+    "rci-2026-12-26-teddy-riner-en-guadeloupe": {
+      "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, ses propositions et le déroulé de sa visite qui s'ouvre ce samedi",
+      "publisher": "RCI",
+      "url": "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
+      "date": "2026-12-26",
       "kind": "presse"
     }
   },
@@ -38858,6 +38872,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "melenchon-inst-autorite-electorale-independante",
+          "themeKey": "inst",
+          "subthemeKey": "inst-scrutin",
+          "title": "Création d'une autorité électorale indépendante",
+          "detail": "Réagissant sur X le 23 décembre 2026 au changement des dates de l'élection présidentielle, Jean-Luc Mélenchon écrit : « Nous créerons une autorité électorale indépendante dès le début de notre mandat en 2027 ! ». Message rapporté par Ouest-France.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-23",
+          "lastChanged": "2026-12-23",
+          "sourceIds": [
+            "ouestfrance-2026-12-23-elysee-avance-dates-scrutin"
+          ],
+          "history": [
+            {
+              "date": "2026-12-23",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-23-elysee-avance-dates-scrutin"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -52069,6 +52106,29 @@
               "type": "ajout",
               "sourceIds": [
                 "lcp-2026-11-10-que-propose-teddy-riner"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-fis-baisse-impots-production",
+          "themeKey": "fis",
+          "subthemeKey": "fis-entreprises",
+          "title": "Baisse des impôts de production",
+          "detail": "Présentant son « pacte jeunesse-industrie » dans une vidéo publiée sur Instagram, Teddy Riner indique : « Il va y avoir aussi moins d'impôts de production. ». Aucun montant ni calendrier n'est précisé. Propos rapportés par RCI.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "rci-2026-12-26-teddy-riner-en-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "rci-2026-12-26-teddy-riner-en-guadeloupe"
               ]
             }
           ]
@@ -67888,6 +67948,16 @@
             ],
             "sourceIds": [
               "melenchon2027-2026-10-14-comment-remettre-ordre-comptes-publics"
+            ]
+          },
+          "riner": {
+            "value": 1,
+            "note": "Annonce « moins d'impôts de production » dans son pacte jeunesse-industrie, sans montant précisé.",
+            "measureIds": [
+              "riner-fis-baisse-impots-production"
+            ],
+            "sourceIds": [
+              "rci-2026-12-26-teddy-riner-en-guadeloupe"
             ]
           }
         }
@@ -94210,9 +94280,26 @@
       "sourceIds": [
         "boursedirect-2026-12-24-batho-parrainages-avancent-pas-mal"
       ]
+    },
+    {
+      "id": "evt-kazib-declaration-2026-12-23",
+      "date": "2026-12-23",
+      "type": "declaration",
+      "candidateIds": [
+        "kazib"
+      ],
+      "text": "Sur X, réagit au changement des dates de l'élection présidentielle et de la période de collecte des parrainages.",
+      "quote": "« Un obstacle de plus à la participation des petits candidats à l'élection présidentielle. C'est un nouveau scandale antidémocratique. »",
+      "sourceIds": [
+        "ouestfrance-2026-12-23-elysee-avance-dates-scrutin"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-27",
+      "text": "Recherche des nouveautés depuis la mise à jour du 26 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cent quarante résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article du JDD sur la vidéo de vœux de François Hollande (« Retour pour un meilleur futur ») ne fait pas état d'une déclaration de candidature ; l'article de LCP sur la confirmation par Xavier Bertrand qu'il sera candidat est antérieur et déjà exploité ; l'article d'Orange (6Médias avec L'Express) du 6 décembre sur l'accord d'Édouard Philippe pour un débat entre candidats de la droite et du centre ne donne ni date ni organisateur de diffusion et n'est pas ajouté à l'agenda ; l'entretien de Gabriel Attal à BFMTV du 18 décembre (repris par Yahoo! Actualités) ne contient ni mesure ni citation sur un thème du questionnaire, et une déclaration d'Attal est déjà saisie pour cette période ; les articles de franceinfo sur la demande d'« anonymat des parrainages » de David Lisnard et sur l'entretien de Gabriel Attal à franceinfo, ainsi que les articles d'ICI et d'Outre-mer La 1ère, n'ont pas pu être ouverts ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Dans le direct d'Ouest-France du 23 décembre consacré aux nouvelles dates du scrutin, les réactions de Marine Tondelier (au statut retiré) et de responsables non candidats ne donnent lieu à aucune saisie ; la réaction de Jean-Luc Mélenchon n'est pas saisie comme fait de campagne, une déclaration du candidat datée du 21 décembre figurant déjà pour cette semaine ; les propos prêtés à Nathalie Arthaud et à Bruno Retailleau n'ont pas pu être vérifiés mot pour mot. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 23 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Natacha Polony, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue ; hors Jean-Luc Mélenchon, sans mesure nouvelle, sans déclaration datée de la semaine non encore saisie ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Hors rotation, Anasse Kazib et Teddy Riner ont été revus à la suite d'articles parus depuis la dernière mise à jour. Mesures : 2 ajoutées, Jean-Luc Mélenchon (création d'une autorité électorale indépendante, message publié sur X le 23 décembre et rapporté par Ouest-France) et Teddy Riner (baisse des impôts de production, annoncée dans une vidéo sur son « pacte jeunesse-industrie » rapportée par RCI le 26 décembre) ; aucune modifiée ou abandonnée. Faits de campagne : 1 déclaration ajoutée, Anasse Kazib (message publié sur X le 23 décembre sur le changement des dates du scrutin, rapporté par Ouest-France). Questionnaire et banque : 1 position ajoutée dans la banque, Teddy Riner sur la baisse des impôts de production (valeur +1, aucun montant n'étant précisé) ; thèmes de la banque passés en revue : fiscalité (Teddy Riner) et institutions (Jean-Luc Mélenchon), la mesure ajoutée pour ce dernier ne correspondant à aucune question existante. Parrainages : aucun relevé nouveau, Anasse Kazib n'ayant cité aucun nombre. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-26",
       "text": "Recherche des nouveautés depuis la mise à jour du 25 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cent quarante résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la vidéo de vœux relayée par François Hollande sur son compte X le 25 décembre (« Retour pour un meilleur futur »), rapportée par Europe 1 avec l'AFP, n'est pas une déclaration de candidature, l'article précisant qu'il ne s'est toujours pas déclaré candidat ; l'article d'ICI sur cette vidéo et le récapitulatif hebdomadaire de France 24 du 25 décembre n'ont pas pu être ouverts ; l'article de Libnanews du 25 décembre (site non conforme au §3) rapporte le renoncement de Bruno Le Maire, déjà au statut retiré, et le soutien d'un élu marseillais non candidat à Raphaël Glucksmann ; l'annonce d'un débat le 12 janvier entre Édouard Philippe, Gabriel Attal et Bruno Retailleau devant des parlementaires n'est signalée que par un site non conforme au §3, sans source de l'organisateur trouvée, et n'est pas ajoutée à l'agenda ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée depuis celle de Toluna Harris Interactive saisie le 22 décembre. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 22 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue ; hors Delphine Batho, sans mesure nouvelle, sans déclaration datée de la semaine ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Delphine Batho : dans un entretien sur Sud Radio le 24 décembre, rapporté par une dépêche AFP reprise par Bourse Direct, elle indique que la collecte de ses parrainages « avance pas mal », sans nombre cité, ce qui ne donne lieu à aucun relevé de parrainages, et présente « l'interdiction des pesticides cancérogènes » comme sa première mesure en cas d'élection. Mesures : 1 ajoutée, Delphine Batho (interdiction des pesticides cancérogènes, sourcée par la presse) ; aucune modifiée ou abandonnée. Faits de campagne : 1 déclaration ajoutée, Delphine Batho (Sud Radio, 24 décembre, sur ses parrainages). Questionnaire et banque : aucune position nouvelle ; thème de la banque passé en revue : agriculture et alimentation (Delphine Batho), la mesure ajoutée ne portant pas sur le glyphosate nommément, aucune position n'est déduite sur la question relative au glyphosate. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
