@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:39:47Z",
+  "updatedAt": "2026-12-29T05:40:53Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -6687,6 +6687,27 @@
       "publisher": "RCI",
       "url": "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
       "date": "2026-12-26",
+      "kind": "presse"
+    },
+    "ouestfrance-2026-12-28-lisnard-septennat-renouvelable": {
+      "title": "Présidentielle 2027. David Lisnard, candidat de Nouvelle Énergie, favorable à un septennat renouvelable une fois",
+      "publisher": "Ouest-France (Le Courrier de l'Ouest, avec l'AFP)",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "orange-lexpress-2026-12-28-grandes-annonces-lisnard": {
+      "title": "Présidentielle 2027 : septennat, syndicat de la Magistrature, démission... les grandes annonces de David Lisnard",
+      "publisher": "Orange Actualités (6Médias avec L'Express)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-septennat-syndicat-de-la-magistrature-demission-les-grandes-annonces-de-david-lisnard-l-express-via-6medias-CNT000002ujrv5.html",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "outremers360-2026-12-27-riner-premier-meeting": {
+      "title": "Présidentielle 2027 : En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+      "publisher": "Outremers 360 (avec AFP)",
+      "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting",
+      "date": "2026-12-27",
       "kind": "presse"
     }
   },
@@ -29479,14 +29500,16 @@
           "id": "lisnard-inst-retour-septennat",
           "themeKey": "inst",
           "subthemeKey": "inst-parlement",
-          "title": "Retour au septennat",
-          "detail": "David Lisnard propose de revenir à un mandat présidentiel de sept ans. Annoncé dans son discours de Bayeux le 17 juin 2026.",
+          "title": "Retour au septennat, renouvelable une fois",
+          "detail": "David Lisnard propose de revenir à un mandat présidentiel de sept ans. Annoncé dans son discours de Bayeux le 17 juin 2026. Dans un entretien au Grand Continent publié le 28 décembre 2026, rapporté par l'AFP, il précise : « Je rétablirai le septennat, renouvelable une fois ».",
           "kind": "declaration",
           "status": "active",
           "firstSeen": "2026-06-17",
-          "lastChanged": "2026-06-17",
+          "lastChanged": "2026-12-29",
           "sourceIds": [
-            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+            "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+            "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+            "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
           ],
           "history": [
             {
@@ -29494,6 +29517,17 @@
               "type": "ajout",
               "sourceIds": [
                 "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+              ]
+            },
+            {
+              "date": "2026-12-29",
+              "type": "modification",
+              "before": "Retour au septennat — David Lisnard propose de revenir à un mandat présidentiel de sept ans. Annoncé dans son discours de Bayeux le 17 juin 2026.",
+              "after": "Retour au septennat, renouvelable une fois — David Lisnard propose de revenir à un mandat présidentiel de sept ans. Annoncé dans son discours de Bayeux le 17 juin 2026. Dans un entretien au Grand Continent publié le 28 décembre 2026, rapporté par l'AFP, il précise : « Je rétablirai le septennat, renouvelable une fois ».",
+              "note": "Proposition précisée : septennat renouvelable une fois.",
+              "sourceIds": [
+                "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+                "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
               ]
             }
           ]
@@ -30363,7 +30397,9 @@
           "lastChanged": "2026-07-04",
           "sourceIds": [
             "davidlisnard-2026-07-04-grand-meeting-saint-raphael",
-            "unenouvelleenergie-2026-08-18-responsabilite-magistrats"
+            "unenouvelleenergie-2026-08-18-responsabilite-magistrats",
+            "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+            "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
           ],
           "history": [
             {
@@ -31223,6 +31259,81 @@
               "type": "ajout",
               "sourceIds": [
                 "lcp-2026-12-14-que-propose-david-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-ordonnances-ete-2027",
+          "themeKey": "inst",
+          "subthemeKey": "inst-parlement",
+          "title": "Recours aux ordonnances dès l'été 2027",
+          "detail": "David Lisnard propose de gouverner « largement » par ordonnances dès l'été 2027. Annoncé dans un entretien au Grand Continent publié le 28 décembre 2026, rapporté par l'AFP et par L'Express.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+            "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+                "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-interdiction-voile-fillettes",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Interdiction du voile pour les petites filles dans l'espace public",
+          "detail": "David Lisnard propose d'interdire le port du voile pour « les petites filles dans l'espace public », sans interdiction générale du voile dans la rue. Annoncé dans un entretien au Grand Continent publié le 28 décembre 2026, rapporté par l'AFP et par L'Express.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+            "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+                "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lisnard-inst-tenues-manifestement-politiques",
+          "themeKey": "inst",
+          "subthemeKey": "inst-constitution",
+          "title": "Interdiction par la loi de tenues « manifestement politiques » en cas de nouveaux attentats",
+          "detail": "David Lisnard propose que, si la France est de nouveau frappée par des attentats islamistes, « la loi pourra définir une tenue manifestement politique, telle que l'abaya », afin de l'interdire. Annoncé dans un entretien au Grand Continent publié le 28 décembre 2026, rapporté par l'AFP et par L'Express.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-28",
+          "lastChanged": "2026-12-28",
+          "sourceIds": [
+            "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+            "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
+          ],
+          "history": [
+            {
+              "date": "2026-12-28",
+              "type": "ajout",
+              "sourceIds": [
+                "ouestfrance-2026-12-28-lisnard-septennat-renouvelable",
+                "orange-lexpress-2026-12-28-grandes-annonces-lisnard"
               ]
             }
           ]
@@ -74561,12 +74672,13 @@
           },
           "lisnard": {
             "value": 2,
-            "note": "Propose le retour au septennat.",
+            "note": "Propose le retour au septennat, renouvelable une fois.",
             "measureIds": [
               "lisnard-inst-retour-septennat"
             ],
             "sourceIds": [
-              "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux"
+              "nouvelle-energie-media-p-2026-06-17-discours-de-bayeux",
+              "ouestfrance-2026-12-28-lisnard-septennat-renouvelable"
             ]
           },
           "branco": {
@@ -74650,6 +74762,16 @@
             ],
             "sourceIds": [
               "ruches-nd-le-projet-2027-programme-en-6"
+            ]
+          },
+          "lisnard": {
+            "value": -2,
+            "note": "Propose un septennat renouvelable une fois.",
+            "measureIds": [
+              "lisnard-inst-retour-septennat"
+            ],
+            "sourceIds": [
+              "ouestfrance-2026-12-28-lisnard-septennat-renouvelable"
             ]
           }
         }
@@ -94293,9 +94415,39 @@
       "sourceIds": [
         "ouestfrance-2026-12-23-elysee-avance-dates-scrutin"
       ]
+    },
+    {
+      "id": "evt-riner-declaration-2026-12-26",
+      "date": "2026-12-26",
+      "type": "declaration",
+      "candidateIds": [
+        "riner"
+      ],
+      "text": "Lors de son premier meeting, en Guadeloupe, défend sa candidature, selon l'AFP.",
+      "quote": "« Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? »",
+      "sourceIds": [
+        "outremers360-2026-12-27-riner-premier-meeting"
+      ]
+    },
+    {
+      "id": "evt-lisnard-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "lisnard"
+      ],
+      "text": "Dans un entretien au Grand Continent publié le 28 décembre, se prononce sur la durée du mandat présidentiel, le recours aux ordonnances et le Syndicat de la magistrature, selon l'AFP.",
+      "quote": "« Je rétablirai le septennat, renouvelable une fois. »",
+      "sourceIds": [
+        "ouestfrance-2026-12-28-lisnard-septennat-renouvelable"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-29",
+      "text": "Recherche des nouveautés depuis la mise à jour du 28 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cent cinquante résultats), complétées par la page d'actualité de la présidentielle de La Libre (titres datés des 24 au 28 décembre). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : les articles de Sud Radio (AFP, 14 décembre) et du Journal du Net (15 décembre) sur le maintien de la candidature de Gabriel Attal après l'abandon de la primaire sont antérieurs et déjà exploités ; l'article d'Europe 1 sur la cagnotte de Jean Lassalle date du 10 juillet 2026 ; la dépêche AFP sur Jean-Noël Barrot reprise par Bourse Direct et les articles de La Gazette France n'ont pas pu être ouverts ; l'article de La Nouvelle Tribune du 9 décembre sur Marine Le Pen et la langue anglaise ne contient aucune mesure ; l'article de LCP sur les propos de Dominique de Villepin au sujet de David Lisnard date du 1er décembre ; le soutien de Patrick Sébastien à David Lisnard (Paris Match Belgique, 22 décembre) et la tribune de soutien à Dominique de Villepin ne concernent pas des candidats recensés et ne donnent lieu à aucune saisie ; l'entretien de Jean-Luc Mélenchon à TF1 repris par Tunisie Numérique date de mai 2026 et la synthèse de l'AFP sur sa campagne (blue News, 22 décembre) ne contient aucune mesure nouvelle ni citation datée de la semaine ; l'entretien de David Lisnard au Grand Continent et le direct de 20 Minutes du 28 décembre n'ont pas pu être ouverts, l'entretien est donc sourcé par ses reprises dans Ouest-France (avec l'AFP) et L'Express (via Orange Actualités) ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 25 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Sylvain Durif, Mira Markovic, Antoine Mikolajczak, Mélody Delmur, Clara Egger, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine vérifiable mot pour mot ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Hors rotation, David Lisnard et Teddy Riner ont été revus à la suite d'articles parus depuis la dernière mise à jour. Mesures : 3 ajoutées pour David Lisnard (recours aux ordonnances dès l'été 2027 ; interdiction du voile pour les petites filles dans l'espace public ; interdiction par la loi de tenues « manifestement politiques » en cas de nouveaux attentats), annoncées dans un entretien au Grand Continent publié le 28 décembre et rapportées par l'AFP et L'Express ; 1 modifiée, David Lisnard (retour au septennat, précisé « renouvelable une fois ») ; la mesure de David Lisnard sur l'interdiction du Syndicat de la magistrature reçoit deux sources de confirmation, sans entrée d'historique ; aucune abandonnée. Les propos de David Lisnard laissant entendre qu'il pourrait démissionner sans majorité absolue à l'Assemblée nationale ne sont pas saisis comme mesure, faute d'engagement explicite. Faits de campagne : 2 déclarations ajoutées, Teddy Riner (premier meeting en Guadeloupe le 26 décembre, rapporté par l'AFP) et David Lisnard (entretien au Grand Continent du 28 décembre, rapporté par l'AFP). Questionnaire et banque : 1 position ajoutée dans la banque, David Lisnard sur le mandat présidentiel unique (valeur −2, au vu de sa proposition d'un septennat renouvelable une fois) ; la note et les sources de sa position sur le septennat sont complétées ; thème de la banque passé en revue : institutions (David Lisnard). Parrainages : aucun relevé nouveau, aucun candidat n'ayant cité de nombre. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-28",
       "text": "Aucun changement relevé. Recherche des nouveautés depuis la mise à jour du 27 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cinq cents résultats), complétées par la lecture des pages d'actualité de la présidentielle de La Libre et de Sud Radio (titres datés des 24 au 27 décembre). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l'article d'Europe 1 sur la cagnotte de Jean Lassalle date du 10 juillet 2026 et l'article de 24matins sur Thierry Breton du 18 août 2026, tous deux antérieurs ; les articles de Sud Radio (25 décembre) et de La Libre (26 décembre) sur la vidéo de François Hollande précisent qu'il ne s'est pas déclaré candidat ; la dépêche AFP sur Jean-Noël Barrot reprise par Bourse Direct n'a pas pu être ouverte ; l'article de La Libre du 26 décembre sur un « baromètre » concernant David Lisnard et l'article de Sud Radio du 27 décembre sur la campagne de Teddy Riner en Guadeloupe n'ont pas pu être ouverts ; l'article d'Europe 1 avec l'AFP du 24 décembre annonçant le premier meeting de Teddy Riner en Guadeloupe le 26 décembre ne contient ni mesure, ni annonce chiffrée de parrainages, ni citation du candidat sur sa candidature ou un thème du questionnaire ; l'article de Public Sénat sur les propos de Bruno Retailleau après un dîner avec Édouard Philippe, David Lisnard et Gabriel Attal date du 1er décembre et ne contient aucune mesure ; une date limite de dépôt des parrainages au 5 mars n'est signalée que par un site non conforme au §3, la page d'info.gouv.fr modifiée le 23 décembre ne donnant aucune date de clôture des parrainages, et l'agenda n'est pas modifié ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée ; l'enquête Ifop-Fiducial du 14 au 16 décembre reprise par Sud Radio est déjà saisie. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 24 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine vérifiable mot pour mot ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle ; aucun thème de la banque passé en revue faute de mesure nouvelle. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
