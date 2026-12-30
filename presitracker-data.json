@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T05:40:53Z",
+  "updatedAt": "2026-12-30T05:34:33Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -6708,6 +6708,27 @@
       "publisher": "Outremers 360 (avec AFP)",
       "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting",
       "date": "2026-12-27",
+      "kind": "presse"
+    },
+    "lcp-2026-12-28-classe-politique-condamne-cuba": {
+      "title": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "publisher": "LCP - Assemblée nationale",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "ouestfrance-2026-12-28-cuba-candidats-condamnent": {
+      "title": "Cuba : l'attaque américaine unanimement condamnée par les candidats à la présidentielle française 2027, de Mélenchon à Le Pen",
+      "publisher": "Ouest-France (Le Courrier de l'Ouest, avec l'AFP)",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "euronews-2026-12-28-cuba-reactions-francaises": {
+      "title": "Cuba : d'Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises",
+      "publisher": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+      "date": "2026-12-28",
       "kind": "presse"
     }
   },
@@ -94441,9 +94462,97 @@
       "sourceIds": [
         "ouestfrance-2026-12-28-lisnard-septennat-renouvelable"
       ]
+    },
+    {
+      "id": "evt-melenchon-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "melenchon"
+      ],
+      "text": "Réagit à la frappe américaine contre Cuba et appelle la France à saisir l'ONU, selon LCP et l'AFP.",
+      "quote": "« La France ne doit pas se taire. »",
+      "sourceIds": [
+        "lcp-2026-12-28-classe-politique-condamne-cuba",
+        "ouestfrance-2026-12-28-cuba-candidats-condamnent"
+      ]
+    },
+    {
+      "id": "evt-lepen-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "lepen"
+      ],
+      "text": "Dans un message publié le 28 décembre, appelle la France à condamner la frappe américaine contre Cuba.",
+      "quote": "« la France doit, sans attendre, condamner les frappes américaines menées ce lundi contre Cuba »",
+      "sourceIds": [
+        "lcp-2026-12-28-classe-politique-condamne-cuba",
+        "ouestfrance-2026-12-28-cuba-candidats-condamnent"
+      ]
+    },
+    {
+      "id": "evt-glucksmann-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "glucksmann"
+      ],
+      "text": "Sur X, réagit à la frappe américaine contre Cuba.",
+      "quote": "« La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable »",
+      "sourceIds": [
+        "lcp-2026-12-28-classe-politique-condamne-cuba",
+        "euronews-2026-12-28-cuba-reactions-francaises"
+      ]
+    },
+    {
+      "id": "evt-roussel-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "roussel"
+      ],
+      "text": "Sur X, réagit à la frappe américaine contre Cuba.",
+      "quote": "« Les premières bombes américaines sont tombées sur La Havane. Stop à la folie meurtrière de Trump ! »",
+      "sourceIds": [
+        "ouestfrance-2026-12-28-cuba-candidats-condamnent",
+        "lcp-2026-12-28-classe-politique-condamne-cuba"
+      ]
+    },
+    {
+      "id": "evt-philippe-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "philippe"
+      ],
+      "text": "Sur X, réagit à la frappe américaine contre Cuba et demande la saisine du Conseil de sécurité de l'ONU.",
+      "quote": "« Qui peut penser sérieusement que Cuba menace les États-Unis ? »",
+      "sourceIds": [
+        "ouestfrance-2026-12-28-cuba-candidats-condamnent",
+        "lcp-2026-12-28-classe-politique-condamne-cuba"
+      ]
+    },
+    {
+      "id": "evt-villepin-declaration-2026-12-28",
+      "date": "2026-12-28",
+      "type": "declaration",
+      "candidateIds": [
+        "villepin"
+      ],
+      "text": "Sur X, réagit à la frappe américaine contre Cuba.",
+      "quote": "« L'attaque américaine unilatérale sur La Havane n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité. »",
+      "sourceIds": [
+        "euronews-2026-12-28-cuba-reactions-francaises",
+        "lcp-2026-12-28-classe-politique-condamne-cuba"
+      ]
     }
   ],
   "editorialLog": [
+    {
+      "date": "2026-12-30",
+      "text": "Recherche des nouveautés depuis la mise à jour du 29 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ trois cents résultats), complétées par la page d'actualité de la présidentielle de La Libre (titres datés jusqu'au 28 décembre). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la dépêche AFP « Xavier Bertrand confirme qu'il sera bien candidat » date du 27 août 2026 et sa confirmation est déjà saisie ; l'article sur le calendrier de la décision de François Hollande (janvier ou février) ne relève que d'un site non conforme au §3 et ne change pas son statut ; l'article de franceinfo annonçant 1 000 intentions de parrainage enregistrées par l'équipe de Raphaël Glucksmann n'a pas pu être ouvert (accès refusé par le site) et aucune autre source n'a été trouvée, aucun relevé n'est donc saisi ; l'article de Public Sénat sur le décompte des candidats date du 18 septembre 2026 ; les articles de Toute l'Europe (7 décembre) et de blue News (21 décembre) portent sur des enquêtes Toluna Harris Interactive déjà saisies ; les articles de L'Express (via Orange Actualités) sur Emmanuel Macron et Marion Maréchal ne concernent pas des candidats recensés ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 26 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Delphine Batho, François Asselineau, Francis Lalanne, Martin Dupuy, Anasse Kazib, Selma Labib, Nathalie Arthaud, Jean-François Legendre et Rémi Revillon d'Apreval passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine vérifiable mot pour mot ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Hors rotation, les réactions des candidats à la frappe américaine contre Cuba annoncée le 28 décembre ont été recherchées pour tous les candidats déclarés, à la suite d'articles de LCP, d'Ouest-France (avec l'AFP) et d'Euronews parus le 28 décembre ; seuls Jean-Luc Mélenchon, Marine Le Pen, Raphaël Glucksmann, Fabien Roussel, Édouard Philippe et Dominique de Villepin y sont cités. Mesures : aucune ajoutée, modifiée ou abandonnée ; ces réactions ne contiennent pas de proposition précise et isolable. Faits de campagne : 6 déclarations ajoutées, datées du 28 décembre, sur la frappe américaine contre Cuba (thème politique étrangère) : Jean-Luc Mélenchon, Marine Le Pen, Raphaël Glucksmann, Fabien Roussel, Édouard Philippe et Dominique de Villepin. Questionnaire et banque : aucune position nouvelle, ces déclarations ne permettant pas de renseigner une affirmation du test ou de la banque sans interprétation ; thème de la banque passé en revue : politique étrangère. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-29",
       "text": "Recherche des nouveautés depuis la mise à jour du 28 décembre. Contrôle croisé des candidatures : le fil d'actualités de l'app (presitracker2027.fr/api/v1/news) n'a pas pu être lu ce jour (accès refusé par l'environnement d'exécution), aucun titre de ce fil n'a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les sondages et l'actualité de la campagne ont été faites et leurs titres lus (environ cent cinquante résultats), complétées par la page d'actualité de la présidentielle de La Libre (titres datés des 24 au 28 décembre). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : les articles de Sud Radio (AFP, 14 décembre) et du Journal du Net (15 décembre) sur le maintien de la candidature de Gabriel Attal après l'abandon de la primaire sont antérieurs et déjà exploités ; l'article d'Europe 1 sur la cagnotte de Jean Lassalle date du 10 juillet 2026 ; la dépêche AFP sur Jean-Noël Barrot reprise par Bourse Direct et les articles de La Gazette France n'ont pas pu être ouverts ; l'article de La Nouvelle Tribune du 9 décembre sur Marine Le Pen et la langue anglaise ne contient aucune mesure ; l'article de LCP sur les propos de Dominique de Villepin au sujet de David Lisnard date du 1er décembre ; le soutien de Patrick Sébastien à David Lisnard (Paris Match Belgique, 22 décembre) et la tribune de soutien à Dominique de Villepin ne concernent pas des candidats recensés et ne donnent lieu à aucune saisie ; l'entretien de Jean-Luc Mélenchon à TF1 repris par Tunisie Numérique date de mai 2026 et la synthèse de l'AFP sur sa campagne (blue News, 22 décembre) ne contient aucune mesure nouvelle ni citation datée de la semaine ; l'entretien de David Lisnard au Grand Continent et le direct de 20 Minutes du 28 décembre n'ont pas pu être ouverts, l'entretien est donc sourcé par ses reprises dans Ouest-France (avec l'AFP) et L'Express (via Orange Actualités) ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d'intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 25 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Sylvain Durif, Mira Markovic, Antoine Mikolajczak, Mélody Delmur, Clara Egger, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue, sans mesure nouvelle, sans déclaration datée de la semaine vérifiable mot pour mot ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Hors rotation, David Lisnard et Teddy Riner ont été revus à la suite d'articles parus depuis la dernière mise à jour. Mesures : 3 ajoutées pour David Lisnard (recours aux ordonnances dès l'été 2027 ; interdiction du voile pour les petites filles dans l'espace public ; interdiction par la loi de tenues « manifestement politiques » en cas de nouveaux attentats), annoncées dans un entretien au Grand Continent publié le 28 décembre et rapportées par l'AFP et L'Express ; 1 modifiée, David Lisnard (retour au septennat, précisé « renouvelable une fois ») ; la mesure de David Lisnard sur l'interdiction du Syndicat de la magistrature reçoit deux sources de confirmation, sans entrée d'historique ; aucune abandonnée. Les propos de David Lisnard laissant entendre qu'il pourrait démissionner sans majorité absolue à l'Assemblée nationale ne sont pas saisis comme mesure, faute d'engagement explicite. Faits de campagne : 2 déclarations ajoutées, Teddy Riner (premier meeting en Guadeloupe le 26 décembre, rapporté par l'AFP) et David Lisnard (entretien au Grand Continent du 28 décembre, rapporté par l'AFP). Questionnaire et banque : 1 position ajoutée dans la banque, David Lisnard sur le mandat présidentiel unique (valeur −2, au vu de sa proposition d'un septennat renouvelable une fois) ; la note et les sources de sa position sur le septennat sont complétées ; thème de la banque passé en revue : institutions (David Lisnard). Parrainages : aucun relevé nouveau, aucun candidat n'ayant cité de nombre. Agenda : aucune échéance nouvelle. Aucun changement de statut."
