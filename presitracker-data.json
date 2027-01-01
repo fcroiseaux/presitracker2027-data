@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:32:49Z",
+  "updatedAt": "2027-01-01T05:34:11Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -6728,6 +6728,13 @@
       "title": "Cuba : d'Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises",
       "publisher": "Euronews",
       "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+      "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "lcp-2026-12-28-riner-premieres-mesures-guadeloupe": {
+      "title": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+      "publisher": "LCP",
+      "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
       "date": "2026-12-28",
       "kind": "presse"
     }
@@ -52264,6 +52271,75 @@
               ]
             }
           ]
+        },
+        {
+          "id": "riner-log-outre-mer-plan-eau-cinq-ans",
+          "themeKey": "log",
+          "subthemeKey": "log-outre-mer",
+          "title": "Outre-mer : plan de l'eau sur cinq ans en partenariat public-privé",
+          "detail": "Teddy Riner annonce : « Dès le début de mon quinquennat, je lancerai un grand plan de l'eau sur cinq ans, avec un partenariat public-privé », présenté comme sa priorité « pour les territoires ultramarins, et particulièrement ici en Guadeloupe ». Il en a estimé le coût à environ 2 à 2,5 milliards d'euros dans un entretien à Guadeloupe la 1ère le 27 décembre. Annoncé lors de son meeting des Abymes (Guadeloupe) le 26 décembre 2026, rapporté par LCP avec l'AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-eco-prix-fixe-dix-produits-essentiels",
+          "themeKey": "eco",
+          "subthemeKey": "eco-prix",
+          "title": "Prix fixe sur dix produits essentiels choisis par les associations de consommateurs",
+          "detail": "Teddy Riner propose de demander « aux associations de consommateurs de choisir dix produits essentiels », dont les préfets devraient limiter les prix en négociant avec les enseignes de distribution : « Je veux qu'on s'engage sur le prix du litre de lait, du paquet de riz ou de pâtes, ou de la boîte d'oeufs, sans dépasser un prix fixe ». Aucun montant ni périmètre géographique n'est précisé par la source. Annoncé lors de son meeting des Abymes (Guadeloupe) le 26 décembre 2026, rapporté par LCP avec l'AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riner-sec-outre-mer-controles-narcotrafic",
+          "themeKey": "sec",
+          "subthemeKey": "sec-criminalite",
+          "title": "Outre-mer : renforcement des contrôles contre le narcotrafic",
+          "detail": "Pour la Guadeloupe et les Outre-mer, Teddy Riner propose de « renforcer les contrôles sur terre, dans les airs et mers » contre le narcotrafic et de « taper ce monde au portefeuille », sans moyens chiffrés ni calendrier précisés par la source. Annoncé lors de son meeting des Abymes (Guadeloupe) le 26 décembre 2026 et sur Guadeloupe la 1ère, rapporté par LCP avec l'AFP.",
+          "kind": "declaration",
+          "status": "active",
+          "firstSeen": "2026-12-26",
+          "lastChanged": "2026-12-26",
+          "sourceIds": [
+            "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+          ],
+          "history": [
+            {
+              "date": "2026-12-26",
+              "type": "ajout",
+              "sourceIds": [
+                "lcp-2026-12-28-riner-premieres-mesures-guadeloupe"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -94549,6 +94625,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2027-01-01",
+      "text": "Recherche des nouveautés depuis la mise à jour du 31 décembre. Contrôle croisé des candidatures : le fil d’actualités de l’app (presitracker2027.fr/api/v1/news) n’a pas pu être lu ce jour (accès refusé par l’environnement d’exécution), aucun titre de ce fil n’a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les sondages et les vœux des candidats ont été faites et leurs titres lus (environ deux cents résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : les vœux de François Hollande du 31 décembre (« à la place qui sera la mienne »), rapportés par Sud Radio, qui le présente comme « pas encore déclaré candidat », ne constituent pas une déclaration de candidature ; son statut reste inchangé ; les articles de CNews et de franceinfo sur ces vœux n’ont pas pu être ouverts ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités (dont le retrait de Karim Bouamrane, déjà saisi). Les messages de vœux du 31 décembre rapportés par Sud Radio (Jean-Luc Mélenchon, Édouard Philippe, Fabien Roussel, Natacha Polony) et ceux de Marine Le Pen (titres de franceinfo, CNews et Europe 1, articles non ouverts) ne sont pas saisis : ils ne contiennent pas de proposition précise et isolable, et Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe et Fabien Roussel ont déjà une déclaration saisie cette semaine ; le message de Natacha Polony sur X se limite à des vœux et à un appel aux dons. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d’intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 28 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue ; hors Teddy Riner, sans mesure nouvelle, sans déclaration datée de la semaine vérifiable mot pour mot ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Mesures : 3 ajoutées pour Teddy Riner (plan de l’eau sur cinq ans en partenariat public-privé pour les Outre-mer ; prix fixe sur dix produits essentiels choisis par les associations de consommateurs ; renforcement des contrôles contre le narcotrafic dans les Outre-mer), annoncées lors de son meeting des Abymes le 26 décembre et rapportées par LCP avec l’AFP le 28 décembre ; ses propos sur l’école (« lire, écrire, compter, courir et connaître la Marseillaise ») et sur l’accueil des familles touchées par le chlordécone ne sont pas saisis, faute de proposition suffisamment précise dans la source ; les articles d’Outre-mer la 1ère sur ses déplacements en Martinique et en Guyane n’ont pas pu être ouverts et les articles d’Antilla, d’ETV et de France-Guyane ne contiennent aucune mesure ; aucune mesure modifiée ou abandonnée. Teddy Riner a déjà une déclaration saisie cette semaine. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle, les mesures ajoutées ne permettant pas de renseigner une affirmation du test ou de la banque sans interprétation ; thèmes de la banque passés en revue : logement et outre-mer, sécurité (Teddy Riner). Parrainages : aucun relevé nouveau, aucun candidat n’ayant cité de nombre. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2026-12-31",
       "text": "Recherche des nouveautés depuis la mise à jour du 30 décembre. Contrôle croisé des candidatures : le fil d’actualités de l’app (presitracker2027.fr/api/v1/news) n’a pas pu être lu ce jour (accès refusé par l’environnement d’exécution), aucun titre de ce fil n’a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les sondages et l’actualité de la campagne ont été faites et leurs titres lus (environ deux cents résultats), complétées par les pages d’actualité de la présidentielle de La Libre (titres datés jusqu’au 30 décembre, aucun nouveau titre sur la campagne après le 28 décembre). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : la dépêche AFP du 25 décembre sur la vidéo de vœux de François Hollande (reprise par Bourse Direct) indique qu’il ne s’est pas déclaré candidat et rappelle ses propos selon lesquels « à la fin de janvier, il y aura des décisions à prendre » ; son statut reste inchangé ; les articles de La Gazette France sur la recherche d’un candidat de la droite et du centre et sur les ralliements recherchés par David Lisnard n’ont pas pu être ouverts (accès refusé par le site) ; la page présidentielle de franceinfo n’a pas pu être lue ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d’intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 27 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Éric Zemmour, Natacha Polony, Philippe Herlin, Gabriel Attal, Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon passés en revue, sans mesure nouvelle ni annonce chiffrée de parrainages ; aucune déclaration datée de la semaine vérifiable mot pour mot n’a été trouvée pour Éric Zemmour, Natacha Polony, Philippe Herlin et Gabriel Attal ; Fabien Roussel, Édouard Philippe, David Lisnard et Jean-Luc Mélenchon ont déjà une déclaration saisie cette semaine. Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle ; aucun thème de la banque passé en revue faute de mesure nouvelle. Parrainages : aucun relevé nouveau. Agenda : aucune échéance nouvelle. Aucun changement de statut. Aucun changement relevé."
