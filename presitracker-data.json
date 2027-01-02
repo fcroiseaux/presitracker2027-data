@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T05:34:11Z",
+  "updatedAt": "2027-01-02T05:32:53Z",
   "election": {
     "name": "Élection présidentielle 2027",
     "round1": "2027-04-11",
@@ -6736,6 +6736,13 @@
       "publisher": "LCP",
       "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
       "date": "2026-12-28",
+      "kind": "presse"
+    },
+    "parlons-politique-2026-12-29-glucksmann-1000-intentions": {
+      "title": "Les promesses d’élus suffiront-elles à garantir une place à Glucksmann dans la course présidentielle de 2027 ?",
+      "publisher": "Parlons Politique",
+      "url": "https://www.parlons-politique.fr/elections/les-promesses-delus-suffiront-elles-a-garantir-une-place-a-glucksmann-dans-la-course-presidentielle-de-2027_33793/",
+      "date": "2026-12-29",
       "kind": "presse"
     }
   },
@@ -20796,7 +20803,17 @@
           ]
         }
       ],
-      "websiteUrl": "https://glucks2027.fr/"
+      "websiteUrl": "https://glucks2027.fr/",
+      "sponsorships": [
+        {
+          "date": "2026-12-29",
+          "count": 1000,
+          "kind": "annonce",
+          "sourceIds": [
+            "parlons-politique-2026-12-29-glucksmann-1000-intentions"
+          ]
+        }
+      ]
     },
     {
       "id": "guedj",
@@ -94625,6 +94642,10 @@
     }
   ],
   "editorialLog": [
+    {
+      "date": "2027-01-02",
+      "text": "Recherche des nouveautés depuis la mise à jour du 1er janvier. Contrôle croisé des candidatures : le fil d’actualités de l’app (presitracker2027.fr/api/v1/news) n’a pas pu être lu ce jour (accès refusé par l’environnement d’exécution), aucun titre de ce fil n’a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les sondages et les vœux des candidats ont été faites et leurs titres lus (environ cent cinquante résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : l’article de Sud Radio du 22 décembre sur François Hollande indique qu’il « n’est toujours pas officiellement candidat » et qu’une décision est attendue d’ici la fin janvier ; son statut reste inchangé ; la page de PolitiqueMatin sur les invités politiques du 1er janvier (dont Thierry Breton sur BFMTV, appelant à un candidat unique du bloc central) ne rapporte aucune citation mot pour mot ni aucune déclaration de candidature et ne sert qu’au repérage ; les articles de franceinfo sur les vœux des candidats, de CNews (« A 100 jours de la Présidentielle 2027, qui sont les candidats en lice ? ») et de France 24 du 1er janvier n’ont pas pu être ouverts ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d’intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 29 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Sébastien Bonnal, Sylvain Durif, Mira Markovic, Antoine Mikolajczak, Mélody Delmur, Clara Egger, Florian Philippot, Juan Branco, Raphaël Glucksmann, Dominique de Villepin, Nicolas Dupont-Aignan et Marine Le Pen passés en revue, sans mesure nouvelle ni déclaration datée de la semaine vérifiable mot pour mot (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés) ; Raphaël Glucksmann, Dominique de Villepin et Marine Le Pen ont déjà une déclaration saisie cette semaine. Parrainages : 1 relevé ajouté, Raphaël Glucksmann (annonce de 1 000 intentions de parrainage par Patrick Mennucci, responsable des parrainages de son équipe, le 29 décembre, rapportée par Parlons Politique ; l’article de franceinfo signalé le 30 décembre n’avait pas pu être ouvert). Mesures : aucune ajoutée, modifiée ou abandonnée. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle ; aucun thème de la banque passé en revue faute de mesure nouvelle. Agenda : aucune échéance nouvelle. Aucun changement de statut."
+    },
     {
       "date": "2027-01-01",
       "text": "Recherche des nouveautés depuis la mise à jour du 31 décembre. Contrôle croisé des candidatures : le fil d’actualités de l’app (presitracker2027.fr/api/v1/news) n’a pas pu être lu ce jour (accès refusé par l’environnement d’exécution), aucun titre de ce fil n’a donc été lu ; à la place, des recherches générales sur les candidatures, les retraits, les ralliements, les parrainages, les sondages et les vœux des candidats ont été faites et leurs titres lus (environ deux cents résultats). La recherche nominative a été faite pour chacun des candidats au statut pressenti (Jean-Noël Barrot, Xavier Bertrand, Élisabeth Borne, Thierry Breton, François Hollande, Jean Lassalle, Lydie Massard, Sandrine Rousseau, Manuel Valls) : aucune déclaration, aucun retrait ni aucune investiture nouveaux. Signaux écartés : les vœux de François Hollande du 31 décembre (« à la place qui sera la mienne »), rapportés par Sud Radio, qui le présente comme « pas encore déclaré candidat », ne constituent pas une déclaration de candidature ; son statut reste inchangé ; les articles de CNews et de franceinfo sur ces vœux n’ont pas pu être ouverts ; les autres résultats sont des sites agrégateurs ou des articles antérieurs déjà exploités (dont le retrait de Karim Bouamrane, déjà saisi). Les messages de vœux du 31 décembre rapportés par Sud Radio (Jean-Luc Mélenchon, Édouard Philippe, Fabien Roussel, Natacha Polony) et ceux de Marine Le Pen (titres de franceinfo, CNews et Europe 1, articles non ouverts) ne sont pas saisis : ils ne contiennent pas de proposition précise et isolable, et Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe et Fabien Roussel ont déjà une déclaration saisie cette semaine ; le message de Natacha Polony sur X se limite à des vœux et à un appel aux dons. Notices de la Commission des sondages : aucune notice de numéro supérieur à 10392 non rattachée dans notices-commission.json. Sondages : aucune enquête d’intentions de vote nouvelle trouvée. Rotation hebdomadaire des candidats, parmi ceux revus pour la dernière fois le 28 décembre, en commençant par ceux dont la position est connue sur le moins de questions du test : Benoît Mathieu, Manolo Mlekuz, Olivier Becht, Emmanuel Dubuisson, Teddy Riner, Gilles Platret, Erwan Rohou, David Saforcada et Bruno Retailleau passés en revue ; hors Teddy Riner, sans mesure nouvelle, sans déclaration datée de la semaine vérifiable mot pour mot ni annonce chiffrée de parrainages (seuls des sites agrégateurs ou des articles antérieurs ont été trouvés). Mesures : 3 ajoutées pour Teddy Riner (plan de l’eau sur cinq ans en partenariat public-privé pour les Outre-mer ; prix fixe sur dix produits essentiels choisis par les associations de consommateurs ; renforcement des contrôles contre le narcotrafic dans les Outre-mer), annoncées lors de son meeting des Abymes le 26 décembre et rapportées par LCP avec l’AFP le 28 décembre ; ses propos sur l’école (« lire, écrire, compter, courir et connaître la Marseillaise ») et sur l’accueil des familles touchées par le chlordécone ne sont pas saisis, faute de proposition suffisamment précise dans la source ; les articles d’Outre-mer la 1ère sur ses déplacements en Martinique et en Guyane n’ont pas pu être ouverts et les articles d’Antilla, d’ETV et de France-Guyane ne contiennent aucune mesure ; aucune mesure modifiée ou abandonnée. Teddy Riner a déjà une déclaration saisie cette semaine. Faits de campagne : aucun. Questionnaire et banque : aucune position nouvelle, les mesures ajoutées ne permettant pas de renseigner une affirmation du test ou de la banque sans interprétation ; thèmes de la banque passés en revue : logement et outre-mer, sécurité (Teddy Riner). Parrainages : aucun relevé nouveau, aucun candidat n’ayant cité de nombre. Agenda : aucune échéance nouvelle. Aucun changement de statut."
